@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-01",
   "next_session": "2026-12-02",
-  "updated_cst": "2026-12-03 00:02 CST",
+  "updated_cst": "2026-12-03 01:01 CST",
   "first_day_month": "2026-12-01",
   "gates": {
     "qqq_close": 670.01,
@@ -37,8 +37,8 @@
     {
       "sym": "GOOGL",
       "close": 299.98,
-      "eps_ttm": 19.1485,
-      "pe_ttm": 15.67,
+      "eps_ttm": 19.1506,
+      "pe_ttm": 15.66,
       "sma200": 336.04,
       "above_ma200": false,
       "under_20": true
@@ -46,7 +46,7 @@
     {
       "sym": "NVDA",
       "close": 156.67,
-      "eps_ttm": 9.3109,
+      "eps_ttm": 9.3103,
       "pe_ttm": 16.83,
       "sma200": 202.37,
       "above_ma200": false,
@@ -55,7 +55,7 @@
     {
       "sym": "AMZN",
       "close": 262.48,
-      "eps_ttm": 12.3702,
+      "eps_ttm": 12.3719,
       "pe_ttm": 21.22,
       "sma200": 246.65,
       "above_ma200": true,
@@ -64,7 +64,7 @@
     {
       "sym": "META",
       "close": 647.97,
-      "eps_ttm": 29.3104,
+      "eps_ttm": 29.3103,
       "pe_ttm": 22.11,
       "sma200": 627.29,
       "above_ma200": true,
@@ -73,7 +73,7 @@
     {
       "sym": "MSFT",
       "close": 475.46,
-      "eps_ttm": 19.1505,
+      "eps_ttm": 19.1507,
       "pe_ttm": 24.83,
       "sma200": 446.13,
       "above_ma200": true,
@@ -82,7 +82,7 @@
     {
       "sym": "AAPL",
       "close": 351.19,
-      "eps_ttm": 8.98,
+      "eps_ttm": 8.9801,
       "pe_ttm": 39.11,
       "sma200": 305.76,
       "above_ma200": true,
@@ -91,7 +91,7 @@
     {
       "sym": "LLY",
       "close": 1376.94,
-      "eps_ttm": 30.8106,
+      "eps_ttm": 30.8105,
       "pe_ttm": 44.69,
       "sma200": 1128.44,
       "above_ma200": true,
@@ -100,8 +100,8 @@
     {
       "sym": "TSLA",
       "close": 424.46,
-      "eps_ttm": 0.91,
-      "pe_ttm": 466.44,
+      "eps_ttm": 0.9101,
+      "pe_ttm": 466.4,
       "sma200": 381.02,
       "above_ma200": true,
       "under_20": false
@@ -118,7 +118,7 @@
       "rows": [
         {
           "sym": "GOOGL",
-          "role": "Left Slot 1 · Long-term anchor (TTM PE 15.67)",
+          "role": "Left Slot 1 · Long-term anchor (TTM PE 15.66)",
           "day_pct": 27.5,
           "night_pct": 27.5
         },
@@ -181,7 +181,7 @@
       "rows": [
         {
           "sym": "GOOGL",
-          "role": "Left Slot 1 · Long-term anchor (TTM PE 15.67)",
+          "role": "Left Slot 1 · Long-term anchor (TTM PE 15.66)",
           "day_pct": 20.0,
           "night_pct": 20.0
         },
