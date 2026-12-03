@@ -1,14 +1,14 @@
 {
   "asof": "2026-12-03",
   "next_session": "2026-12-04",
-  "updated_cst": "2026-12-04 06:01 CST",
+  "updated_cst": "2026-12-04 07:28 CST",
   "first_day_month": "2026-12-01",
   "gates": {
     "qqq_close": 672.16,
     "qqq_ma200": 684.97,
     "qqq_pct_vs_ma200": -1.87,
     "night_gate_on": true,
-    "f3_252d_pct": 13.8,
+    "f3_252d_pct": 13.83,
     "f3_day_gate_on": true,
     "f5_lit": 2,
     "f5_lights": "②R",
