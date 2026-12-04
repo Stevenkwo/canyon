@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-03",
   "next_session": "2026-12-04",
-  "updated_cst": "2026-12-04 13:01 CST",
+  "updated_cst": "2026-12-04 14:02 CST",
   "first_day_month": "2026-12-01",
   "quotes_close": {
     "LLY": 1390.95,
@@ -25,7 +25,7 @@
     "lly_monthly_on": true,
     "aapl_close": 346.85,
     "aapl_ma200": 306.6,
-    "f3_252d_pct": 13.83,
+    "f3_252d_pct": 13.8,
     "f3_day_open": true,
     "irx_yield_pct": 4.21,
     "vix_close": 18.46,
