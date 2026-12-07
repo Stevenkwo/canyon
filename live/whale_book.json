@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-04",
   "next_session": "2026-12-07",
-  "updated_cst": "2026-12-07 23:01 CST",
+  "updated_cst": "2026-12-08 00:01 CST",
   "first_day_month": "2026-12-01",
   "gates": {
     "qqq_close": 654.41,
@@ -37,7 +37,7 @@
     {
       "sym": "GOOGL",
       "close": 285.39,
-      "eps_ttm": 19.151,
+      "eps_ttm": 19.1516,
       "pe_ttm": 14.9,
       "sma200": 335.84,
       "above_ma200": false,
@@ -46,8 +46,8 @@
     {
       "sym": "NVDA",
       "close": 138.81,
-      "eps_ttm": 9.3144,
-      "pe_ttm": 14.9,
+      "eps_ttm": 9.3114,
+      "pe_ttm": 14.91,
       "sma200": 201.77,
       "above_ma200": false,
       "under_20": true
@@ -55,7 +55,7 @@
     {
       "sym": "AMZN",
       "close": 254.52,
-      "eps_ttm": 12.3702,
+      "eps_ttm": 12.3703,
       "pe_ttm": 20.58,
       "sma200": 247.47,
       "above_ma200": true,
@@ -64,7 +64,7 @@
     {
       "sym": "META",
       "close": 625.7,
-      "eps_ttm": 29.3034,
+      "eps_ttm": 29.3108,
       "pe_ttm": 21.35,
       "sma200": 627.15,
       "above_ma200": false,
@@ -73,7 +73,7 @@
     {
       "sym": "MSFT",
       "close": 450.0,
-      "eps_ttm": 19.1466,
+      "eps_ttm": 19.1522,
       "pe_ttm": 23.5,
       "sma200": 447.12,
       "above_ma200": true,
@@ -82,8 +82,8 @@
     {
       "sym": "AAPL",
       "close": 345.87,
-      "eps_ttm": 8.98,
-      "pe_ttm": 38.52,
+      "eps_ttm": 8.9808,
+      "pe_ttm": 38.51,
       "sma200": 307.03,
       "above_ma200": true,
       "under_20": false
@@ -91,8 +91,8 @@
     {
       "sym": "LLY",
       "close": 1424.07,
-      "eps_ttm": 30.8191,
-      "pe_ttm": 46.21,
+      "eps_ttm": 30.8105,
+      "pe_ttm": 46.22,
       "sma200": 1134.16,
       "above_ma200": true,
       "under_20": false
@@ -100,8 +100,8 @@
     {
       "sym": "TSLA",
       "close": 410.65,
-      "eps_ttm": 0.9101,
-      "pe_ttm": 451.21,
+      "eps_ttm": 0.91,
+      "pe_ttm": 451.28,
       "sma200": 381.15,
       "above_ma200": true,
       "under_20": false
@@ -130,7 +130,7 @@
         },
         {
           "sym": "NVDA",
-          "role": "Left Slot 2 · Monster slot (TTM PE 14.90 < 20)",
+          "role": "Left Slot 2 · Monster slot (TTM PE 14.91 < 20)",
           "day_pct": 9.2,
           "night_pct": 9.2
         },
@@ -193,7 +193,7 @@
         },
         {
           "sym": "NVDA",
-          "role": "Left Slot 2 · Monster slot (TTM PE 14.90 < 20)",
+          "role": "Left Slot 2 · Monster slot (TTM PE 14.91 < 20)",
           "day_pct": 6.7,
           "night_pct": 6.7
         },
