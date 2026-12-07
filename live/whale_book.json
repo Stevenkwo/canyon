@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-04",
   "next_session": "2026-12-07",
-  "updated_cst": "2026-12-08 03:01 CST",
+  "updated_cst": "2026-12-08 04:07 CST",
   "first_day_month": "2026-12-01",
   "gates": {
     "qqq_close": 654.41,
@@ -37,7 +37,7 @@
     {
       "sym": "GOOGL",
       "close": 285.39,
-      "eps_ttm": 19.1506,
+      "eps_ttm": 19.1512,
       "pe_ttm": 14.9,
       "sma200": 335.84,
       "above_ma200": false,
@@ -46,7 +46,7 @@
     {
       "sym": "NVDA",
       "close": 138.81,
-      "eps_ttm": 9.3106,
+      "eps_ttm": 9.3104,
       "pe_ttm": 14.91,
       "sma200": 201.77,
       "above_ma200": false,
@@ -55,8 +55,8 @@
     {
       "sym": "AMZN",
       "close": 254.52,
-      "eps_ttm": 12.37,
-      "pe_ttm": 20.58,
+      "eps_ttm": 12.3704,
+      "pe_ttm": 20.57,
       "sma200": 247.47,
       "above_ma200": true,
       "under_20": false
@@ -64,7 +64,7 @@
     {
       "sym": "META",
       "close": 625.7,
-      "eps_ttm": 29.3109,
+      "eps_ttm": 29.3103,
       "pe_ttm": 21.35,
       "sma200": 627.15,
       "above_ma200": false,
@@ -73,7 +73,7 @@
     {
       "sym": "MSFT",
       "close": 450.0,
-      "eps_ttm": 19.1508,
+      "eps_ttm": 19.1509,
       "pe_ttm": 23.5,
       "sma200": 447.12,
       "above_ma200": true,
@@ -91,7 +91,7 @@
     {
       "sym": "LLY",
       "close": 1424.07,
-      "eps_ttm": 30.81,
+      "eps_ttm": 30.8105,
       "pe_ttm": 46.22,
       "sma200": 1134.16,
       "above_ma200": true,
@@ -101,7 +101,7 @@
       "sym": "TSLA",
       "close": 410.65,
       "eps_ttm": 0.91,
-      "pe_ttm": 451.25,
+      "pe_ttm": 451.28,
       "sma200": 381.15,
       "above_ma200": true,
       "under_20": false
@@ -124,7 +124,7 @@
         },
         {
           "sym": "AMZN",
-          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 20.58)",
+          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 20.57)",
           "day_pct": 9.2,
           "night_pct": 9.2
         },
@@ -187,7 +187,7 @@
         },
         {
           "sym": "AMZN",
-          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 20.58)",
+          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 20.57)",
           "day_pct": 6.7,
           "night_pct": 6.7
         },
