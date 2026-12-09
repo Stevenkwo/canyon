@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-09",
   "next_session": "2026-12-10",
-  "updated_cst": "2026-12-10 05:09 CST",
+  "updated_cst": "2026-12-10 06:01 CST",
   "first_day_month": "2026-12-01",
   "gates": {
     "qqq_close": 653.69,
@@ -37,7 +37,7 @@
     {
       "sym": "NVDA",
       "close": 132.82,
-      "eps_ttm": 9.3104,
+      "eps_ttm": 9.3102,
       "pe_ttm": 14.27,
       "sma200": 200.87,
       "above_ma200": false,
