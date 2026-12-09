@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-09",
   "next_session": "2026-12-10",
-  "updated_cst": "2026-12-10 06:01 CST",
+  "updated_cst": "2026-12-10 07:01 CST",
   "first_day_month": "2026-12-01",
   "gates": {
     "qqq_close": 653.69,
@@ -16,14 +16,14 @@
     "g1_day_gate_on": false,
     "g1_in_force": false,
     "g1_effective": "2026-12-21",
-    "xom_close": 163.3,
+    "xom_close": 163.31,
     "xom_ma200": 157.5,
     "xom_gate_on": true,
     "ovx_close": 38.65,
     "uso_gate_on": true,
     "uso_session": 17,
     "uso_entry": "2026-11-16",
-    "vix_close": 21.08,
+    "vix_close": 20.73,
     "ftnt_prior_close": 175.81,
     "ftnt_trigger_px": 172.29,
     "ftnt_armed": true
@@ -90,9 +90,9 @@
     },
     {
       "sym": "LLY",
-      "close": 1407.56,
+      "close": 1407.69,
       "eps_ttm": 30.8103,
-      "pe_ttm": 45.68,
+      "pe_ttm": 45.69,
       "sma200": 1139.91,
       "above_ma200": true,
       "under_20": false
