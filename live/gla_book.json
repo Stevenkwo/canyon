@@ -1,36 +1,36 @@
 {
-  "asof": "2026-12-10",
-  "next_session": "2026-12-11",
-  "updated_cst": "2026-12-12 03:46 CST",
+  "asof": "2026-12-11",
+  "next_session": "2026-12-14",
+  "updated_cst": "2026-12-12 08:48 CST",
   "first_day_month": "2026-12-01",
   "quotes_close": {
-    "LLY": 1369.98,
-    "GOOGL": 271.98,
-    "AAPL": 341.43,
-    "SGOV": 100.5,
-    "FTNT": 171.39,
-    "QQQ": 632.6
+    "LLY": 1374.86,
+    "GOOGL": 268.85,
+    "AAPL": 338.65,
+    "SGOV": 100.55,
+    "FTNT": 173.11,
+    "QQQ": 640.57
   },
   "gates": {
-    "qqq_close": 632.6,
-    "qqq_ma200": 685.95,
-    "qqq_pct_vs_ma200": -7.78,
+    "qqq_close": 640.57,
+    "qqq_ma200": 686.11,
+    "qqq_pct_vs_ma200": -6.64,
     "tech_gate_on": false,
-    "googl_close": 271.98,
-    "googl_ma200": 335.22,
-    "googl_pct_vs_ma200": -18.87,
-    "lly_close": 1369.98,
-    "lly_ma200": 1141.62,
-    "lly_pct_vs_ma200": 20.0,
+    "googl_close": 268.85,
+    "googl_ma200": 335.03,
+    "googl_pct_vs_ma200": -19.75,
+    "lly_close": 1374.86,
+    "lly_ma200": 1143.38,
+    "lly_pct_vs_ma200": 20.24,
     "lly_monthly_on": true,
-    "aapl_close": 341.43,
-    "aapl_ma200": 308.63,
-    "f3_252d_pct": 14.59,
+    "aapl_close": 338.65,
+    "aapl_ma200": 308.96,
+    "f3_252d_pct": 13.34,
     "f3_day_open": true,
     "irx_yield_pct": 4.24,
-    "vix_close": 26.23,
-    "ftnt_prior_close": 171.39,
-    "ftnt_trigger_px": 167.96,
+    "vix_close": 23.25,
+    "ftnt_prior_close": 173.11,
+    "ftnt_trigger_px": 169.65,
     "ftnt_armed": true
   },
   "modes": {
@@ -59,13 +59,13 @@
         },
         {
           "sym": "AAPL",
-          "role": "Daytime MOO → MOC overlay (F-3 +14.6% > 0 · 50% if FTNT fires)",
+          "role": "Daytime MOO → MOC overlay (F-3 +13.3% > 0 · 50% if FTNT fires)",
           "day_pct": 100.0,
           "night_pct": 0.0
         },
         {
           "sym": "FTNT",
-          "role": "Conditional 09:28 ET gap <= -2% (<= $167.96) · swaps 50% AAPL → 50% FTNT (<= 200% cap)",
+          "role": "Conditional 09:28 ET gap <= -2% (<= $169.65) · swaps 50% AAPL → 50% FTNT (<= 200% cap)",
           "day_pct": 0.0,
           "night_pct": 0.0,
           "cond_day": "+50% swap"
@@ -73,7 +73,7 @@
       ],
       "actions": [
         "Standing overnight / all-day core (100% NAV, 0% margin): hold 50% LLY + 50% SGOV (0–3M T-bills).",
-        "09:28 ET check (2026-12-11): normal day buys 100% AAPL at MOO → sells at MOC; if FTNT indication <= $167.96, swap half the day slot to 50% AAPL + 50% FTNT MOO → MOC (200% gross intraday cap)."
+        "09:28 ET check (2026-12-14): normal day buys 100% AAPL at MOO → sells at MOC; if FTNT indication <= $169.65, swap half the day slot to 50% AAPL + 50% FTNT MOO → MOC (200% gross intraday cap)."
       ]
     },
     "a5_ftnt": {
@@ -107,7 +107,7 @@
         },
         {
           "sym": "FTNT",
-          "role": "Conditional 09:28 ET gap <= -2% (<= $167.96) · +50% MOO → MOC intraday only",
+          "role": "Conditional 09:28 ET gap <= -2% (<= $169.65) · +50% MOO → MOC intraday only",
           "day_pct": 0.0,
           "night_pct": 0.0,
           "cond_day": "+50% MOO→MOC"
@@ -115,7 +115,7 @@
       ],
       "actions": [
         "Unleveraged spot core (100% NAV): hold 33.3% LLY + 66.7% SGOV (rebalance on +-20% relative drift or QQQ 200d cross).",
-        "09:28 ET check (2026-12-11): no intraday order unless FTNT <= $167.96 (then buy +50% FTNT at MOO and sell at MOC)."
+        "09:28 ET check (2026-12-14): no intraday order unless FTNT <= $169.65 (then buy +50% FTNT at MOO and sell at MOC)."
       ]
     },
     "a6_ftnt": {
@@ -149,7 +149,7 @@
         },
         {
           "sym": "FTNT",
-          "role": "Conditional 09:28 ET gap <= -2% (<= $167.96) · +50% MOO → MOC intraday only",
+          "role": "Conditional 09:28 ET gap <= -2% (<= $169.65) · +50% MOO → MOC intraday only",
           "day_pct": 0.0,
           "night_pct": 0.0,
           "cond_day": "+50% MOO→MOC"
@@ -157,7 +157,7 @@
       ],
       "actions": [
         "Unleveraged spot core (100% NAV): hold 33.3% LLY + 66.7% SGOV (rebalance on +-20% relative drift or QQQ 200d cross).",
-        "09:28 ET check (2026-12-11): no intraday order unless FTNT <= $167.96 (then buy +50% FTNT at MOO and sell at MOC)."
+        "09:28 ET check (2026-12-14): no intraday order unless FTNT <= $169.65 (then buy +50% FTNT at MOO and sell at MOC)."
       ]
     }
   }
