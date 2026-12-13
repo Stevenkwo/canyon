@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; connect-src 'self' https://qt.gtimg.cn https://web.ifzq.gtimg.cn https://push2his.eastmoney.com; img-src 'self'; style-src 'self'; form-action 'none'; frame-src 'none'; object-src 'none'">
+<meta name="theme-color" content="#f7f6f2">
+<title>Today’s plan · Canyon</title>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="plan.css">
+<script src="market.js" defer></script><script src="view.js" defer></script><script src="access.js" defer></script>
+</head><body>
+<header><div><a class="brand" href="../../">canyon</a><span id="scope">A–SHARES</span><button hidden id="lock">Lock</button></div></header>
+<main>
+<section id="gate">
+<div class="eyebrow">PERSONAL VIEW　 /　 SHANGHAI TIME</div>
+<h1>Today’s plan</h1>
+<p class="lead">Check your share counts, prices and cash before placing an order.</p>
+<div class="slots"><span><b>07:00</b>Pre-market</span><span><b>12:00</b>Midday</span><span><b>14:30</b>Before close</span></div>
+<form id="enter" autocomplete="off">
+<label for="code">Private access code</label>
+<input type="password" id="code" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste your code" required maxlength="64">
+<label class="check"><input type="checkbox" id="persist"> Remember on this device</label>
+<button class="primary" id="open" type="submit">Open my plan <span aria-hidden="true">↗</span></button>
+<p role="status" id="error"></p>
+</form>
+<noscript>Enable JavaScript in your browser to open this page.</noscript>
+<p class="muted">Your browser opens the encrypted plan here. The access code stays on this device. Use a private device if you choose to stay signed in.</p>
+</section>
+<section hidden id="desk"><div id="top"></div><div id="body"></div><div id="edit"></div><div id="tail"></div></section>
+</main>
+<footer id="footer">Canyon　/　Personal research. No trade execution.</footer>
+</body></html>
