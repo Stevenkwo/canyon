@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-16",
   "next_session": "2026-12-17",
-  "updated_cst": "2026-12-17 07:01 CST",
+  "updated_cst": "2026-12-17 08:13 CST",
   "first_day_month": "2026-12-01",
   "gates": {
     "qqq_close": 638.94,
@@ -23,7 +23,7 @@
     "uso_gate_on": false,
     "uso_session": 0,
     "uso_entry": null,
-    "vix_close": 23.77,
+    "vix_close": 25.4,
     "ftnt_prior_close": 174.13,
     "ftnt_trigger_px": 170.65,
     "ftnt_armed": true
