@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-16",
   "next_session": "2026-12-17",
-  "updated_cst": "2026-12-17 11:16 CST",
+  "updated_cst": "2026-12-17 16:27 CST",
   "first_day_month": "2026-12-01",
   "quotes_close": {
     "LLY": 1331.11,
@@ -28,7 +28,7 @@
     "f3_252d_pct": 12.06,
     "f3_day_open": true,
     "irx_yield_pct": 4.28,
-    "vix_close": 25.4,
+    "vix_close": 23.77,
     "ftnt_prior_close": 174.13,
     "ftnt_trigger_px": 170.65,
     "ftnt_armed": true
