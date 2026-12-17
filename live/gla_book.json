@@ -1,36 +1,36 @@
 {
-  "asof": "2026-12-15",
-  "next_session": "2026-12-16",
-  "updated_cst": "2026-12-17 07:01 CST",
+  "asof": "2026-12-16",
+  "next_session": "2026-12-17",
+  "updated_cst": "2026-12-17 08:13 CST",
   "first_day_month": "2026-12-01",
   "quotes_close": {
-    "LLY": 1347.48,
-    "GOOGL": 262.57,
-    "AAPL": 327.68,
+    "LLY": 1331.11,
+    "GOOGL": 266.0,
+    "AAPL": 326.57,
     "SGOV": 100.58,
-    "FTNT": 171.6,
-    "QQQ": 626.53
+    "FTNT": 174.13,
+    "QQQ": 638.94
   },
   "gates": {
-    "qqq_close": 626.53,
-    "qqq_ma200": 686.33,
-    "qqq_pct_vs_ma200": -8.71,
+    "qqq_close": 638.94,
+    "qqq_ma200": 686.51,
+    "qqq_pct_vs_ma200": -6.93,
     "tech_gate_on": false,
-    "googl_close": 262.57,
-    "googl_ma200": 334.59,
-    "googl_pct_vs_ma200": -21.52,
-    "lly_close": 1347.48,
-    "lly_ma200": 1146.59,
-    "lly_pct_vs_ma200": 17.52,
+    "googl_close": 266.0,
+    "googl_ma200": 334.4,
+    "googl_pct_vs_ma200": -20.45,
+    "lly_close": 1331.11,
+    "lly_ma200": 1148.21,
+    "lly_pct_vs_ma200": 15.93,
     "lly_monthly_on": true,
-    "aapl_close": 327.68,
-    "aapl_ma200": 309.62,
-    "f3_252d_pct": 9.65,
+    "aapl_close": 326.57,
+    "aapl_ma200": 309.93,
+    "f3_252d_pct": 12.06,
     "f3_day_open": true,
-    "irx_yield_pct": 4.27,
+    "irx_yield_pct": 4.28,
     "vix_close": 25.4,
-    "ftnt_prior_close": 171.6,
-    "ftnt_trigger_px": 168.17,
+    "ftnt_prior_close": 174.13,
+    "ftnt_trigger_px": 170.65,
     "ftnt_armed": true
   },
   "modes": {
@@ -53,19 +53,19 @@
         },
         {
           "sym": "SGOV",
-          "role": "0–3M US Treasury bill ETF (~4.27% yield · TLT strictly excluded)",
+          "role": "0–3M US Treasury bill ETF (~4.28% yield · TLT strictly excluded)",
           "day_pct": 50.0,
           "night_pct": 50.0
         },
         {
           "sym": "AAPL",
-          "role": "Daytime MOO → MOC overlay (F-3 +9.6% > 0 · 50% if FTNT fires)",
+          "role": "Daytime MOO → MOC overlay (F-3 +12.1% > 0 · 50% if FTNT fires)",
           "day_pct": 100.0,
           "night_pct": 0.0
         },
         {
           "sym": "FTNT",
-          "role": "Conditional 09:28 ET gap <= -2% (<= $168.17) · swaps 50% AAPL → 50% FTNT (<= 200% cap)",
+          "role": "Conditional 09:28 ET gap <= -2% (<= $170.65) · swaps 50% AAPL → 50% FTNT (<= 200% cap)",
           "day_pct": 0.0,
           "night_pct": 0.0,
           "cond_day": "+50% swap"
@@ -73,7 +73,7 @@
       ],
       "actions": [
         "Standing overnight / all-day core (100% NAV, 0% margin): hold 50% LLY + 50% SGOV (0–3M T-bills).",
-        "09:28 ET check (2026-12-16): normal day buys 100% AAPL at MOO → sells at MOC; if FTNT indication <= $168.17, swap half the day slot to 50% AAPL + 50% FTNT MOO → MOC (200% gross intraday cap)."
+        "09:28 ET check (2026-12-17): normal day buys 100% AAPL at MOO → sells at MOC; if FTNT indication <= $170.65, swap half the day slot to 50% AAPL + 50% FTNT MOO → MOC (200% gross intraday cap)."
       ]
     },
     "a5_ftnt": {
@@ -101,13 +101,13 @@
         },
         {
           "sym": "SGOV",
-          "role": "0–3M US Treasury bill ETF (~4.27% yield · TLT strictly excluded)",
+          "role": "0–3M US Treasury bill ETF (~4.28% yield · TLT strictly excluded)",
           "day_pct": 66.7,
           "night_pct": 66.7
         },
         {
           "sym": "FTNT",
-          "role": "Conditional 09:28 ET gap <= -2% (<= $168.17) · +50% MOO → MOC intraday only",
+          "role": "Conditional 09:28 ET gap <= -2% (<= $170.65) · +50% MOO → MOC intraday only",
           "day_pct": 0.0,
           "night_pct": 0.0,
           "cond_day": "+50% MOO→MOC"
@@ -115,7 +115,7 @@
       ],
       "actions": [
         "Unleveraged spot core (100% NAV): hold 33.3% LLY + 66.7% SGOV (rebalance on +-20% relative drift or QQQ 200d cross).",
-        "09:28 ET check (2026-12-16): no intraday order unless FTNT <= $168.17 (then buy +50% FTNT at MOO and sell at MOC)."
+        "09:28 ET check (2026-12-17): no intraday order unless FTNT <= $170.65 (then buy +50% FTNT at MOO and sell at MOC)."
       ]
     },
     "a6_ftnt": {
@@ -143,13 +143,13 @@
         },
         {
           "sym": "SGOV",
-          "role": "0–3M US Treasury bill ETF (~4.27% yield · TLT strictly excluded)",
+          "role": "0–3M US Treasury bill ETF (~4.28% yield · TLT strictly excluded)",
           "day_pct": 66.7,
           "night_pct": 66.7
         },
         {
           "sym": "FTNT",
-          "role": "Conditional 09:28 ET gap <= -2% (<= $168.17) · +50% MOO → MOC intraday only",
+          "role": "Conditional 09:28 ET gap <= -2% (<= $170.65) · +50% MOO → MOC intraday only",
           "day_pct": 0.0,
           "night_pct": 0.0,
           "cond_day": "+50% MOO→MOC"
@@ -157,7 +157,7 @@
       ],
       "actions": [
         "Unleveraged spot core (100% NAV): hold 33.3% LLY + 66.7% SGOV (rebalance on +-20% relative drift or QQQ 200d cross).",
-        "09:28 ET check (2026-12-16): no intraday order unless FTNT <= $168.17 (then buy +50% FTNT at MOO and sell at MOC)."
+        "09:28 ET check (2026-12-17): no intraday order unless FTNT <= $170.65 (then buy +50% FTNT at MOO and sell at MOC)."
       ]
     }
   }
