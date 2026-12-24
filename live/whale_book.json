@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-23",
   "next_session": "2026-12-24",
-  "updated_cst": "2026-12-24 23:00 CST",
+  "updated_cst": "2026-12-25 00:08 CST",
   "first_day_month": "2026-12-01",
   "gates": {
     "qqq_close": 677.26,
@@ -37,7 +37,7 @@
     {
       "sym": "GOOGL",
       "close": 289.42,
-      "eps_ttm": 19.1544,
+      "eps_ttm": 19.1502,
       "pe_ttm": 15.11,
       "sma200": 333.98,
       "above_ma200": false,
@@ -46,7 +46,7 @@
     {
       "sym": "NVDA",
       "close": 140.81,
-      "eps_ttm": 9.3105,
+      "eps_ttm": 9.3103,
       "pe_ttm": 15.12,
       "sma200": 198.29,
       "above_ma200": false,
@@ -55,7 +55,7 @@
     {
       "sym": "AMZN",
       "close": 273.24,
-      "eps_ttm": 12.3705,
+      "eps_ttm": 12.3702,
       "pe_ttm": 22.09,
       "sma200": 250.58,
       "above_ma200": true,
@@ -64,7 +64,7 @@
     {
       "sym": "MSFT",
       "close": 460.21,
-      "eps_ttm": 19.1505,
+      "eps_ttm": 19.1506,
       "pe_ttm": 24.03,
       "sma200": 450.16,
       "above_ma200": true,
@@ -73,7 +73,7 @@
     {
       "sym": "META",
       "close": 730.22,
-      "eps_ttm": 29.311,
+      "eps_ttm": 29.3101,
       "pe_ttm": 24.91,
       "sma200": 629.26,
       "above_ma200": true,
@@ -82,7 +82,7 @@
     {
       "sym": "AAPL",
       "close": 342.43,
-      "eps_ttm": 8.98,
+      "eps_ttm": 8.9817,
       "pe_ttm": 38.13,
       "sma200": 311.89,
       "above_ma200": true,
@@ -91,7 +91,7 @@
     {
       "sym": "LLY",
       "close": 1329.23,
-      "eps_ttm": 30.8101,
+      "eps_ttm": 30.8102,
       "pe_ttm": 43.14,
       "sma200": 1156.3,
       "above_ma200": true,
@@ -100,8 +100,8 @@
     {
       "sym": "TSLA",
       "close": 394.02,
-      "eps_ttm": 0.91,
-      "pe_ttm": 432.99,
+      "eps_ttm": 0.9101,
+      "pe_ttm": 432.95,
       "sma200": 378.99,
       "above_ma200": true,
       "under_20": false
