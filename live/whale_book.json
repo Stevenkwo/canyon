@@ -1,14 +1,14 @@
 {
   "asof": "2026-12-23",
   "next_session": "2026-12-24",
-  "updated_cst": "2026-12-24 07:04 CST",
+  "updated_cst": "2026-12-24 08:35 CST",
   "first_day_month": "2026-12-01",
   "gates": {
     "qqq_close": 677.26,
-    "qqq_ma200": 687.88,
-    "qqq_pct_vs_ma200": -1.54,
+    "qqq_ma200": 688.19,
+    "qqq_pct_vs_ma200": -1.59,
     "night_gate_on": true,
-    "f3_252d_pct": 17.56,
+    "f3_252d_pct": 17.19,
     "f3_day_gate_on": true,
     "f5_lit": 2,
     "f5_lights": "②R",
@@ -17,7 +17,7 @@
     "g1_in_force": true,
     "g1_effective": "2026-12-21",
     "xom_close": 159.18,
-    "xom_ma200": 157.6,
+    "xom_ma200": 157.65,
     "xom_gate_on": true,
     "ovx_close": 38.04,
     "uso_gate_on": false,
@@ -39,7 +39,7 @@
       "close": 289.42,
       "eps_ttm": 19.1504,
       "pe_ttm": 15.11,
-      "sma200": 334.06,
+      "sma200": 333.98,
       "above_ma200": false,
       "under_20": true
     },
@@ -48,7 +48,7 @@
       "close": 140.81,
       "eps_ttm": 9.3104,
       "pe_ttm": 15.12,
-      "sma200": 198.54,
+      "sma200": 198.29,
       "above_ma200": false,
       "under_20": true
     },
@@ -57,7 +57,7 @@
       "close": 273.24,
       "eps_ttm": 12.3705,
       "pe_ttm": 22.09,
-      "sma200": 250.29,
+      "sma200": 250.58,
       "above_ma200": true,
       "under_20": false
     },
@@ -66,7 +66,7 @@
       "close": 460.21,
       "eps_ttm": 19.1507,
       "pe_ttm": 24.03,
-      "sma200": 449.9,
+      "sma200": 450.16,
       "above_ma200": true,
       "under_20": false
     },
@@ -75,7 +75,7 @@
       "close": 730.22,
       "eps_ttm": 29.3108,
       "pe_ttm": 24.91,
-      "sma200": 628.87,
+      "sma200": 629.26,
       "above_ma200": true,
       "under_20": false
     },
@@ -84,7 +84,7 @@
       "close": 342.43,
       "eps_ttm": 8.9801,
       "pe_ttm": 38.13,
-      "sma200": 311.48,
+      "sma200": 311.89,
       "above_ma200": true,
       "under_20": false
     },
@@ -93,7 +93,7 @@
       "close": 1329.23,
       "eps_ttm": 30.8106,
       "pe_ttm": 43.14,
-      "sma200": 1154.7,
+      "sma200": 1156.3,
       "above_ma200": true,
       "under_20": false
     },
@@ -102,7 +102,7 @@
       "close": 394.02,
       "eps_ttm": 0.91,
       "pe_ttm": 432.99,
-      "sma200": 379.02,
+      "sma200": 378.99,
       "above_ma200": true,
       "under_20": false
     }
@@ -142,7 +142,7 @@
         },
         {
           "sym": "AAPL",
-          "role": "Right day leg · MOO → MOC (F-3 +17.6% > 0 · G-1 clear)",
+          "role": "Right day leg · MOO → MOC (F-3 +17.2% > 0 · G-1 clear)",
           "day_pct": 36.0,
           "night_pct": 0.0
         },
@@ -199,7 +199,7 @@
         },
         {
           "sym": "AAPL",
-          "role": "Right day leg · MOO → MOC (F-3 +17.6% > 0 · G-1 clear)",
+          "role": "Right day leg · MOO → MOC (F-3 +17.2% > 0 · G-1 clear)",
           "day_pct": 48.0,
           "night_pct": 0.0
         },
@@ -244,7 +244,7 @@
         },
         {
           "sym": "AAPL",
-          "role": "Right day leg · MOO → MOC (F-3 +17.6% > 0 · G-1 clear)",
+          "role": "Right day leg · MOO → MOC (F-3 +17.2% > 0 · G-1 clear)",
           "day_pct": 80.0,
           "night_pct": 0.0
         },
