@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-23",
   "next_session": "2026-12-24",
-  "updated_cst": "2026-12-25 02:00 CST",
+  "updated_cst": "2026-12-25 03:00 CST",
   "first_day_month": "2026-12-01",
   "gates": {
     "qqq_close": 677.26,
@@ -91,7 +91,7 @@
     {
       "sym": "LLY",
       "close": 1329.23,
-      "eps_ttm": 30.8106,
+      "eps_ttm": 30.8105,
       "pe_ttm": 43.14,
       "sma200": 1156.3,
       "above_ma200": true,
