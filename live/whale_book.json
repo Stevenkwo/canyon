@@ -1,14 +1,14 @@
 {
-  "asof": "2026-12-24",
-  "next_session": "2026-12-28",
-  "updated_cst": "2026-12-25 08:01 CST",
+  "asof": "2026-12-23",
+  "next_session": "2026-12-24",
+  "updated_cst": "2026-12-25 09:01 CST",
   "first_day_month": "2026-12-01",
   "gates": {
-    "qqq_close": 680.84,
-    "qqq_ma200": 688.55,
-    "qqq_pct_vs_ma200": -1.12,
+    "qqq_close": 677.26,
+    "qqq_ma200": 688.19,
+    "qqq_pct_vs_ma200": -1.59,
     "night_gate_on": true,
-    "f3_252d_pct": 17.23,
+    "f3_252d_pct": 17.18,
     "f3_day_gate_on": true,
     "f5_lit": 1,
     "f5_lights": "R",
@@ -16,16 +16,16 @@
     "g1_day_gate_on": false,
     "g1_in_force": true,
     "g1_effective": "2026-12-21",
-    "xom_close": 160.16,
-    "xom_ma200": 157.69,
+    "xom_close": 159.18,
+    "xom_ma200": 157.65,
     "xom_gate_on": true,
-    "ovx_close": 36.79,
+    "ovx_close": 38.04,
     "uso_gate_on": false,
     "uso_session": 0,
     "uso_entry": null,
-    "vix_close": 14.82,
-    "ftnt_prior_close": 202.14,
-    "ftnt_trigger_px": 198.1,
+    "vix_close": 15.68,
+    "ftnt_prior_close": 199.41,
+    "ftnt_trigger_px": 195.42,
     "ftnt_armed": true
   },
   "monsters_active": [
@@ -35,74 +35,74 @@
   ],
   "pe_scanner": [
     {
-      "sym": "NVDA",
-      "close": 141.83,
-      "eps_ttm": 9.3101,
-      "pe_ttm": 15.23,
-      "sma200": 198.07,
+      "sym": "GOOGL",
+      "close": 289.42,
+      "eps_ttm": 19.1507,
+      "pe_ttm": 15.11,
+      "sma200": 333.98,
       "above_ma200": false,
       "under_20": true
     },
     {
-      "sym": "GOOGL",
-      "close": 292.91,
-      "eps_ttm": 19.1507,
-      "pe_ttm": 15.3,
-      "sma200": 333.9,
+      "sym": "NVDA",
+      "close": 140.81,
+      "eps_ttm": 9.3101,
+      "pe_ttm": 15.12,
+      "sma200": 198.29,
       "above_ma200": false,
       "under_20": true
     },
     {
       "sym": "AMZN",
-      "close": 274.21,
+      "close": 273.24,
       "eps_ttm": 12.3702,
-      "pe_ttm": 22.17,
-      "sma200": 250.89,
+      "pe_ttm": 22.09,
+      "sma200": 250.58,
       "above_ma200": true,
       "under_20": false
     },
     {
       "sym": "MSFT",
-      "close": 466.63,
+      "close": 460.21,
       "eps_ttm": 19.1501,
-      "pe_ttm": 24.37,
-      "sma200": 450.47,
+      "pe_ttm": 24.03,
+      "sma200": 450.16,
       "above_ma200": true,
       "under_20": false
     },
     {
       "sym": "META",
-      "close": 736.89,
+      "close": 730.22,
       "eps_ttm": 29.3103,
-      "pe_ttm": 25.14,
-      "sma200": 629.67,
+      "pe_ttm": 24.91,
+      "sma200": 629.26,
       "above_ma200": true,
       "under_20": false
     },
     {
       "sym": "AAPL",
-      "close": 345.67,
+      "close": 342.43,
       "eps_ttm": 8.9801,
-      "pe_ttm": 38.49,
-      "sma200": 312.31,
+      "pe_ttm": 38.13,
+      "sma200": 311.89,
       "above_ma200": true,
       "under_20": false
     },
     {
       "sym": "LLY",
-      "close": 1349.81,
+      "close": 1329.23,
       "eps_ttm": 30.8105,
-      "pe_ttm": 43.81,
-      "sma200": 1158.05,
+      "pe_ttm": 43.14,
+      "sma200": 1156.3,
       "above_ma200": true,
       "under_20": false
     },
     {
       "sym": "TSLA",
-      "close": 393.52,
+      "close": 394.02,
       "eps_ttm": 0.91,
-      "pe_ttm": 432.44,
-      "sma200": 378.92,
+      "pe_ttm": 432.99,
+      "sma200": 378.99,
       "above_ma200": true,
       "under_20": false
     }
@@ -118,25 +118,25 @@
       "rows": [
         {
           "sym": "GOOGL",
-          "role": "Left Slot 1 · Long-term anchor (TTM PE 15.30)",
+          "role": "Left Slot 1 · Long-term anchor (TTM PE 15.11)",
           "day_pct": 27.5,
           "night_pct": 27.5
         },
         {
           "sym": "AMZN",
-          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 22.17)",
+          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 22.09)",
           "day_pct": 9.2,
           "night_pct": 9.2
         },
         {
           "sym": "NVDA",
-          "role": "Left Slot 2 · Monster slot (TTM PE 15.23 < 20)",
+          "role": "Left Slot 2 · Monster slot (TTM PE 15.12 < 20)",
           "day_pct": 9.2,
           "night_pct": 9.2
         },
         {
           "sym": "META",
-          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 25.14)",
+          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 24.91)",
           "day_pct": 9.2,
           "night_pct": 9.2
         },
@@ -162,7 +162,7 @@
       "actions": [
         "Open (MOO): buy 36.0% AAPL with right-bucket cash; Close (MOC): sell 36.0% AAPL",
         "Overnight: hold 36.0% right-bucket cash (NVDA paused while QQQ < 200d)",
-        "09:28 ET check: if FTNT ≤ $198.10, add +50% FTNT MOO → MOC"
+        "09:28 ET check: if FTNT ≤ $195.42, add +50% FTNT MOO → MOC"
       ]
     },
     "dual_40_60": {
@@ -175,25 +175,25 @@
       "rows": [
         {
           "sym": "GOOGL",
-          "role": "Left Slot 1 · Long-term anchor (TTM PE 15.30)",
+          "role": "Left Slot 1 · Long-term anchor (TTM PE 15.11)",
           "day_pct": 20.0,
           "night_pct": 20.0
         },
         {
           "sym": "AMZN",
-          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 22.17)",
+          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 22.09)",
           "day_pct": 6.7,
           "night_pct": 6.7
         },
         {
           "sym": "NVDA",
-          "role": "Left Slot 2 · Monster slot (TTM PE 15.23 < 20)",
+          "role": "Left Slot 2 · Monster slot (TTM PE 15.12 < 20)",
           "day_pct": 6.7,
           "night_pct": 6.7
         },
         {
           "sym": "META",
-          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 25.14)",
+          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 24.91)",
           "day_pct": 6.7,
           "night_pct": 6.7
         },
@@ -225,7 +225,7 @@
       "actions": [
         "Open (MOO): buy 48.0% AAPL with right-bucket cash; Close (MOC): sell 48.0% AAPL",
         "Overnight: hold 48.0% right-bucket cash (TSM paused while QQQ < 200d)",
-        "09:28 ET check: if FTNT ≤ $198.10, add +50% FTNT MOO → MOC"
+        "09:28 ET check: if FTNT ≤ $195.42, add +50% FTNT MOO → MOC"
       ]
     },
     "r1_live": {
@@ -264,7 +264,7 @@
       "actions": [
         "Open (MOO): buy 80.0% AAPL with right-bucket cash; Close (MOC): sell 80.0% AAPL",
         "Overnight: hold 80.0% right-bucket cash (NVDA paused while QQQ < 200d)",
-        "09:28 ET check: if FTNT ≤ $198.10, add +50% FTNT MOO → MOC"
+        "09:28 ET check: if FTNT ≤ $195.42, add +50% FTNT MOO → MOC"
       ]
     }
   }
