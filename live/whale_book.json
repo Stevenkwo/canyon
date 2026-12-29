@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-28",
   "next_session": "2026-12-29",
-  "updated_cst": "2026-12-29 22:00 CST",
+  "updated_cst": "2026-12-29 23:45 CST",
   "first_day_month": "2026-12-01",
   "gates": {
     "qqq_close": 678.67,
@@ -37,7 +37,7 @@
     {
       "sym": "GOOGL",
       "close": 290.16,
-      "eps_ttm": 19.1512,
+      "eps_ttm": 19.151,
       "pe_ttm": 15.15,
       "sma200": 333.83,
       "above_ma200": false,
@@ -46,7 +46,7 @@
     {
       "sym": "NVDA",
       "close": 141.85,
-      "eps_ttm": 9.3102,
+      "eps_ttm": 9.3106,
       "pe_ttm": 15.24,
       "sma200": 197.86,
       "above_ma200": false,
@@ -55,7 +55,7 @@
     {
       "sym": "AMZN",
       "close": 274.04,
-      "eps_ttm": 12.3703,
+      "eps_ttm": 12.3705,
       "pe_ttm": 22.15,
       "sma200": 251.21,
       "above_ma200": true,
@@ -64,8 +64,8 @@
     {
       "sym": "MSFT",
       "close": 463.73,
-      "eps_ttm": 19.1505,
-      "pe_ttm": 24.21,
+      "eps_ttm": 19.1501,
+      "pe_ttm": 24.22,
       "sma200": 450.78,
       "above_ma200": true,
       "under_20": false
@@ -73,8 +73,8 @@
     {
       "sym": "META",
       "close": 729.11,
-      "eps_ttm": 29.311,
-      "pe_ttm": 24.87,
+      "eps_ttm": 29.3104,
+      "pe_ttm": 24.88,
       "sma200": 630.12,
       "above_ma200": true,
       "under_20": false
@@ -82,7 +82,7 @@
     {
       "sym": "AAPL",
       "close": 343.76,
-      "eps_ttm": 8.9801,
+      "eps_ttm": 8.98,
       "pe_ttm": 38.28,
       "sma200": 312.75,
       "above_ma200": true,
@@ -136,7 +136,7 @@
         },
         {
           "sym": "META",
-          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 24.87)",
+          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 24.88)",
           "day_pct": 9.2,
           "night_pct": 9.2
         },
@@ -193,7 +193,7 @@
         },
         {
           "sym": "META",
-          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 24.87)",
+          "role": "Left Slot 2 · Monster slot (entered <20, riding trend · PE 24.88)",
           "day_pct": 6.7,
           "night_pct": 6.7
         },
