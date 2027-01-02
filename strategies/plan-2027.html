@@ -1,0 +1,878 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>2027 · 2027 Plan: Two Isolated Accounts</title><meta name="claude:viewport-fit-sides" content="cover"><meta name="description" content="Paper-research rule sets and printable manuals for the A-share Account (60% Shaanxi Coal, 40% Nasdaq-100 ETF with a 5%/10% premium gate and a 12.5% VIX loan) and the US Account (50% Eli Lilly, 50% Alphabet or 0–3 month Treasury bills, plus a conditional Fortinet opening-gap trade), audited alone, together, and with ordinary stocks."><meta property="og:title" content="2027 Plan: Two Isolated Accounts"><meta property="og:description" content="Paper-research rule sets and printable manuals for the A-share Account (60% Shaanxi Coal, 40% Nasdaq-100 ETF with a 5%/10% premium gate and a 12.5% VIX loan) and the US Account (50% Eli Lilly, 50% Alphabet or 0–3 month Treasury bills, plus a conditional Fortinet opening-gap trade), audited alone, together, and with ordinary stocks."><meta property="og:type" content="article"><link rel="icon" href="../favicon.ico" sizes="32x32"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><script>(function(){try{var t=localStorage.getItem('canyon-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Schibsted+Grotesk:wght@500;700;800&display=swap"><style>
+/* Layout: one 720px reading column for notes, the index and the ledger; wide tables scroll inside their own box. */
+:root{
+  --paper:#f7f6f2; --surface:#fdfcfa; --ink:#1b1c1e; --ink-2:#56575c; --rule:#e2e0da; --accent:#2b5fd9; --accent-ink:#ffffff;
+  --open:#7d5f0e; --open-bg:#f4ecd4; --met:#1d7148; --met-bg:#e0f0e7; --failed:#ad3127; --failed-bg:#f7e1dd; --held:#8a4510; --held-bg:#fae8d3;
+  --display:"Schibsted Grotesk","Helvetica Neue","PingFang SC","Noto Sans SC",Arial,sans-serif;
+  --body:-apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#131416; --surface:#1a1b1e; --ink:#e8e7e3; --ink-2:#a4a39e; --rule:#2c2d31; --accent:#82a6ff; --accent-ink:#0f1115;
+  --open:#e3c062; --open-bg:#2d2614; --met:#62cc95; --met-bg:#15281e; --failed:#ff8e81; --failed-bg:#321918; --held:#f1a65e; --held-bg:#33220f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#131416; --surface:#1a1b1e; --ink:#e8e7e3; --ink-2:#a4a39e; --rule:#2c2d31; --accent:#82a6ff; --accent-ink:#0f1115;
+  --open:#e3c062; --open-bg:#2d2614; --met:#62cc95; --met-bg:#15281e; --failed:#ff8e81; --failed-bg:#321918; --held:#f1a65e; --held-bg:#33220f; color-scheme:dark}
+[hidden]{display:none!important}
+img{max-width:100%;height:auto}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17.5px/1.72 var(--body)}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+.topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
+.topbar .in{max-width:760px;margin:0 auto;padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font:800 21px/1 var(--display);color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.nav{display:flex;gap:16px;margin-left:auto;align-items:center;flex-wrap:wrap}
+.nav a,.nav button{font:500 12.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);text-decoration:none;background:none;border:0;padding:6px 0;cursor:pointer}
+.nav a[aria-current="page"]{color:var(--ink)}
+.nav button{border:1px solid var(--rule);border-radius:999px;padding:5px 10px}
+.wrap{max-width:760px;margin:0 auto;padding-block:28px 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.kicker{font:500 12.5px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);display:flex;gap:10px;flex-wrap:wrap}
+h1.title{font:800 clamp(28px,5vw,40px)/1.12 var(--display);letter-spacing:-.015em;margin:14px 0 14px;text-wrap:balance}
+.dek{font-size:19px;line-height:1.55;color:var(--ink-2);margin:0 0 22px;text-wrap:pretty}
+.cover{margin:0 0 10px}
+.cover img,figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+.origin{font:500 13px/1.5 var(--mono);color:var(--ink-2);margin:6px 0 26px}
+.banner{border:1px solid var(--held);background:var(--held-bg);color:var(--ink);border-radius:8px;padding:12px 14px;font-size:15px;line-height:1.55;margin:0 0 22px}
+.banner b{color:var(--held)}
+details.toc{border-block:1px solid var(--rule);padding-block:10px;margin:0 0 28px}
+details.toc summary{cursor:pointer;font:500 12.5px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2)}
+details.toc ol{margin:10px 0 4px;padding-left:1.3em;font-size:15.5px;line-height:1.55;columns:2 260px;column-gap:28px}
+details.toc li{break-inside:avoid;margin:0 0 6px}
+article h2{font:700 25px/1.25 var(--display);letter-spacing:-.01em;margin:2.3em 0 .6em;text-wrap:balance;scroll-margin-top:72px}
+article h3{font:700 19.5px/1.3 var(--display);margin:1.8em 0 .5em;scroll-margin-top:72px}
+article h2 .anchor,article h3 .anchor{font:400 .7em/1 var(--mono);color:var(--ink-2);text-decoration:none;margin-left:.35em;opacity:0}
+article h2:hover .anchor,article h3:hover .anchor,.anchor:focus{opacity:1}
+details.fold{border-top:1px solid var(--rule)}details.fold:last-of-type{border-bottom:1px solid var(--rule)}details.fold>summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:12px}details.fold>summary::-webkit-details-marker{display:none}details.fold>summary::before{content:'+';font:500 16px/1 var(--mono);color:var(--ink-2);width:12px;flex:none}details.fold[open]>summary::before{content:'\2212'}details.fold>summary h2{margin:.85em 0;font-size:21px}details.fold[open]>summary h2{margin-bottom:.5em}details.fold>summary:hover h2{color:var(--accent)}details.fold .fold-body{padding-bottom:1.2em}.jump{font:500 12.5px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);margin:0 0 18px;display:flex;flex-wrap:wrap;gap:6px 18px}.jump a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}.jump a.new{color:var(--accent);border-color:var(--accent)}.jump button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:var(--ink-2);background:none;border:0;border-bottom:1px dashed var(--ink-2);padding:0;cursor:pointer}
+article p{margin:0 0 1.05em}
+article ul,article ol{padding-left:1.35em;margin:0 0 1.1em}
+article li{margin:0 0 .45em}
+article em{color:var(--ink-2)}
+article strong{font-weight:650}
+article blockquote{margin:1.4em 0;padding-left:16px;border-left:3px solid var(--rule);color:var(--ink-2)}
+article hr{border:0;border-top:1px solid var(--rule);margin:2.4em 0}
+article code{font:14.5px var(--mono);background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:0 4px}
+figure{margin:1.6em 0}
+figcaption{font:500 12.5px/1.5 var(--mono);color:var(--ink-2);margin-top:8px}
+.table-wrap{overflow-x:auto;margin:1.3em 0 1.4em;border-block:1px solid var(--rule)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45;font-variant-numeric:tabular-nums}
+th{font:500 11.5px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2);text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:bottom}
+td{padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;white-space:nowrap}
+.section-label{font:500 12.5px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);margin:3em 0 .8em;padding-top:14px;border-top:1px solid var(--rule)}
+.tests{list-style:none;padding:0;margin:0}
+.tests li{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15.5px;line-height:1.5}
+.tests li .meta{grid-column:2;font:500 12.5px/1.5 var(--mono);color:var(--ink-2)}
+.chip{font:500 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;border-radius:999px;padding:5px 8px;white-space:nowrap;align-self:start;margin-top:2px}
+.chip.open{color:var(--open);background:var(--open-bg)}.chip.met{color:var(--met);background:var(--met-bg)}
+.chip.failed{color:var(--failed);background:var(--failed-bg)}.chip.retired{color:var(--ink-2);background:var(--surface);border:1px solid var(--rule)}
+.chip.held{color:var(--held);background:var(--held-bg)}.chip.draft{color:var(--ink-2);background:var(--surface);border:1px solid var(--rule)}
+.box{border:1px solid var(--rule);background:var(--surface);border-radius:8px;padding:14px 16px;font-size:15.5px;line-height:1.6}
+.box .lab{font:500 11.5px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);display:block;margin-bottom:4px}
+.box.missing{border-color:var(--held);background:var(--held-bg)}
+.zh{font-size:16.5px;line-height:1.9}
+.zh p{margin:0 0 .9em}
+.fine{font-size:14px;line-height:1.6;color:var(--ink-2)}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px;padding-top:18px;border-top:1px solid var(--rule)}
+.pager a{text-decoration:none;color:var(--ink);font:700 16px/1.35 var(--display)}
+.pager span{display:block;font:500 11.5px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2)}
+.pager .next{text-align:right}
+footer.site{max-width:760px;margin:0 auto;padding-block:22px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));border-top:1px solid var(--rule);font:500 12.5px/1.7 var(--mono);color:var(--ink-2);display:flex;gap:16px;flex-wrap:wrap}
+footer.site a{color:var(--ink-2)}
+/* hero: full-width canyon drawn in dots and lines (canvas, seeded, theme-aware) */
+.hero{position:relative;height:clamp(250px,36vw,440px);border-bottom:1px solid var(--rule);overflow:hidden;background:var(--paper)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-in{position:relative;max-width:760px;margin:0 auto;padding-block:clamp(20px,4.2vw,44px) 0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.hero h1{font:800 clamp(46px,9.5vw,92px)/.92 var(--display);letter-spacing:-.04em;margin:0;color:var(--ink)}
+/* index */
+.masthead p{margin:0;color:var(--ink-2);font-size:18px;line-height:1.55;max-width:34em}
+.masthead p.zh-line{font-size:15.5px;margin-top:6px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 8px}
+.filters button{font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:8px 12px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.feature{margin:30px 0 8px;display:grid;gap:14px}
+.feature .lab{font:500 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-2)}
+.feature a.img{display:block}
+.feature a.img img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
+.feature h2{font:800 clamp(26px,4.4vw,36px)/1.12 var(--display);letter-spacing:-.015em;margin:2px 0 0;text-wrap:balance}
+.feature h2 a{color:var(--ink);text-decoration:none}
+.feature h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.feature p{margin:0;color:var(--ink-2);font-size:17px;line-height:1.6}
+.feature .go{font:500 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.list-head{font:500 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-2);margin:34px 0 0}
+.plan-entrance{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:15px 0;margin:0 0 18px;border-block:1px solid var(--rule);font:500 13px/1.45 var(--mono);color:var(--ink-2);text-decoration:none}
+.plan-entrance b{font:700 19px/1.3 var(--display);color:var(--ink);letter-spacing:-.35px}
+.plan-entrance .hours{margin-left:auto;font-size:12px;font-variant-numeric:tabular-nums}
+.plan-entrance i{font:600 19px/1 var(--display);color:var(--accent)}
+.plan-entrance:hover b{color:var(--accent)}
+@media(max-width:565px){.plan-entrance{gap:5px 9px}.plan-entrance .hours{order:3;flex-basis:100%;margin:0}.plan-entrance i{margin-left:auto}.plan-entrance b{font-size:18px}.plan-entrance span{font-size:12px}}
+/* home: off-peak rank live card (data: live/cf.json + public quotes, script: live/cf.js) */
+.cf{margin:26px 0 0;padding:18px 18px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);display:grid;gap:12px}
+.cf .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.cf .kicker a{color:var(--ink);text-decoration:none}.cf .kicker a:hover{text-decoration:underline}
+.cf .nums{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:540px){.cf .nums{grid-template-columns:1fr}}
+.cf .lab{font:500 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-2)}
+.cf .big{font:600 clamp(40px,7.5vw,58px)/1.05 var(--mono);letter-spacing:-.03em;color:var(--ink);font-variant-numeric:tabular-nums;margin:4px 0 2px}
+.cf .big.pending{color:var(--ink-2)}
+.cf .sub{font:400 13px/1.55 var(--mono);color:var(--ink-2)}.cf .sub b{color:var(--ink);font-weight:600}
+.cf .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ink-2);margin-right:6px;vertical-align:1px}
+.cf .dot.live{background:var(--accent);animation:cf-pulse 1.6s ease-in-out infinite}
+@keyframes cf-pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.cf .dot.live{animation:none}}
+.cf svg{display:block;width:100%;height:64px}
+.cf .foot{font-size:13.5px;line-height:1.6;color:var(--ink-2);margin:0}
+.ind{margin:18px 0 0;padding:18px 18px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);display:grid;gap:12px}
+.ind-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.ind .upd{font:400 12.5px/1.4 var(--mono);color:var(--ink-2)}
+.ind-status{font:500 14px/1.5 var(--body);padding:8px 12px;border-radius:6px}
+.ind-status.ok{color:var(--met);background:var(--met-bg)}.ind-status.hit{color:var(--held);background:var(--held-bg)}
+.ind .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:640px){.ind .grid{grid-template-columns:1fr}}
+.ind .tile{border:1px solid var(--rule);border-radius:8px;padding:12px 14px;background:var(--paper);min-width:0}
+.ind .lab{font:500 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-2)}
+.ind .lab a{color:var(--ink-2);text-decoration:none}.ind .lab a:hover{color:var(--ink);text-decoration:underline}
+.ind .big{font:600 clamp(30px,5vw,40px)/1.1 var(--mono);letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums;margin:6px 0 4px}
+.ind .big .unit{font-size:.45em;letter-spacing:0;color:var(--ink-2);font-weight:500;margin-left:4px}
+.ind .sub{font:400 12.5px/1.55 var(--mono);color:var(--ink-2)}.ind .sub b{color:var(--ink);font-weight:600}
+.ind svg{display:block;width:100%;height:44px;margin-top:8px;overflow:visible}
+.ind svg .ln{fill:none;stroke:var(--accent);stroke-width:1.6;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.ind svg .ma{fill:none;stroke:var(--ink-2);stroke-width:1.2;stroke-dasharray:4 3;vector-effect:non-scaling-stroke}
+.ind svg .g{stroke:var(--rule);stroke-width:1;vector-effect:non-scaling-stroke}
+.ind .key{font:400 11.5px/1.4 var(--mono);color:var(--ink-2);margin-top:4px}
+.ind .key i{display:inline-block;width:14px;border-top:2px solid var(--accent);vertical-align:middle;margin-right:5px}.ind .key i.k2{border-top:2px dashed var(--ink-2);margin-left:8px}
+.ind .split{display:flex;gap:2px;margin-top:10px;font:500 11.5px/1 var(--mono)}
+.ind .split span{padding:6px 8px;border-radius:4px;white-space:nowrap;overflow:hidden}
+.ind .split span:first-child{background:var(--accent);color:var(--accent-ink)}.ind .split span:last-child{background:var(--rule);color:var(--ink);text-align:right}
+.ind .lamps{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px;font:400 12.5px/1.4 var(--mono);color:var(--ink-2)}
+.ind .lamps li{display:flex;align-items:center;gap:8px}.ind .lamps .r{margin-left:auto;text-align:right}
+.ind .lamps .d{width:8px;height:8px;border-radius:50%;border:1.5px solid var(--ink-2);flex:none}
+.ind .lamps li.on{color:var(--ink);font-weight:600}.ind .lamps li.on .d{background:var(--failed);border-color:var(--failed)}
+.ind .tape{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;padding:8px 12px;border:1px solid var(--rule);border-radius:6px;background:var(--paper);font:500 12.5px/1.6 var(--mono);font-variant-numeric:tabular-nums}
+.ind .tape .tk b{color:var(--ink-2);font-weight:500;margin-right:6px}.ind .tape .px{color:var(--ink)}.ind .tape .ch{margin-left:6px;color:var(--ink-2)}
+.ind .tape .up{color:var(--met)}.ind .tape .dn{color:var(--failed)}.ind .tape .lab{color:var(--ink-2);text-transform:uppercase;letter-spacing:.08em;font-size:11px}
+.ind .tape .ldot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ink-2);margin-right:6px;vertical-align:middle}.ind .tape .ldot.on{background:var(--met);animation:cf-pulse 1.6s ease-in-out infinite}
+.ind .livest{color:var(--ink-2)}.ind .livest.on{color:var(--met)}
+.ind .lamps.rates li{flex-wrap:wrap;row-gap:0}.ind .lamps.rates .n{min-width:9em}.ind .lamps.rates .v{font-weight:600;color:var(--ink);margin-left:auto}.ind .lamps.rates .r{flex-basis:100%;margin-left:0;text-align:left;font-size:11.5px;color:var(--ink-2);padding-bottom:4px}
+.ind .lamps.rates li.amber .v{color:var(--held)}.ind .lamps.rates li.red .v{color:var(--failed)}
+.ind .foot{font-size:13px;line-height:1.6;color:var(--ink-2);margin:0}
+.entry.thumb{grid-template-columns:92px 1fr 150px}
+.entry .th img{display:block;width:150px;height:auto;border:1px solid var(--rule);border-radius:5px;background:var(--surface)}
+.year{margin-top:26px}
+.year > .y{font:500 12.5px/1.4 var(--mono);color:var(--ink-2);letter-spacing:.06em;padding-bottom:8px;border-bottom:1px solid var(--rule)}
+.entry{display:grid;grid-template-columns:92px 1fr;gap:4px 18px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.entry .d{font:500 13px/1.6 var(--mono);color:var(--ink-2);padding-top:3px}
+.entry .t{font:700 22px/1.25 var(--display);letter-spacing:-.01em;color:var(--ink);text-decoration:none;text-wrap:balance}
+.entry .t:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.entry .s{margin:6px 0 8px;color:var(--ink-2);font-size:15.5px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.entry .m{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font:500 12px/1.4 var(--mono);color:var(--ink-2)}
+.entry > div{min-width:0}
+.ledger-sum{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 22px}
+@media (max-width:560px){
+  body{font-size:17px}
+  .entry,.entry.thumb{grid-template-columns:1fr}
+  .entry .th{order:-1}.entry .th img{width:100%}
+  .entry .d{padding-top:0}
+  details.toc ol{columns:1}
+  .pager{grid-template-columns:1fr}.pager .next{text-align:left}
+}
+/* strategies: framework orange / comparison grey shared with the review pages; figures use the review pages' bar-division language */
+:root{--fw:#cf6a12;--fw2:#d98f45;--qqq:#8d8e93}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--fw:#f1a65e;--fw2:#f6cfa5;--qqq:#7c7d82}}
+:root[data-theme="dark"]{--fw:#f1a65e;--fw2:#f6cfa5;--qqq:#7c7d82}
+.crumb{display:inline-block;font:500 12.5px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);text-decoration:none;margin:0 0 16px}
+.crumb:hover{color:var(--ink)}
+.status{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;border:1px solid var(--rule);background:var(--surface);border-radius:8px;padding:11px 14px;font-size:15px;line-height:1.55;margin:0 0 26px}
+.fig{margin:1.7em 0;padding:14px 16px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
+.fig .fk{font:500 11.5px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2)}
+.fig .ft{font:700 17.5px/1.3 var(--display);letter-spacing:-.01em;margin:3px 0 2px;color:var(--ink)}
+.fig .fs{font:500 12px/1.5 var(--mono);color:var(--ink-2);margin:0 0 12px}
+.fig .fsub{font:500 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink);margin:14px 0 6px}
+.fig .fn{font-size:13.5px;line-height:1.55;color:var(--ink-2);margin:10px 0 0}
+.fig .leg{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px;font:500 11.5px/1.4 var(--mono);color:var(--ink-2)}
+.fig .leg i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.f1{background:color-mix(in srgb,var(--accent) 92%,transparent)}.f2{background:color-mix(in srgb,var(--accent) 66%,transparent)}
+.f3{background:color-mix(in srgb,var(--accent) 46%,transparent)}.f4{background:color-mix(in srgb,var(--accent) 32%,transparent)}
+.f5{background:color-mix(in srgb,var(--accent) 20%,transparent)}
+.fh{background:repeating-linear-gradient(135deg,var(--accent) 0 2.5px,transparent 2.5px 6px);box-shadow:inset 0 0 0 1px var(--accent)}
+.fo{background:transparent;box-shadow:inset 0 0 0 1.5px var(--accent)}.fe{background:transparent;box-shadow:inset 0 0 0 1px var(--ink-2);opacity:.6}
+.ffw{background:var(--fw)}.fgr{background:var(--qqq)}
+.dv-g{font:500 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink);margin:12px 0 4px}
+.dv>.dv-g:first-child,.dv>.dv-hd+.dv-g{margin-top:2px}
+.dv-row{display:grid;grid-template-columns:66px 1fr 50px;gap:10px;align-items:center;min-height:30px}
+.dv-l{font:500 11.5px/1.2 var(--mono);color:var(--ink-2)}
+.dv-v{font:500 12px/1 var(--mono);color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+.dv-tr{position:relative;height:22px}
+.dv-bar{position:absolute;left:0;top:0;bottom:0;display:flex;gap:2px}
+.dv-bar i{display:flex;align-items:center;min-width:2px;border-radius:2px;font:500 10.5px/1 var(--mono);font-style:normal;white-space:nowrap;overflow:hidden;padding-left:5px;color:var(--ink)}
+.dv-bar i.f1,.dv-bar i.f2{color:var(--accent-ink)}.dv-bar i.fo{color:var(--accent)}
+.dv-bar i.fh span{background:var(--surface);padding:2px 3px;border-radius:2px}
+.dv-cap{position:absolute;top:-5px;bottom:-5px;border-left:1.5px dashed var(--fw)}
+.dv-ax{min-height:20px}.dv-ax .dv-tr{height:18px;border-top:1px solid var(--rule)}
+.dv-ax b{position:absolute;top:3px;transform:translateX(-50%);font:400 10px/1.2 var(--mono);color:var(--ink-2);white-space:nowrap}.dv-ax b:first-child{transform:none}
+.dv-hd{min-height:16px}.dv-hd .dv-tr{height:16px}.dv-hd b{position:absolute;bottom:1px;transform:translateX(-50%);font:500 10.5px/1.2 var(--mono);color:var(--fw);white-space:nowrap}
+.hb-hint{font:500 11px/1.4 var(--mono);color:var(--ink-2);margin:0 0 4px}
+.hb-row{display:grid;grid-template-columns:minmax(0,200px) 1fr 58px;gap:10px;align-items:center;min-height:28px}
+.hb-l{font-size:13.5px;line-height:1.3;color:var(--ink)}
+.hb-tr{position:relative;height:14px}.hb-tr i{position:absolute;left:0;top:0;bottom:0;border-radius:2px}
+.hb-v{font:500 12px/1 var(--mono);text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.yb-row{display:grid;grid-template-columns:44px 1fr 78px;gap:10px;align-items:center;min-height:34px;border-bottom:1px solid var(--rule)}
+.yb-row:last-child{border-bottom:0}
+.yb-y{font:500 12px/1 var(--mono);color:var(--ink)}
+.yb-tr{position:relative;height:22px}.yb-tr .z{position:absolute;top:-6px;bottom:-6px;border-left:1px solid var(--ink-2)}
+.yb-tr i{position:absolute;height:8px;border-radius:1.5px}.yb-tr i.a{top:2px}.yb-tr i.b{top:12px}.yb-tr i.c{top:5px;height:12px}
+.yb-v{font:500 11px/1.35 var(--mono);color:var(--ink-2);text-align:right;font-variant-numeric:tabular-nums}.yb-v b{color:var(--ink);font-weight:500}
+.yb.wide .yb-row{grid-template-columns:minmax(0,170px) 1fr 104px}.yb.wide .yb-y{font:inherit;font-size:13.5px;line-height:1.3}
+.hm-wrap{overflow-x:auto}
+table.hm{border-collapse:separate;border-spacing:3px;width:100%;min-width:300px;font:500 13px/1.2 var(--mono);font-variant-numeric:tabular-nums}
+table.hm th{font:500 11px/1.3 var(--mono);text-transform:none;letter-spacing:0;color:var(--ink-2);text-align:center;padding:4px;border:0;vertical-align:middle}
+table.hm th.r{text-align:left;white-space:nowrap;width:26%}
+table.hm td{text-align:center;padding:9px 4px;border:0;border-radius:3px}
+table.hm td.sel{outline:2px solid var(--fw);outline-offset:-2px}
+.lc{overflow-x:auto}.lc svg{display:block;width:100%;min-width:520px;height:auto}
+.lc text{font:500 12px var(--mono);fill:var(--ink-2)}
+.strat{display:grid;grid-template-columns:62px 1fr;gap:4px 18px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.strat .code{font:800 26px/1 var(--display);letter-spacing:-.02em;color:var(--ink);padding-top:3px}
+.strat .t{font:700 22px/1.25 var(--display);letter-spacing:-.01em;color:var(--ink);text-decoration:none;text-wrap:balance}
+.strat .t:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.strat .s{margin:6px 0 8px;color:var(--ink-2);font-size:15.5px;line-height:1.55}
+.strat .m{display:flex;gap:6px 12px;flex-wrap:wrap;align-items:center;font:500 12px/1.4 var(--mono);color:var(--ink-2)}
+.strat > div{min-width:0}
+@media (max-width:560px){
+  .hb-row{grid-template-columns:minmax(0,118px) 1fr 52px}.dv-row{grid-template-columns:58px 1fr 44px;gap:8px}.dv-bar i.sm{font-size:0;padding-left:0}.dv-bar i.sm span{display:none}
+  .yb-row{grid-template-columns:38px 1fr 70px;gap:8px}.strat{grid-template-columns:1fr}.strat .code{font-size:20px}
+  .yb.wide .yb-row{grid-template-columns:minmax(0,92px) 1fr 84px}
+}
+.lamp-head{display:flex;gap:16px;align-items:center;padding:4px 0 12px;border-bottom:1px solid var(--rule);margin-bottom:2px}
+.lamp-head .cnt{font:500 13px/1.2 var(--mono);color:var(--ink-2);white-space:nowrap}.lamp-head .cnt b{font:800 30px/1 var(--display);color:var(--ink);margin-right:4px}
+.lamp-head .vd{font-size:14.5px;line-height:1.45;color:var(--ink)}.lamp-head .vd span{font:500 11.5px/1.5 var(--mono);color:var(--ink-2)}
+.lamp{display:grid;grid-template-columns:22px 1fr auto;gap:2px 12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--rule)}.lamp:last-child{border-bottom:0}
+.lamp .dot{width:16px;height:16px;border-radius:50%;margin-top:3px;box-shadow:inset 0 0 0 1.5px var(--ink-2)}
+.lamp.on .dot{background:var(--held);box-shadow:0 0 0 4px color-mix(in srgb,var(--held) 22%,transparent)}
+.lamp.na .dot{background:repeating-linear-gradient(135deg,var(--ink-2) 0 1.5px,transparent 1.5px 4px);opacity:.45}
+.lamp .nm{font:700 15.5px/1.3 var(--display);color:var(--ink)}.lamp .nm em{font:500 10.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--fw);font-style:normal;margin-left:6px}
+.lamp .cond{font-size:13px;line-height:1.45;color:var(--ink-2);margin-top:2px}
+.lamp .st{font:500 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:5px 8px;border-radius:999px;border:1px solid var(--rule);color:var(--ink-2);white-space:nowrap}
+.lamp.on .st{color:var(--held);background:var(--held-bg);border-color:transparent}
+.lamp .rd{grid-column:2/4;font:500 12px/1.5 var(--mono);color:var(--ink);margin-top:6px}.lamp .rd:empty{display:none}
+.meter{position:relative;height:8px;background:color-mix(in srgb,var(--ink-2) 14%,transparent);border-radius:2px;margin:9px 0 3px}
+.meter i{position:absolute;left:0;top:0;bottom:0;border-radius:2px;background:color-mix(in srgb,var(--accent) 65%,transparent)}.meter.on i{background:var(--held)}
+.meter b{position:absolute;top:-5px;bottom:-5px;border-left:2px dashed var(--fw)}
+.mt{display:flex;justify-content:space-between;gap:10px;font:500 10.5px/1.4 var(--mono);color:var(--ink-2)}
+.fhd{background:var(--held)}table.ldg td.c,table.ldg th.c{text-align:center;width:26px}table.ldg td{white-space:nowrap}
+@media (max-width:560px){.lamp-head{flex-direction:column;align-items:flex-start;gap:6px}}
+/* skills: dot matrix by area × origin, then one card per skill with a small line sketch (ink lines, dots, one orange mark); dashed card = installed */
+.sk-fig{margin:1.4em 0 1.8em}
+.sk-ov{display:grid;grid-template-columns:minmax(0,150px) 1fr 1fr;border-top:1px solid var(--ink)}
+.sk-ov>div{padding:10px 10px 10px 0;border-bottom:1px solid var(--rule)}
+.sk-ov .h{font:500 11.5px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);display:flex;align-items:baseline;gap:8px}
+.sk-ov .h b{font:800 30px/1 var(--display);color:var(--ink);letter-spacing:-.01em}
+.sk-ov .r{font:700 14.5px/1.3 var(--display);color:var(--ink);align-self:center}
+.sk-ov .c{display:flex;align-items:center;gap:8px}
+.sk-dots{display:flex;flex-wrap:wrap;gap:4px}
+.sk-dots i{width:9px;height:9px;border-radius:50%;background:var(--ink)}.sk-dots i.f{background:var(--fw)}.sk-dots i.o{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink-2)}
+.sk-ov .n{font:500 12px/1 var(--mono);color:var(--ink-2);font-variant-numeric:tabular-nums}
+.sk-rowhd{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:1px solid var(--ink);padding-top:8px;margin:22px 0 10px}.sk-rowhd:first-child{margin-top:0}
+.sk-rowhd b{font:700 17px/1.3 var(--display)}.sk-rowhd span{font:500 11.5px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);white-space:nowrap}
+.sk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sk{border:1px solid var(--rule);border-radius:8px;background:var(--surface);padding:10px 12px 12px;display:flex;flex-direction:column;gap:5px}
+.sk.inst{background:transparent;border-style:dashed}
+.sk svg{display:block;width:100%;height:64px;margin-bottom:4px}
+.sk .nm{font:700 15px/1.25 var(--display);color:var(--ink)}.sk .nm em{font:500 11px/1 var(--mono);color:var(--fw);font-style:normal;margin-left:6px}
+.sk .ds{font-size:13px;line-height:1.45;color:var(--ink-2)}
+.sk .when{font:500 10.5px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2);margin-top:auto;padding-top:4px}
+a.sk{text-decoration:none;color:inherit;transition:border-color .15s}a.sk:hover{border-color:var(--ink-2)}a.sk:hover .nm{color:var(--accent)}
+.sk-hero{margin:0 0 26px;padding:18px 16px;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}.sk-hero.inst{background:transparent;border-style:dashed}
+.sk-hero svg{display:block;width:100%;height:150px}
+.sk-cases{list-style:none;padding:0;margin:0 0 1.2em}.sk-cases li{display:grid;grid-template-columns:96px 1fr;gap:4px 14px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:16px;line-height:1.55}
+.sk-cases li:last-child{border-bottom:0}.sk-cases .d{font:500 12px/1.9 var(--mono);color:var(--ink-2);text-transform:uppercase;letter-spacing:.04em}
+@media (max-width:560px){.sk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sk-ov{grid-template-columns:minmax(0,96px) 1fr 1fr}.sk-ov .h b{font-size:24px}.sk .ds{font-size:12.5px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style><link rel="alternate" type="application/rss+xml" title="canyon" href="../feed.xml"></head><body><header class="topbar"><div class="in"><a class="brand" href="../index.html">canyon</a><nav class="nav" aria-label="Site"><a href="../notes.html">Notes</a><a href="../strategies.html" aria-current="page">Strategies</a><a href="../factors.html">Factors</a><a href="../reviews.html">Reviews</a><a href="../skills.html">Skills</a><a href="../about.html">About</a><button id="theme-btn" type="button">Auto</button></nav></div></header><main class="wrap"><article><a class="crumb" href="../strategies.html">← All strategies</a><div class="kicker"><span>Strategy</span><span>2027</span><span>Updated Jan 2, 2027</span></div><h1 class="title">2027 Plan: Two Isolated Accounts</h1><p class="dek">Paper-research rule sets and printable manuals for the A-share Account (60% Shaanxi Coal, 40% Nasdaq-100 ETF with a 5%/10% premium gate and a 12.5% VIX loan) and the US Account (50% Eli Lilly, 50% Alphabet or 0–3 month Treasury bills, plus a conditional Fortinet opening-gap trade), audited alone, together, and with ordinary stocks.</p><div class="status"><span class="chip open">Paper only</span><span>2027 paper-research rule sets &amp; manuals · updated Jan 2, 2027 · 30-day cooling period applies before any live change</span></div><details class="toc"><summary>Contents · 6 sections</summary><ol><li><a href="#printable-2027-manuals">Printable 2027 manuals</a></li><li><a href="#two-isolated-accounts-one-combined-record">Two isolated accounts, one combined record</a></li><li><a href="#a-share-account-shanxi-meiye-60-40-cny">A-share Account: Shanxi Meiye 60/40 (CNY)</a></li><li><a href="#us-account-googl-lly-ftnt-usd">US Account: GOOGL + LLY + FTNT (USD)</a></li><li><a href="#global-slump-replay-2007-2009-and-2027-2032-expectations">Global slump replay (2007–2009) and 2027–2032 expectations</a></li><li><a href="#mechanical-stop-rules-and-january-4-2027-readings">Mechanical stop rules and January 4, 2027 readings</a></li></ol></details><h2 id="printable-2027-manuals">Printable 2027 manuals<a class="anchor" href="#printable-2027-manuals" aria-label="Link to this section">#</a></h2>
+<p>Both 2027 rule sets are published below in two forms: <strong>tap-to-open PDF manuals</strong> formatted for vertical scrolling on a phone or desktop, followed by the <strong>complete responsive web edition</strong> on this page.</p>
+<div class="fig"><style>.m27-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:6px}@media(max-width:600px){.m27-grid{grid-template-columns:1fr}}.m27-card{display:flex;flex-direction:column;gap:8px;padding:14px 15px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);text-decoration:none;color:var(--ink);transition:border-color .15s}.m27-card:hover{border-color:var(--accent)}.m27-tag{font:500 11px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-2);display:flex;justify-content:space-between;gap:8px}.m27-tag b{color:var(--fw);font-weight:600}.m27-name{font:700 17px/1.28 var(--display);color:var(--ink);letter-spacing:-.01em}.m27-card:hover .m27-name{color:var(--accent)}.m27-desc{font-size:13.5px;line-height:1.5;color:var(--ink-2)}.m27-metrics{font:500 12px/1.55 var(--mono);color:var(--ink);padding-top:6px;border-top:1px solid var(--rule);font-variant-numeric:tabular-nums}.m27-metrics span{color:var(--ink-2)}.m27-go{margin-top:auto;padding-top:4px;font:500 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}</style><div class="fk">2027 Manuals · PDF Editions</div><div class="ft">Tap to open full printable manuals on mobile or desktop</div><div class="fs">Formatted for vertical reading in iOS Safari, Books, or desktop PDF viewers · Jan 2, 2027 edition</div><div class="m27-grid"><a class="m27-card" href="../manuals/2027/Shanxi-Meiye-6040-vs-QQQ.pdf"><div class="m27-tag"><span>A-share Account · CNY</span><b>15 pages · PDF</b></div><div class="m27-name">Shanxi Meiye 60/40 vs QQQ</div><div class="m27-desc">60% Shaanxi Coal (601225) and 40% Nasdaq-100 ETF (513300), with a 3-close 80-rank trim to 10/90, a 5%/10% ETF premium gate, and a 12.5% VIX panic credit sleeve.</div><div class="m27-metrics">10Y record: <b>+33.76%</b>/yr · fall <b>−19.49%</b><br><span>2,291 A-shares median: +17.18%/yr</span></div><div class="m27-go">Open 15-page PDF →</div></a><a class="m27-card" href="../manuals/2027/GOOGL-LLY-FTNT-vs-QQQ.pdf"><div class="m27-tag"><span>US Account &amp; Both · USD</span><b>18 pages · PDF</b></div><div class="m27-name">GOOGL + LLY + FTNT vs QQQ</div><div class="m27-desc">50% Eli Lilly held across regimes, 50% Alphabet gated to 0–3M Treasury bills (SGOV) below QQQ’s 200-day average, same-day Fortinet 2% gap-down trade, plus the two-account replay.</div><div class="m27-metrics">10Y record: <b>+35.72%</b>/yr · fall <b>−17.26%</b><br><span>Ordinary stocks: +18.30%/yr · Both 50/50: +34.84% (−14.77%)</span></div><div class="m27-go">Open 18-page PDF →</div></a></div><p class="fn">Both manuals are self-contained research editions with broker-neutral execution notes, ablation tables, 2007–2009 global slump replays, and worked examples for January 4, 2027.</p></div>
+<h2 id="two-isolated-accounts-one-combined-record">Two isolated accounts, one combined record<a class="anchor" href="#two-isolated-accounts-one-combined-record" aria-label="Link to this section">#</a></h2>
+<p>Capital starts split evenly between the onshore <strong>A-share Account (<code>CNY</code>)</strong> and the offshore <strong>US Account (<code>USD</code>)</strong>, with <strong>zero transfers between them afterwards</strong>. Because neither account cross-collateralizes the other, a margin event or regulatory halt in one jurisdiction cannot touch the other sleeve.</p>
+<div class="fig"><div class="fk">2027 Plan · Figure 1</div><div class="ft">Ten-year growth of 1.00 and drawdown from prior high</div><div class="fs">Dec 30, 2016 → Dec 29, 2026 · 50/50 initial capital split with zero transfers afterwards · signed-off 12.5% domestic panic loan · each sleeve in local currency</div><div class="lc"><svg viewBox="0 0 640 364" role="img" aria-label="Ten-year growth of 1 and drawdown for both 2027 accounts and QQQ" xmlns="http://www.w3.org/2000/svg"><line x1="46.0" x2="504.0" y1="203.1" y2="203.1" style="stroke:var(--rule)"/><text x="40" y="207.1" text-anchor="end">1</text><line x1="46.0" x2="504.0" y1="164.9" y2="164.9" style="stroke:var(--rule)"/><text x="40" y="168.9" text-anchor="end">2</text><line x1="46.0" x2="504.0" y1="114.5" y2="114.5" style="stroke:var(--rule)"/><text x="40" y="118.5" text-anchor="end">5</text><line x1="46.0" x2="504.0" y1="76.4" y2="76.4" style="stroke:var(--rule)"/><text x="40" y="80.4" text-anchor="end">10</text><line x1="46.0" x2="504.0" y1="38.3" y2="38.3" style="stroke:var(--rule)"/><text x="40" y="42.3" text-anchor="end">20</text><line x1="46.0" x2="504.0" y1="242.0" y2="242.0" style="stroke:var(--rule)"/><text x="40" y="246.0" text-anchor="end">0%</text><line x1="46.0" x2="504.0" y1="279.1" y2="279.1" style="stroke:var(--rule)"/><text x="40" y="283.1" text-anchor="end">−15%</text><line x1="46.0" x2="504.0" y1="316.2" y2="316.2" style="stroke:var(--rule)"/><text x="40" y="320.2" text-anchor="end">−30%</text><text x="46.0" y="15" style="fill:var(--ink-2);font-size:11px">GROWTH OF 1.00 (LOG SCALE)</text><text x="46.0" y="233" style="fill:var(--ink-2);font-size:11px">DRAWDOWN FROM PRIOR HIGH</text><line x1="92.2" x2="92.2" y1="336.0" y2="340.0" style="stroke:var(--ink-2)"/><text x="92.2" y="354.0" text-anchor="middle">2018</text><line x1="183.7" x2="183.7" y1="336.0" y2="340.0" style="stroke:var(--ink-2)"/><text x="183.7" y="354.0" text-anchor="middle">2020</text><line x1="275.4" x2="275.4" y1="336.0" y2="340.0" style="stroke:var(--ink-2)"/><text x="275.4" y="354.0" text-anchor="middle">2022</text><line x1="367.0" x2="367.0" y1="336.0" y2="340.0" style="stroke:var(--ink-2)"/><text x="367.0" y="354.0" text-anchor="middle">2024</text><line x1="458.7" x2="458.7" y1="336.0" y2="340.0" style="stroke:var(--ink-2)"/><text x="458.7" y="354.0" text-anchor="middle">2026</text><line x1="46.0" x2="504.0" y1="336.0" y2="336.0" style="stroke:var(--ink-2)"/><path d="M46.0,203.1 L46.9,201.5 L47.8,200.9 L48.6,200.9 L49.5,199.8 L50.4,199.8 L51.3,199.1 L52.1,198.0 L53.0,197.8 L53.9,197.5 L54.8,197.4 L55.7,197.1 L56.5,197.6 L57.4,196.8 L58.3,197.0 L59.2,197.7 L60.0,196.8 L60.9,195.4 L61.8,194.7 L62.7,194.3 L63.6,194.6 L64.4,193.3 L65.3,192.4 L66.2,193.8 L67.1,194.3 L68.0,193.1 L68.8,194.6 L69.7,194.5 L70.6,192.8 L71.5,192.0 L72.3,192.1 L73.2,192.2 L74.1,192.8 L75.0,193.1 L75.9,192.8 L76.7,191.3 L77.6,192.0 L78.5,191.3 L79.4,191.8 L80.2,191.4 L81.1,190.6 L82.0,190.3 L82.9,190.2 L83.8,189.2 L84.6,188.5 L85.5,188.4 L86.4,188.3 L87.3,187.5 L88.1,188.1 L89.0,188.0 L89.9,187.0 L90.8,186.9 L91.7,187.5 L92.5,185.4 L93.4,184.5 L94.3,183.9 L95.2,182.4 L96.1,184.5 L96.9,187.4 L97.8,184.4 L98.7,183.3 L99.6,184.0 L100.4,181.7 L101.3,182.4 L102.2,186.5 L103.1,185.9 L104.0,187.1 L104.8,185.5 L105.7,185.2 L106.6,185.2 L107.5,184.3 L108.3,182.8 L109.2,183.4 L110.1,182.7 L111.0,181.7 L111.9,181.2 L112.7,180.4 L113.6,180.8 L114.5,182.0 L115.4,180.7 L116.2,179.5 L117.1,179.7 L118.0,180.1 L118.9,179.3 L119.8,179.2 L120.6,179.4 L121.5,178.6 L122.4,177.4 L123.3,179.0 L124.2,178.1 L125.0,178.2 L125.9,177.5 L126.8,179.2 L127.7,181.0 L128.5,181.4 L129.4,183.5 L130.3,182.6 L131.2,181.9 L132.1,183.2 L132.9,186.0 L133.8,182.6 L134.7,185.3 L135.6,185.4 L136.4,190.2 L137.3,188.0 L138.2,186.9 L139.1,185.3 L140.0,183.8 L140.8,183.8 L141.7,183.1 L142.6,182.7 L143.5,181.6 L144.3,181.3 L145.2,180.8 L146.1,181.9 L147.0,179.6 L147.9,179.4 L148.7,179.1 L149.6,177.6 L150.5,177.2 L151.4,176.8 L152.3,175.8 L153.1,175.7 L154.0,177.5 L154.9,178.1 L155.8,179.6 L156.6,180.9 L157.5,178.7 L158.4,178.2 L159.3,176.4 L160.2,176.8 L161.0,175.6 L161.9,174.9 L162.8,175.6 L163.7,174.4 L164.5,176.7 L165.4,176.9 L166.3,177.2 L167.2,178.2 L168.1,176.6 L168.9,175.4 L169.8,175.2 L170.7,175.7 L171.6,176.6 L172.4,176.1 L173.3,175.5 L174.2,175.3 L175.1,174.2 L176.0,173.3 L176.8,172.6 L177.7,172.2 L178.6,172.5 L179.5,171.6 L180.4,171.6 L181.2,171.0 L182.1,169.8 L183.0,169.2 L183.9,169.1 L184.7,168.0 L185.6,166.8 L186.5,166.9 L187.4,167.8 L188.3,165.3 L189.1,164.1 L190.0,165.1 L190.9,171.3 L191.8,170.7 L192.6,175.0 L193.5,181.6 L194.4,176.9 L195.3,177.5 L196.2,172.5 L197.0,168.7 L197.9,169.0 L198.8,169.3 L199.7,166.3 L200.5,166.7 L201.4,165.1 L202.3,164.2 L203.2,162.8 L204.1,163.6 L204.9,161.7 L205.8,162.6 L206.7,159.9 L207.6,157.4 L208.5,158.3 L209.3,159.1 L210.2,157.0 L211.1,155.8 L212.0,155.7 L212.8,153.8 L213.7,151.7 L214.6,153.4 L215.5,156.0 L216.4,156.8 L217.2,155.7 L218.1,155.2 L219.0,152.9 L219.9,152.4 L220.7,153.1 L221.6,156.2 L222.5,151.2 L223.4,151.9 L224.3,152.0 L225.1,150.4 L226.0,149.2 L226.9,149.9 L227.8,148.4 L228.6,148.4 L229.4,147.7 L230.4,146.8 L231.3,148.0 L232.2,145.7 L233.0,147.5 L233.9,144.7 L234.8,143.8 L235.7,144.7 L236.6,147.6 L237.4,148.6 L238.3,147.4 L239.2,147.8 L240.1,147.2 L240.9,145.7 L241.8,143.7 L242.7,142.9 L243.6,143.3 L244.5,143.5 L245.3,144.1 L246.2,145.4 L247.1,145.3 L248.0,144.2 L248.8,143.9 L249.7,143.0 L250.6,142.8 L251.5,141.6 L252.4,140.2 L253.2,139.8 L254.1,140.4 L255.0,138.7 L255.9,139.3 L256.7,138.8 L257.6,138.7 L258.5,138.8 L259.4,137.6 L260.3,136.8 L261.1,137.5 L262.0,137.9 L262.9,137.9 L263.8,139.9 L264.7,139.7 L265.5,138.6 L266.4,137.8 L267.3,136.1 L268.2,134.3 L269.0,134.9 L269.9,133.6 L270.8,135.4 L271.7,136.5 L272.6,134.4 L273.4,136.2 L274.3,134.5 L275.2,134.4 L276.1,136.9 L276.9,136.9 L277.8,141.1 L278.7,141.1 L279.6,140.2 L280.5,141.9 L281.3,142.8 L282.2,142.1 L283.1,143.4 L284.0,145.6 L284.8,141.2 L285.7,139.9 L286.6,139.5 L287.5,141.5 L288.4,143.2 L289.2,145.3 L290.1,147.4 L291.0,148.1 L291.9,149.5 L292.8,151.9 L293.6,148.2 L294.5,148.7 L295.4,151.9 L296.3,154.7 L297.1,150.7 L298.0,153.1 L298.9,150.6 L299.8,151.2 L300.7,149.3 L301.5,146.9 L302.4,145.9 L303.3,144.4 L304.2,145.7 L305.0,148.4 L305.9,150.6 L306.8,148.4 L307.7,151.7 L308.6,154.3 L309.4,156.0 L310.3,155.6 L311.2,157.3 L312.1,154.3 L312.9,153.2 L313.8,156.5 L314.7,151.9 L315.6,152.5 L316.5,152.1 L317.3,151.0 L318.2,153.0 L319.1,154.5 L320.0,155.8 L320.9,156.0 L321.7,155.5 L322.6,153.1 L323.5,152.8 L324.4,150.2 L325.2,148.4 L326.1,149.5 L327.0,149.3 L327.9,151.0 L328.8,149.5 L329.6,151.6 L330.5,148.5 L331.4,147.4 L332.3,145.7 L333.1,146.2 L334.0,146.1 L334.9,146.4 L335.8,145.4 L336.7,145.4 L337.5,145.0 L338.4,143.1 L339.3,141.2 L340.2,140.2 L341.0,140.2 L341.9,138.2 L342.8,138.9 L343.7,137.9 L344.6,138.3 L345.4,136.5 L346.3,137.0 L347.2,135.8 L348.1,137.5 L348.9,138.3 L349.8,139.6 L350.7,138.7 L351.6,136.7 L352.5,137.4 L353.3,137.7 L354.2,139.5 L355.1,139.5 L356.0,138.5 L356.9,138.4 L357.7,140.0 L358.6,141.5 L359.5,138.0 L360.4,136.5 L361.2,135.4 L362.1,134.9 L363.0,134.8 L363.9,134.5 L364.8,132.7 L365.6,132.2 L366.5,132.0 L367.4,133.7 L368.3,132.0 L369.1,130.4 L370.0,130.1 L370.9,129.4 L371.8,128.4 L372.7,129.2 L373.5,128.4 L374.4,127.3 L375.3,128.2 L376.2,128.8 L377.0,127.2 L377.9,127.5 L378.8,127.9 L379.7,128.2 L380.6,131.2 L381.4,129.1 L382.3,128.5 L383.2,127.7 L384.1,126.5 L385.0,125.8 L385.8,126.6 L386.7,125.2 L387.6,123.3 L388.5,123.2 L389.3,123.2 L390.2,121.3 L391.1,121.4 L392.0,123.6 L392.9,125.1 L393.7,126.8 L394.6,126.6 L395.5,123.7 L396.4,123.1 L397.2,123.5 L398.1,126.8 L399.0,123.6 L399.9,122.8 L400.8,122.2 L401.6,122.2 L402.5,121.5 L403.4,121.4 L404.3,121.3 L405.1,122.2 L406.0,119.2 L406.9,121.1 L407.8,120.1 L408.7,119.7 L409.5,117.9 L410.4,117.5 L411.3,118.8 L412.2,118.3 L413.1,118.7 L413.9,119.9 L414.8,118.3 L415.7,117.5 L416.6,118.3 L417.4,118.2 L418.3,116.6 L419.2,117.9 L420.1,119.8 L421.0,121.6 L421.8,123.0 L422.7,122.8 L423.6,124.1 L424.5,129.8 L425.3,125.9 L426.2,127.1 L427.1,123.7 L428.0,121.8 L428.9,121.9 L429.7,118.3 L430.6,119.6 L431.5,118.5 L432.4,117.4 L433.2,117.7 L434.1,117.7 L435.0,115.5 L435.9,114.7 L436.8,114.9 L437.6,114.2 L438.5,113.7 L439.4,114.9 L440.3,112.9 L441.2,112.6 L442.0,113.1 L442.9,113.3 L443.8,112.7 L444.7,111.7 L445.5,110.6 L446.4,110.8 L447.3,110.2 L448.2,111.4 L449.1,110.1 L449.9,108.9 L450.8,107.8 L451.7,109.6 L452.6,109.6 L453.4,111.4 L454.3,108.7 L455.2,108.2 L456.1,109.2 L457.0,108.9 L457.8,108.2 L458.7,109.2 L459.6,108.0 L460.5,108.5 L461.3,108.3 L462.2,108.4 L463.1,109.5 L464.0,110.2 L464.9,109.6 L465.7,109.7 L466.6,110.4 L467.5,111.0 L468.4,112.0 L469.3,113.8 L470.1,111.7 L471.0,109.3 L471.9,106.0 L472.8,104.7 L473.6,103.9 L474.5,101.0 L475.4,101.1 L476.3,100.5 L477.2,98.9 L478.0,101.4 L478.9,100.2 L479.7,98.7 L480.7,101.3 L481.5,100.8 L482.4,99.8 L483.3,102.1 L484.2,103.0 L485.1,102.7 L485.9,100.0 L486.8,99.4 L487.7,100.7 L488.6,100.5 L489.4,100.3 L490.3,100.6 L491.2,100.1 L492.1,98.3 L493.0,97.9 L493.8,97.8 L494.7,100.9 L495.6,101.4 L496.5,102.5 L497.4,105.3 L498.2,103.3 L499.1,109.4 L500.0,105.7 L500.9,105.4 L501.7,106.6 L502.6,103.5 L503.5,103.1 L504.0,103.6" style="fill:none;stroke:var(--qqq);stroke-width:1.45;stroke-linejoin:round"/><path d="M46.0,203.1 L46.9,202.7 L47.8,201.5 L48.6,200.3 L49.5,199.4 L50.4,200.3 L51.3,197.9 L52.1,196.8 L53.0,197.6 L53.9,196.1 L54.8,195.7 L55.7,195.0 L56.5,196.0 L57.4,194.7 L58.3,194.9 L59.2,195.7 L60.0,196.5 L60.9,195.7 L61.8,197.9 L62.7,197.6 L63.6,197.1 L64.4,194.8 L65.3,193.9 L66.2,192.8 L67.1,193.6 L68.0,192.3 L68.8,190.2 L69.7,189.3 L70.6,188.8 L71.5,187.7 L72.3,188.4 L73.2,188.3 L74.1,189.4 L75.0,189.0 L75.9,188.7 L76.7,187.8 L77.6,188.4 L78.5,190.1 L79.4,189.7 L80.2,188.8 L81.1,188.8 L82.0,190.4 L82.9,191.1 L83.8,190.3 L84.6,191.6 L85.5,190.1 L86.4,190.8 L87.3,189.3 L88.1,188.2 L89.0,190.1 L89.9,190.3 L90.8,189.7 L91.7,189.4 L92.5,186.7 L93.4,185.4 L94.3,184.9 L95.2,182.8 L96.1,180.7 L96.9,184.4 L97.8,182.9 L98.7,181.7 L99.6,184.2 L100.4,184.1 L101.3,184.6 L102.2,187.2 L103.1,187.7 L104.0,188.7 L104.8,187.9 L105.7,186.9 L106.6,186.2 L107.5,186.5 L108.3,183.2 L109.2,182.4 L110.1,185.0 L111.0,183.8 L111.9,182.8 L112.7,180.5 L113.6,180.8 L114.5,183.2 L115.4,184.3 L116.2,183.0 L117.1,183.4 L118.0,181.9 L118.9,183.0 L119.8,182.5 L120.6,183.0 L121.5,182.3 L122.4,181.6 L123.3,180.4 L124.2,179.5 L125.0,177.5 L125.9,177.5 L126.8,177.5 L127.7,180.2 L128.5,179.7 L129.4,180.6 L130.3,179.7 L131.2,180.4 L132.1,181.8 L132.9,183.8 L133.8,182.8 L134.7,182.7 L135.6,183.3 L136.4,185.3 L137.3,186.1 L138.2,186.2 L139.1,184.3 L140.0,182.3 L140.8,182.4 L141.7,180.1 L142.6,180.1 L143.5,180.8 L144.3,179.4 L145.2,176.8 L146.1,178.0 L147.0,175.9 L147.9,174.2 L148.7,175.0 L149.6,170.9 L150.5,173.1 L151.4,171.9 L152.3,173.1 L153.1,172.2 L154.0,174.5 L154.9,173.5 L155.8,173.8 L156.6,175.7 L157.5,176.0 L158.4,174.9 L159.3,172.9 L160.2,172.4 L161.0,171.6 L161.9,172.1 L162.8,171.8 L163.7,171.0 L164.5,170.3 L165.4,171.4 L166.3,172.0 L167.2,171.1 L168.1,171.5 L168.9,170.3 L169.8,170.3 L170.7,170.8 L171.6,171.8 L172.4,172.2 L173.3,171.6 L174.2,172.2 L175.1,172.2 L176.0,172.1 L176.8,172.1 L177.7,173.1 L178.6,172.2 L179.5,171.0 L180.4,171.5 L181.2,170.5 L182.1,169.6 L183.0,168.7 L183.9,168.1 L184.7,167.4 L185.6,167.4 L186.5,168.4 L187.4,168.4 L188.3,168.4 L189.1,166.6 L190.0,166.9 L190.9,167.4 L191.8,166.7 L192.6,168.5 L193.5,170.4 L194.4,169.3 L195.3,168.6 L196.2,168.9 L197.0,166.2 L197.9,166.6 L198.8,164.5 L199.7,165.1 L200.5,165.5 L201.4,165.6 L202.3,165.0 L203.2,164.7 L204.1,165.3 L204.9,164.0 L205.8,163.8 L206.7,162.0 L207.6,160.8 L208.5,160.8 L209.3,161.0 L210.2,159.7 L211.1,158.9 L212.0,158.1 L212.8,156.0 L213.7,149.6 L214.6,149.9 L215.5,148.1 L216.4,146.1 L217.2,147.7 L218.1,148.7 L219.0,146.8 L219.9,145.7 L220.7,145.9 L221.6,146.0 L222.5,145.7 L223.4,145.9 L224.3,145.8 L225.1,144.8 L226.0,144.2 L226.9,144.6 L227.8,144.0 L228.6,144.7 L229.4,144.9 L230.4,141.9 L231.3,140.5 L232.2,139.2 L233.0,142.0 L233.9,141.8 L234.8,140.4 L235.7,134.2 L236.6,138.0 L237.4,138.4 L238.3,137.0 L239.2,137.6 L240.1,137.5 L240.9,136.4 L241.8,134.9 L242.7,134.6 L243.6,134.9 L244.5,135.2 L245.3,133.7 L246.2,133.9 L247.1,133.5 L248.0,132.6 L248.8,132.3 L249.7,130.8 L250.6,131.9 L251.5,129.4 L252.4,131.7 L253.2,132.4 L254.1,130.3 L255.0,129.7 L255.9,130.1 L256.7,130.2 L257.6,129.6 L258.5,131.7 L259.4,127.8 L260.3,122.4 L261.1,122.2 L262.0,122.2 L262.9,122.7 L263.8,123.2 L264.7,123.3 L265.5,123.1 L266.4,122.9 L267.3,123.2 L268.2,122.3 L269.0,123.3 L269.9,121.1 L270.8,121.6 L271.7,119.1 L272.6,120.6 L273.4,119.9 L274.3,120.7 L275.2,121.4 L276.1,122.4 L276.9,122.6 L277.8,121.0 L278.7,123.5 L279.6,123.5 L280.5,118.6 L281.3,118.3 L282.2,120.0 L283.1,117.3 L284.0,117.1 L284.8,116.1 L285.7,113.5 L286.6,112.7 L287.5,113.2 L288.4,114.6 L289.2,114.8 L290.1,113.5 L291.0,114.9 L291.9,115.8 L292.8,115.9 L293.6,114.4 L294.5,113.9 L295.4,113.9 L296.3,116.9 L297.1,115.6 L298.0,113.7 L298.9,111.5 L299.8,112.4 L300.7,110.0 L301.5,110.5 L302.4,110.8 L303.3,107.1 L304.2,106.5 L305.0,104.5 L305.9,104.9 L306.8,102.4 L307.7,104.3 L308.6,103.9 L309.4,104.4 L310.3,104.4 L311.2,105.9 L312.1,106.5 L312.9,106.8 L313.8,107.1 L314.7,106.1 L315.6,108.6 L316.5,106.3 L317.3,108.4 L318.2,108.5 L319.1,110.0 L320.0,111.6 L320.9,111.3 L321.7,110.9 L322.6,109.3 L323.5,109.0 L324.4,109.0 L325.2,108.3 L326.1,109.3 L327.0,109.6 L327.9,108.0 L328.8,108.0 L329.6,109.0 L330.5,108.1 L331.4,107.4 L332.3,105.3 L333.1,105.8 L334.0,106.8 L334.9,106.4 L335.8,106.1 L336.7,106.0 L337.5,104.7 L338.4,103.3 L339.3,106.4 L340.2,106.5 L341.0,105.4 L341.9,103.6 L342.8,103.8 L343.7,103.3 L344.6,101.8 L345.4,102.1 L346.3,102.5 L347.2,101.5 L348.1,102.9 L348.9,103.2 L349.8,104.0 L350.7,103.4 L351.6,100.6 L352.5,99.9 L353.3,99.7 L354.2,100.4 L355.1,101.0 L356.0,101.0 L356.9,100.0 L357.7,101.1 L358.6,102.4 L359.5,101.1 L360.4,100.1 L361.2,99.0 L362.1,98.2 L363.0,98.0 L363.9,98.1 L364.8,97.2 L365.6,95.5 L366.5,95.0 L367.4,94.4 L368.3,92.7 L369.1,91.6 L370.0,90.8 L370.9,89.9 L371.8,88.8 L372.7,88.8 L373.5,87.8 L374.4,87.9 L375.3,86.6 L376.2,87.8 L377.0,86.4 L377.9,86.8 L378.8,86.0 L379.7,85.6 L380.6,85.2 L381.4,87.5 L382.3,88.1 L383.2,87.3 L384.1,87.4 L385.0,86.0 L385.8,85.3 L386.7,83.8 L387.6,82.4 L388.5,82.1 L389.3,81.9 L390.2,81.0 L391.1,82.7 L392.0,82.4 L392.9,85.3 L393.7,84.5 L394.6,85.4 L395.5,81.2 L396.4,82.1 L397.2,81.8 L398.1,84.9 L399.0,84.2 L399.9,82.7 L400.8,79.6 L401.6,78.9 L402.5,80.6 L403.4,80.7 L404.3,81.0 L405.1,80.6 L406.0,80.5 L406.9,81.7 L407.8,81.4 L408.7,81.4 L409.5,79.2 L410.4,78.8 L411.3,79.9 L412.2,80.1 L413.1,79.6 L413.9,80.1 L414.8,80.2 L415.7,80.6 L416.6,80.4 L417.4,81.0 L418.3,80.9 L419.2,83.1 L420.1,85.3 L421.0,85.5 L421.8,84.9 L422.7,84.9 L423.6,84.8 L424.5,85.6 L425.3,86.0 L426.2,85.2 L427.1,84.4 L428.0,85.4 L428.9,84.3 L429.7,82.6 L430.6,82.0 L431.5,81.7 L432.4,82.4 L433.2,82.7 L434.1,82.4 L435.0,80.9 L435.9,80.6 L436.8,80.6 L437.6,80.4 L438.5,78.5 L439.4,79.2 L440.3,76.8 L441.2,76.1 L442.0,77.6 L442.9,77.3 L443.8,77.2 L444.7,77.1 L445.5,75.9 L446.4,76.2 L447.3,76.5 L448.2,75.0 L449.1,72.9 L449.9,71.2 L450.8,70.6 L451.7,69.1 L452.6,69.3 L453.4,70.0 L454.3,69.2 L455.2,69.2 L456.1,69.8 L457.0,70.2 L457.8,70.4 L458.7,71.1 L459.6,69.0 L460.5,70.0 L461.3,71.1 L462.2,69.8 L463.1,70.8 L464.0,69.6 L464.9,69.6 L465.7,68.5 L466.6,66.7 L467.5,67.4 L468.4,67.9 L469.3,68.8 L470.1,68.6 L471.0,66.3 L471.9,63.8 L472.8,63.1 L473.6,62.0 L474.5,59.6 L475.4,59.2 L476.3,59.5 L477.2,54.7 L478.0,51.6 L478.9,52.3 L479.7,52.0 L480.7,54.1 L481.5,52.9 L482.4,50.9 L483.3,49.1 L484.2,48.6 L485.1,48.4 L485.9,48.1 L486.8,47.7 L487.7,47.6 L488.6,47.4 L489.4,47.5 L490.3,47.5 L491.2,48.4 L492.1,47.6 L493.0,47.3 L493.8,46.2 L494.7,45.5 L495.6,45.9 L496.5,43.7 L497.4,46.4 L498.2,45.0 L499.1,43.9 L500.0,44.7 L500.9,44.7 L501.7,42.2 L502.6,42.1 L503.5,42.7 L504.0,42.8" style="fill:none;stroke:var(--ink-2);stroke-width:1.35;stroke-dasharray:4 3;stroke-linejoin:round"/><path d="M46.0,203.1 L46.9,201.2 L47.8,200.4 L48.6,200.7 L49.5,200.6 L50.4,200.8 L51.3,200.1 L52.1,198.6 L53.0,197.7 L53.9,197.4 L54.8,196.8 L55.7,196.6 L56.5,197.7 L57.4,197.3 L58.3,197.1 L59.2,197.0 L60.0,197.7 L60.9,195.6 L61.8,194.7 L62.7,195.2 L63.6,196.0 L64.4,194.7 L65.3,194.0 L66.2,194.4 L67.1,194.5 L68.0,193.1 L68.8,195.2 L69.7,194.9 L70.6,192.4 L71.5,191.9 L72.3,193.4 L73.2,194.0 L74.1,194.6 L75.0,196.1 L75.9,195.4 L76.7,194.3 L77.6,193.7 L78.5,194.1 L79.4,193.4 L80.2,192.0 L81.1,190.9 L82.0,190.7 L82.9,190.6 L83.8,190.8 L84.6,190.5 L85.5,190.7 L86.4,190.9 L87.3,190.0 L88.1,190.4 L89.0,189.4 L89.9,188.8 L90.8,189.3 L91.7,189.9 L92.5,187.8 L93.4,187.2 L94.3,187.3 L95.2,184.9 L96.1,188.4 L96.9,191.9 L97.8,189.5 L98.7,188.8 L99.6,190.4 L100.4,187.7 L101.3,188.0 L102.2,192.4 L103.1,191.3 L104.0,192.2 L104.8,190.5 L105.7,189.6 L106.6,189.6 L107.5,190.5 L108.3,187.8 L109.2,188.6 L110.1,188.0 L111.0,186.1 L111.9,185.8 L112.7,184.9 L113.6,184.5 L114.5,185.7 L115.4,184.4 L116.2,182.6 L117.1,183.1 L118.0,179.6 L118.9,178.8 L119.8,178.1 L120.6,177.8 L121.5,177.3 L122.4,177.4 L123.3,178.2 L124.2,178.5 L125.0,178.0 L125.9,177.0 L126.8,175.8 L127.7,178.0 L128.5,178.5 L129.4,180.0 L130.3,179.9 L131.2,178.5 L132.1,177.9 L132.9,177.6 L133.8,176.2 L134.7,176.0 L135.6,176.4 L136.4,177.0 L137.3,175.8 L138.2,174.8 L139.1,174.5 L140.0,174.4 L140.8,174.4 L141.7,173.0 L142.6,173.3 L143.5,172.5 L144.3,172.4 L145.2,170.6 L146.1,171.4 L147.0,172.2 L147.9,170.9 L148.7,171.3 L149.6,171.1 L150.5,171.7 L151.4,172.6 L152.3,170.8 L153.1,173.5 L154.0,173.7 L154.9,174.1 L155.8,174.6 L156.6,175.6 L157.5,175.7 L158.4,176.8 L159.3,174.9 L160.2,177.1 L161.0,175.3 L161.9,176.0 L162.8,176.7 L163.7,173.5 L164.5,173.8 L165.4,174.5 L166.3,175.9 L167.2,176.8 L168.1,175.0 L168.9,174.4 L169.8,174.3 L170.7,173.3 L171.6,174.3 L172.4,175.6 L173.3,175.5 L174.2,174.7 L175.1,173.8 L176.0,173.1 L176.8,172.0 L177.7,171.3 L178.6,171.6 L179.5,171.2 L180.4,169.8 L181.2,169.3 L182.1,167.0 L183.0,167.1 L183.9,166.9 L184.7,164.3 L185.6,163.0 L186.5,163.4 L187.4,164.0 L188.3,161.8 L189.1,162.0 L190.0,162.5 L190.9,168.8 L191.8,166.4 L192.6,167.7 L193.5,171.2 L194.4,168.8 L195.3,167.7 L196.2,166.5 L197.0,163.5 L197.9,162.6 L198.8,163.4 L199.7,162.0 L200.5,161.1 L201.4,161.7 L202.3,161.0 L203.2,161.5 L204.1,163.0 L204.9,160.0 L205.8,160.7 L206.7,158.4 L207.6,157.2 L208.5,157.7 L209.3,158.9 L210.2,160.8 L211.1,160.2 L212.0,160.4 L212.8,159.2 L213.7,158.2 L214.6,158.8 L215.5,160.5 L216.4,160.5 L217.2,161.4 L218.1,161.9 L219.0,158.8 L219.9,159.5 L220.7,158.8 L221.6,161.2 L222.5,156.4 L223.4,156.1 L224.3,156.3 L225.1,155.0 L226.0,154.2 L226.9,153.3 L227.8,152.5 L228.6,153.1 L229.4,152.4 L230.4,152.0 L231.3,149.2 L232.2,144.6 L233.0,145.2 L233.9,142.6 L234.8,141.6 L235.7,142.6 L236.6,142.3 L237.4,141.1 L238.3,141.5 L239.2,145.2 L240.1,145.0 L240.9,143.6 L241.8,141.9 L242.7,141.1 L243.6,140.9 L244.5,141.0 L245.3,139.4 L246.2,139.2 L247.1,138.6 L248.0,137.8 L248.8,137.1 L249.7,134.0 L250.6,135.0 L251.5,133.1 L252.4,132.0 L253.2,131.9 L254.1,131.8 L255.0,129.3 L255.9,129.0 L256.7,126.7 L257.6,126.1 L258.5,125.5 L259.4,125.4 L260.3,125.5 L261.1,128.1 L262.0,129.1 L262.9,128.2 L263.8,129.6 L264.7,128.5 L265.5,127.7 L266.4,127.9 L267.3,124.7 L268.2,123.5 L269.0,124.0 L269.9,123.9 L270.8,125.2 L271.7,126.7 L272.6,125.7 L273.4,123.7 L274.3,121.6 L275.2,121.7 L276.1,123.2 L276.9,122.0 L277.8,123.1 L278.7,123.3 L279.6,123.6 L280.5,124.0 L281.3,123.4 L282.2,122.2 L283.1,120.9 L284.0,120.5 L284.8,118.2 L285.7,118.1 L286.6,117.7 L287.5,115.8 L288.4,116.8 L289.2,119.2 L290.1,117.8 L291.0,117.3 L291.9,117.7 L292.8,117.6 L293.6,115.1 L294.5,117.3 L295.4,117.8 L296.3,120.3 L297.1,116.7 L298.0,116.8 L298.9,114.8 L299.8,114.4 L300.7,114.6 L301.5,114.5 L302.4,117.3 L303.3,116.6 L304.2,115.1 L305.0,115.8 L305.9,117.2 L306.8,115.5 L307.7,117.1 L308.6,116.9 L309.4,115.7 L310.3,115.3 L311.2,114.8 L312.1,113.9 L312.9,112.1 L313.8,112.3 L314.7,112.8 L315.6,111.5 L316.5,111.1 L317.3,110.5 L318.2,111.8 L319.1,111.9 L320.0,111.1 L320.9,111.3 L321.7,111.5 L322.6,110.1 L323.5,111.2 L324.4,111.1 L325.2,110.8 L326.1,113.1 L327.0,114.5 L327.9,116.6 L328.8,115.5 L329.6,116.7 L330.5,114.2 L331.4,112.6 L332.3,112.4 L333.1,109.3 L334.0,108.7 L334.9,108.8 L335.8,107.6 L336.7,105.7 L337.5,102.4 L338.4,100.8 L339.3,101.4 L340.2,100.4 L341.0,100.6 L341.9,100.3 L342.8,99.8 L343.7,99.7 L344.6,100.9 L345.4,99.7 L346.3,100.1 L347.2,97.7 L348.1,99.2 L348.9,94.2 L349.8,93.5 L350.7,92.6 L351.6,91.4 L352.5,89.7 L353.3,90.1 L354.2,92.7 L355.1,93.4 L356.0,90.6 L356.9,87.8 L357.7,89.4 L358.6,93.2 L359.5,91.4 L360.4,89.2 L361.2,89.0 L362.1,88.3 L363.0,90.0 L363.9,88.7 L364.8,90.5 L365.6,89.0 L366.5,88.7 L367.4,87.8 L368.3,85.4 L369.1,84.9 L370.0,83.4 L370.9,84.2 L371.8,80.0 L372.7,79.3 L373.5,78.0 L374.4,78.6 L375.3,79.7 L376.2,79.0 L377.0,76.8 L377.9,76.5 L378.8,76.1 L379.7,76.5 L380.6,78.0 L381.4,74.9 L382.3,75.6 L383.2,74.4 L384.1,72.9 L385.0,71.8 L385.8,71.7 L386.7,70.4 L387.6,69.1 L388.5,68.5 L389.3,67.5 L390.2,66.1 L391.1,65.7 L392.0,69.7 L392.9,73.0 L393.7,73.1 L394.6,70.3 L395.5,69.3 L396.4,67.9 L397.2,68.0 L398.1,71.7 L399.0,70.0 L399.9,69.2 L400.8,70.6 L401.6,69.9 L402.5,68.9 L403.4,69.1 L404.3,69.7 L405.1,71.3 L406.0,69.9 L406.9,73.7 L407.8,74.8 L408.7,72.4 L409.5,70.5 L410.4,69.6 L411.3,70.1 L412.2,69.4 L413.1,69.6 L413.9,68.9 L414.8,71.0 L415.7,68.3 L416.6,66.4 L417.4,66.7 L418.3,67.8 L419.2,67.6 L420.1,67.3 L421.0,68.8 L421.8,70.5 L422.7,69.8 L423.6,70.2 L424.5,73.4 L425.3,73.6 L426.2,70.1 L427.1,68.7 L428.0,70.0 L428.9,72.6 L429.7,71.6 L430.6,72.9 L431.5,71.5 L432.4,70.0 L433.2,68.1 L434.1,71.3 L435.0,69.0 L435.9,68.7 L436.8,68.1 L437.6,68.1 L438.5,65.5 L439.4,67.8 L440.3,70.8 L441.2,67.7 L442.0,67.0 L442.9,65.3 L443.8,61.8 L444.7,60.1 L445.5,58.4 L446.4,60.3 L447.3,57.1 L448.2,58.4 L449.1,57.0 L449.9,55.5 L450.8,52.0 L451.7,50.7 L452.6,48.4 L453.4,45.2 L454.3,42.8 L455.2,44.2 L456.1,45.0 L457.0,44.4 L457.8,43.7 L458.7,43.4 L459.6,42.7 L460.5,43.3 L461.3,42.8 L462.2,42.6 L463.1,43.4 L464.0,45.3 L464.9,45.3 L465.7,43.9 L466.6,45.4 L467.5,45.2 L468.4,47.4 L469.3,48.2 L470.1,46.4 L471.0,46.3 L471.9,44.6 L472.8,46.4 L473.6,40.8 L474.5,40.0 L475.4,38.8 L476.3,38.3 L477.2,37.9 L478.0,37.9 L478.9,38.5 L479.7,38.8 L480.7,38.3 L481.5,36.0 L482.4,35.0 L483.3,36.0 L484.2,37.5 L485.1,36.0 L485.9,35.3 L486.8,36.0 L487.7,34.3 L488.6,36.1 L489.4,38.2 L490.3,39.1 L491.2,37.3 L492.1,37.0 L493.0,38.0 L493.8,36.5 L494.7,35.8 L495.6,35.6 L496.5,35.0 L497.4,36.3 L498.2,34.4 L499.1,36.3 L500.0,34.1 L500.9,33.5 L501.7,34.4 L502.6,35.6 L503.5,34.9 L504.0,34.9" style="fill:none;stroke:var(--accent);stroke-width:1.75;stroke-linejoin:round"/><path d="M46.0,203.1 L46.9,202.0 L47.8,201.0 L48.6,200.5 L49.5,200.0 L50.4,200.6 L51.3,199.0 L52.1,197.7 L53.0,197.7 L53.9,196.8 L54.8,196.3 L55.7,195.8 L56.5,196.8 L57.4,196.0 L58.3,196.0 L59.2,196.3 L60.0,197.1 L60.9,195.7 L61.8,196.3 L62.7,196.4 L63.6,196.6 L64.4,194.8 L65.3,193.9 L66.2,193.6 L67.1,194.0 L68.0,192.7 L68.8,192.6 L69.7,192.0 L70.6,190.6 L71.5,189.7 L72.3,190.8 L73.2,191.1 L74.1,192.0 L75.0,192.5 L75.9,192.0 L76.7,191.0 L77.6,191.0 L78.5,192.0 L79.4,191.5 L80.2,190.3 L81.1,189.8 L82.0,190.6 L82.9,190.8 L83.8,190.6 L84.6,191.0 L85.5,190.4 L86.4,190.8 L87.3,189.6 L88.1,189.3 L89.0,189.8 L89.9,189.5 L90.8,189.5 L91.7,189.6 L92.5,187.3 L93.4,186.3 L94.3,186.1 L95.2,183.8 L96.1,184.4 L96.9,188.0 L97.8,186.1 L98.7,185.1 L99.6,187.2 L100.4,185.9 L101.3,186.3 L102.2,189.7 L103.1,189.5 L104.0,190.4 L104.8,189.2 L105.7,188.2 L106.6,187.9 L107.5,188.5 L108.3,185.5 L109.2,185.4 L110.1,186.5 L111.0,185.0 L111.9,184.3 L112.7,182.6 L113.6,182.6 L114.5,184.4 L115.4,184.3 L116.2,182.8 L117.1,183.2 L118.0,180.7 L118.9,180.9 L119.8,180.2 L120.6,180.3 L121.5,179.7 L122.4,179.5 L123.3,179.3 L124.2,179.0 L125.0,177.7 L125.9,177.2 L126.8,176.6 L127.7,179.1 L128.5,179.1 L129.4,180.3 L130.3,179.8 L131.2,179.4 L132.1,179.8 L132.9,180.6 L133.8,179.4 L134.7,179.2 L135.6,179.7 L136.4,181.0 L137.3,180.7 L138.2,180.3 L139.1,179.2 L140.0,178.2 L140.8,178.2 L141.7,176.5 L142.6,176.6 L143.5,176.5 L144.3,175.8 L145.2,173.6 L146.1,174.6 L147.0,174.0 L147.9,172.5 L148.7,173.1 L149.6,171.0 L150.5,172.4 L151.4,172.3 L152.3,171.9 L153.1,172.8 L154.0,174.1 L154.9,173.8 L155.8,174.2 L156.6,175.6 L157.5,175.9 L158.4,175.8 L159.3,173.9 L160.2,174.7 L161.0,173.4 L161.9,174.0 L162.8,174.2 L163.7,172.2 L164.5,172.0 L165.4,172.9 L166.3,173.9 L167.2,173.9 L168.1,173.3 L168.9,172.3 L169.8,172.2 L170.7,172.0 L171.6,173.0 L172.4,173.9 L173.3,173.5 L174.2,173.4 L175.1,173.0 L176.0,172.6 L176.8,172.1 L177.7,172.2 L178.6,171.9 L179.5,171.1 L180.4,170.7 L181.2,169.9 L182.1,168.3 L183.0,167.9 L183.9,167.5 L184.7,165.8 L185.6,165.2 L186.5,165.8 L187.4,166.2 L188.3,165.0 L189.1,164.3 L190.0,164.6 L190.9,168.1 L191.8,166.6 L192.6,168.1 L193.5,170.8 L194.4,169.0 L195.3,168.1 L196.2,167.7 L197.0,164.9 L197.9,164.6 L198.8,164.0 L199.7,163.5 L200.5,163.3 L201.4,163.6 L202.3,162.9 L203.2,163.1 L204.1,164.1 L204.9,161.9 L205.8,162.3 L206.7,160.2 L207.6,159.0 L208.5,159.2 L209.3,159.9 L210.2,160.3 L211.1,159.5 L212.0,159.2 L212.8,157.6 L213.7,153.8 L214.6,154.1 L215.5,154.0 L216.4,152.8 L217.2,154.1 L218.1,154.9 L219.0,152.5 L219.9,152.2 L220.7,152.0 L221.6,153.1 L222.5,150.8 L223.4,150.8 L224.3,150.8 L225.1,149.7 L226.0,149.0 L226.9,148.8 L227.8,148.1 L228.6,148.7 L229.4,148.5 L230.4,146.7 L231.3,144.7 L232.2,141.8 L233.0,143.6 L233.9,142.2 L234.8,141.0 L235.7,138.2 L236.6,140.1 L237.4,139.8 L238.3,139.2 L239.2,141.2 L240.1,141.1 L240.9,139.9 L241.8,138.3 L242.7,137.7 L243.6,137.8 L244.5,138.1 L245.3,136.5 L246.2,136.5 L247.1,136.0 L248.0,135.1 L248.8,134.7 L249.7,132.4 L250.6,133.4 L251.5,131.2 L252.4,131.8 L253.2,132.1 L254.1,131.1 L255.0,129.5 L255.9,129.6 L256.7,128.4 L257.6,127.9 L258.5,128.5 L259.4,126.6 L260.3,123.9 L261.1,125.1 L262.0,125.6 L262.9,125.4 L263.8,126.3 L264.7,125.8 L265.5,125.4 L266.4,125.3 L267.3,123.9 L268.2,122.9 L269.0,123.6 L269.9,122.4 L270.8,123.4 L271.7,122.8 L272.6,123.1 L273.4,121.7 L274.3,121.2 L275.2,121.6 L276.1,122.8 L276.9,122.3 L277.8,122.1 L278.7,123.4 L279.6,123.5 L280.5,121.3 L281.3,120.8 L282.2,121.1 L283.1,119.0 L284.0,118.8 L284.8,117.2 L285.7,115.7 L286.6,115.2 L287.5,114.5 L288.4,115.7 L289.2,116.9 L290.1,115.6 L291.0,116.1 L291.9,116.7 L292.8,116.7 L293.6,114.8 L294.5,115.6 L295.4,115.8 L296.3,118.6 L297.1,116.1 L298.0,115.2 L298.9,113.1 L299.8,113.4 L300.7,112.3 L301.5,112.5 L302.4,114.0 L303.3,111.6 L304.2,110.6 L305.0,109.8 L305.9,110.7 L306.8,108.6 L307.7,110.3 L308.6,110.0 L309.4,109.8 L310.3,109.6 L311.2,110.2 L312.1,110.1 L312.9,109.4 L313.8,109.6 L314.7,109.4 L315.6,110.0 L316.5,108.7 L317.3,109.5 L318.2,110.1 L319.1,111.0 L320.0,111.3 L320.9,111.3 L321.7,111.2 L322.6,109.7 L323.5,110.1 L324.4,110.0 L325.2,109.5 L326.1,111.2 L327.0,112.0 L327.9,112.1 L328.8,111.6 L329.6,112.7 L330.5,111.1 L331.4,109.9 L332.3,108.7 L333.1,107.5 L334.0,107.8 L334.9,107.6 L335.8,106.8 L336.7,105.9 L337.5,103.6 L338.4,102.0 L339.3,103.9 L340.2,103.3 L341.0,103.0 L341.9,101.9 L342.8,101.8 L343.7,101.5 L344.6,101.3 L345.4,100.9 L346.3,101.3 L347.2,99.6 L348.1,101.0 L348.9,98.5 L349.8,98.5 L350.7,97.8 L351.6,95.8 L352.5,94.6 L353.3,94.7 L354.2,96.4 L355.1,97.1 L356.0,95.6 L356.9,93.5 L357.7,94.9 L358.6,97.6 L359.5,96.0 L360.4,94.4 L361.2,93.8 L362.1,93.0 L363.0,93.9 L363.9,93.2 L364.8,93.7 L365.6,92.2 L366.5,91.7 L367.4,91.0 L368.3,88.9 L369.1,88.2 L370.0,87.0 L370.9,86.9 L371.8,84.2 L372.7,83.9 L373.5,82.7 L374.4,83.0 L375.3,83.0 L376.2,83.3 L377.0,81.4 L377.9,81.4 L378.8,80.8 L379.7,80.8 L380.6,81.5 L381.4,80.9 L382.3,81.5 L383.2,80.5 L384.1,79.7 L385.0,78.4 L385.8,78.1 L386.7,76.7 L387.6,75.3 L388.5,74.9 L389.3,74.2 L390.2,73.0 L391.1,73.6 L392.0,75.7 L392.9,78.8 L393.7,78.5 L394.6,77.3 L395.5,74.9 L396.4,74.6 L397.2,74.5 L398.1,77.9 L399.0,76.7 L399.9,75.6 L400.8,75.0 L401.6,74.2 L402.5,74.4 L403.4,74.6 L404.3,75.1 L405.1,75.8 L406.0,75.0 L406.9,77.6 L407.8,78.0 L408.7,76.7 L409.5,74.7 L410.4,74.0 L411.3,74.8 L412.2,74.5 L413.1,74.4 L413.9,74.2 L414.8,75.4 L415.7,74.1 L416.6,72.9 L417.4,73.4 L418.3,74.0 L419.2,74.8 L420.1,75.6 L421.0,76.5 L421.8,77.3 L422.7,76.8 L423.6,77.0 L424.5,79.2 L425.3,79.4 L426.2,77.1 L427.1,75.9 L428.0,77.2 L428.9,78.2 L429.7,76.8 L430.6,77.3 L431.5,76.3 L432.4,75.8 L433.2,74.9 L434.1,76.6 L435.0,74.6 L435.9,74.3 L436.8,74.0 L437.6,73.9 L438.5,71.6 L439.4,73.2 L440.3,73.7 L441.2,71.7 L442.0,72.0 L442.9,70.9 L443.8,69.0 L444.7,68.0 L445.5,66.5 L446.4,67.7 L447.3,65.9 L448.2,66.1 L449.1,64.4 L449.9,62.8 L450.8,60.6 L451.7,59.1 L452.6,57.9 L453.4,56.2 L454.3,54.4 L455.2,55.3 L456.1,56.0 L457.0,55.8 L457.8,55.4 L458.7,55.5 L459.6,54.3 L460.5,55.0 L461.3,55.1 L462.2,54.5 L463.1,55.4 L464.0,56.1 L464.9,56.1 L465.7,54.9 L466.6,55.0 L467.5,55.1 L468.4,56.7 L469.3,57.5 L470.1,56.4 L471.0,55.4 L471.9,53.4 L472.8,54.1 L473.6,50.4 L474.5,48.9 L475.4,48.1 L476.3,47.9 L477.2,45.6 L478.0,44.3 L478.9,45.0 L479.7,45.0 L480.7,45.6 L481.5,43.8 L482.4,42.4 L483.3,42.1 L484.2,42.8 L485.1,41.9 L485.9,41.3 L486.8,41.5 L487.7,40.6 L488.6,41.4 L489.4,42.7 L490.3,43.2 L491.2,42.6 L492.1,42.0 L493.0,42.5 L493.8,41.1 L494.7,40.5 L495.6,40.5 L496.5,39.2 L497.4,41.1 L498.2,39.5 L499.1,40.0 L500.0,39.2 L500.9,38.8 L501.7,38.2 L502.6,38.8 L503.5,38.7 L504.0,38.7" style="fill:none;stroke:var(--fw);stroke-width:2.25;stroke-linejoin:round"/><path d="M46.0,242.0 L46.5,242.0 L46.9,242.0 L47.5,242.0 L47.6,242.4 L47.8,242.0 L48.3,242.7 L48.6,242.0 L49.0,242.0 L49.3,242.0 L49.5,242.0 L50.0,244.4 L50.4,242.2 L50.8,242.0 L51.3,242.0 L52.0,242.1 L52.1,242.0 L52.9,242.9 L53.0,242.5 L53.4,242.2 L53.8,243.2 L53.9,242.8 L54.4,243.8 L54.8,242.1 L55.3,242.6 L55.7,242.3 L56.2,245.8 L56.5,244.2 L56.9,243.8 L57.4,242.2 L58.0,243.0 L58.3,243.0 L59.0,245.9 L59.2,245.9 L59.7,244.3 L59.8,243.9 L60.0,242.1 L60.6,242.0 L60.7,242.3 L60.9,242.0 L61.6,242.8 L61.8,242.0 L62.2,242.0 L62.6,242.2 L62.7,242.0 L63.3,248.3 L63.4,246.2 L63.6,245.2 L63.9,243.1 L64.4,242.0 L64.9,242.0 L65.1,242.1 L65.3,242.0 L65.8,243.0 L66.2,248.2 L67.1,250.7 L67.5,246.7 L67.6,248.6 L68.0,245.3 L68.7,251.7 L68.8,251.6 L69.2,254.1 L69.3,254.1 L69.7,251.4 L70.1,249.8 L70.2,249.1 L70.6,243.8 L71.0,243.7 L71.5,242.1 L72.3,243.8 L72.7,244.8 L73.1,244.5 L73.2,244.1 L74.0,248.6 L74.1,246.7 L75.0,248.2 L75.4,248.5 L75.9,247.0 L76.2,246.2 L76.4,245.2 L76.7,242.3 L77.4,243.8 L77.6,245.4 L78.4,243.5 L78.5,242.6 L78.9,242.9 L79.4,245.0 L79.7,247.6 L80.2,243.1 L80.6,242.9 L81.1,242.0 L81.9,242.5 L82.0,242.0 L82.8,243.2 L82.9,242.5 L83.4,243.7 L83.6,245.5 L83.8,242.0 L84.3,242.0 L84.5,242.6 L84.6,242.0 L85.0,242.0 L85.5,243.3 L86.1,245.1 L86.4,242.9 L86.8,243.1 L87.3,242.0 L87.9,246.3 L88.1,245.3 L88.5,248.1 L88.9,246.1 L89.0,245.0 L89.5,243.4 L89.9,242.0 L90.8,244.0 L91.2,244.0 L91.7,246.5 L92.2,242.2 L92.5,242.0 L93.2,242.6 L93.3,242.0 L93.4,242.0 L93.9,242.7 L94.3,242.0 L94.9,243.6 L95.0,243.7 L95.2,242.0 L95.9,246.3 L96.1,251.1 L96.8,267.3 L96.9,263.5 L97.3,259.5 L97.8,250.6 L98.3,250.2 L98.6,250.9 L98.7,246.0 L99.4,251.3 L99.6,249.1 L99.9,246.5 L100.4,242.0 L101.3,246.3 L102.2,263.8 L102.8,265.5 L103.1,261.4 L103.5,268.0 L104.0,266.4 L104.3,264.9 L104.8,259.7 L105.2,257.9 L105.7,258.4 L106.2,263.8 L106.3,263.6 L106.6,258.7 L107.0,260.3 L107.3,259.1 L107.5,254.7 L107.8,252.7 L108.0,253.0 L108.3,248.2 L109.0,248.8 L109.2,251.0 L109.7,250.0 L109.9,248.0 L110.1,247.8 L110.6,248.9 L110.7,247.1 L111.0,243.5 L111.5,242.0 L111.7,244.0 L111.9,244.0 L112.2,243.3 L112.7,242.9 L113.6,244.7 L114.2,252.5 L114.4,250.5 L114.5,249.8 L115.0,251.0 L115.1,251.0 L115.4,244.3 L116.0,243.3 L116.2,242.0 L117.1,243.8 L118.0,249.0 L118.4,252.4 L118.6,249.7 L118.9,245.7 L119.3,244.3 L119.8,245.1 L120.4,246.9 L120.5,246.1 L120.6,246.0 L121.0,246.2 L121.1,245.3 L121.5,242.5 L122.3,242.4 L122.4,242.1 L123.1,248.5 L123.3,249.5 L123.7,248.6 L123.8,246.8 L124.2,245.6 L124.5,249.2 L125.0,246.0 L125.4,245.3 L125.9,242.8 L126.3,242.3 L126.8,250.3 L127.5,264.3 L127.7,258.0 L128.0,260.8 L128.5,259.8 L129.2,270.0 L129.4,268.2 L129.8,272.8 L129.9,269.2 L130.3,264.6 L130.7,265.2 L130.8,263.5 L131.2,261.8 L131.8,270.1 L132.1,267.1 L132.6,278.2 L132.9,278.1 L133.3,273.2 L133.8,264.6 L134.4,269.5 L134.7,275.2 L135.6,275.6 L136.4,293.5 L136.8,298.4 L136.9,298.4 L137.3,285.8 L138.1,290.0 L138.2,281.4 L138.6,279.0 L139.1,275.5 L139.5,277.4 L140.0,269.4 L140.5,273.8 L140.8,269.6 L141.2,272.3 L141.3,274.3 L141.7,266.5 L142.5,265.5 L142.6,265.0 L143.0,265.2 L143.5,260.5 L144.2,261.0 L144.3,259.3 L145.1,258.9 L145.2,257.3 L146.1,261.6 L146.5,256.8 L147.0,252.0 L147.4,251.4 L147.9,251.3 L148.5,252.2 L148.6,251.6 L148.7,249.8 L149.1,246.6 L149.6,243.2 L150.1,243.4 L150.5,242.0 L150.9,242.0 L151.2,242.0 L151.4,242.0 L151.8,242.0 L152.0,242.8 L152.3,242.0 L153.0,245.8 L153.1,242.0 L153.9,250.2 L154.0,249.9 L154.4,258.2 L154.5,255.7 L154.9,252.4 L155.3,256.4 L155.8,258.8 L156.6,264.2 L157.0,269.2 L157.1,263.0 L157.5,255.0 L158.1,253.4 L158.4,253.0 L158.8,251.5 L159.3,245.3 L159.8,249.5 L160.2,247.1 L160.5,243.9 L161.0,242.5 L161.4,244.2 L161.9,242.0 L162.8,246.0 L163.2,244.1 L163.5,244.3 L163.7,242.0 L164.0,242.8 L164.5,252.1 L164.9,260.4 L165.4,253.1 L166.2,258.1 L166.3,254.4 L167.2,258.7 L167.7,255.8 L168.1,251.9 L168.6,254.2 L168.9,246.7 L169.4,247.9 L169.8,245.5 L170.3,245.4 L170.7,247.7 L171.6,252.0 L172.2,255.8 L172.4,249.7 L173.0,254.0 L173.1,251.7 L173.3,246.8 L173.7,246.8 L174.2,246.1 L174.7,245.9 L175.0,243.0 L175.1,242.0 L175.6,243.9 L176.0,242.0 L176.3,242.0 L176.6,242.6 L176.8,242.0 L177.2,242.3 L177.7,242.0 L178.1,242.0 L178.5,244.0 L178.6,243.9 L179.5,243.1 L180.0,247.6 L180.4,243.2 L180.9,244.6 L181.0,243.3 L181.2,242.0 L181.6,242.0 L182.1,242.0 L182.7,242.0 L183.0,242.2 L183.5,243.4 L183.9,244.3 L184.4,242.7 L184.5,242.0 L184.7,242.6 L185.2,243.0 L185.5,242.0 L185.6,242.0 L186.5,244.1 L186.9,249.1 L187.4,248.1 L187.8,244.4 L188.3,243.1 L189.0,242.3 L189.1,242.0 L190.0,249.0 L190.8,274.7 L190.9,274.5 L191.4,270.7 L191.8,272.2 L192.5,304.3 L192.6,288.6 L193.0,312.6 L193.5,311.2 L193.9,311.1 L194.4,295.5 L194.8,288.5 L195.0,298.7 L195.3,297.6 L195.7,283.8 L195.8,283.9 L196.2,279.3 L196.5,277.0 L197.0,264.2 L197.5,275.0 L197.9,265.7 L198.4,268.1 L198.8,266.8 L199.2,264.2 L199.5,257.3 L199.7,254.2 L200.3,259.9 L200.5,255.8 L201.1,252.1 L201.4,249.1 L201.9,249.8 L202.1,248.5 L202.3,245.3 L202.7,244.5 L203.1,243.7 L203.2,242.0 L203.9,254.3 L204.1,252.4 L204.4,249.5 L204.9,244.0 L205.8,250.6 L206.2,248.0 L206.7,242.0 L207.2,243.7 L207.6,242.0 L207.9,247.1 L208.3,246.5 L208.5,246.3 L209.3,252.4 L209.8,251.2 L210.2,242.9 L210.6,242.0 L211.1,244.9 L211.6,250.5 L212.0,244.2 L212.3,242.0 L212.6,243.7 L212.8,242.0 L213.2,242.0 L213.6,242.8 L213.7,242.0 L214.6,257.7 L215.0,257.7 L215.1,268.8 L215.5,268.4 L215.9,264.6 L216.4,271.3 L217.0,273.2 L217.1,272.2 L217.2,267.2 L218.1,264.9 L218.6,264.2 L219.0,255.6 L219.7,252.0 L219.9,253.3 L220.2,257.2 L220.7,256.4 L221.4,267.1 L221.6,269.0 L222.0,268.5 L222.5,248.3 L223.0,257.5 L223.1,252.3 L223.4,251.3 L224.0,252.0 L224.3,251.8 L224.6,251.8 L225.1,244.7 L225.5,244.2 L226.0,242.0 L226.6,247.6 L226.8,246.6 L226.9,247.2 L227.3,245.4 L227.8,242.7 L228.3,242.5 L228.4,243.8 L228.6,242.7 L229.0,242.0 L229.3,242.0 L229.4,242.0 L230.2,246.9 L230.4,242.0 L230.9,246.0 L231.3,247.6 L231.7,247.6 L232.2,242.7 L233.0,252.6 L233.4,246.6 L233.9,242.0 L234.4,242.1 L234.5,242.6 L234.8,242.0 L235.3,242.7 L235.7,246.0 L236.4,259.4 L236.6,258.4 L237.3,265.8 L237.4,262.4 L237.8,268.8 L237.9,260.1 L238.3,257.4 L239.1,259.9 L239.2,259.1 L239.8,259.8 L239.9,260.2 L240.1,256.7 L240.6,258.0 L240.9,250.4 L241.3,245.7 L241.4,245.8 L241.8,242.0 L242.3,242.0 L242.4,245.0 L242.7,242.0 L243.5,246.9 L243.6,243.9 L244.5,244.9 L245.0,250.6 L245.1,251.4 L245.3,247.6 L246.0,260.2 L246.1,258.4 L246.2,253.3 L246.7,256.3 L246.8,256.0 L247.1,252.8 L247.5,248.9 L247.8,248.6 L248.0,247.8 L248.7,250.7 L248.8,246.6 L249.2,245.9 L249.7,242.6 L250.4,244.5 L250.6,243.9 L251.0,242.4 L251.5,242.3 L252.0,242.0 L252.1,242.4 L252.4,242.0 L253.1,243.5 L253.2,242.0 L253.6,242.0 L254.1,245.7 L254.5,247.7 L255.0,242.0 L255.5,244.7 L255.9,244.6 L256.2,244.6 L256.7,243.1 L257.4,244.3 L257.6,242.6 L258.3,247.0 L258.5,243.3 L258.9,242.0 L259.3,243.6 L259.4,242.0 L259.9,242.2 L260.0,242.0 L260.3,242.0 L261.1,245.6 L262.0,247.4 L262.4,252.4 L262.6,249.8 L262.9,247.4 L263.5,256.5 L263.6,257.4 L263.8,255.9 L264.1,260.8 L264.7,255.3 L265.2,257.9 L265.5,250.3 L265.9,247.9 L266.4,246.9 L266.8,244.4 L267.3,242.0 L267.7,242.0 L268.2,242.0 L268.8,247.6 L269.0,244.4 L269.4,244.5 L269.5,242.7 L269.9,242.0 L270.8,249.8 L271.3,248.2 L271.7,254.8 L272.1,252.9 L272.6,245.7 L273.1,251.7 L273.4,253.7 L273.8,256.0 L274.3,246.0 L275.2,245.5 L275.8,253.8 L276.1,256.5 L276.8,257.8 L276.9,256.4 L277.3,256.4 L277.8,273.8 L278.6,280.2 L278.7,273.7 L279.5,272.6 L279.6,269.9 L280.0,271.6 L280.5,276.6 L280.8,276.3 L281.3,280.0 L282.0,287.4 L282.1,280.6 L282.2,277.4 L282.6,276.7 L283.1,282.6 L283.6,291.1 L284.0,290.5 L284.3,294.3 L284.5,288.2 L284.8,273.9 L285.2,274.5 L285.7,268.8 L286.5,266.8 L286.6,267.2 L287.4,272.0 L287.5,275.0 L288.2,281.6 L288.4,281.6 L289.2,289.6 L289.9,294.9 L290.1,297.1 L291.0,299.5 L291.5,304.7 L291.7,310.6 L291.9,304.0 L292.6,311.6 L292.8,312.2 L293.3,313.0 L293.6,299.6 L294.3,301.5 L294.5,301.4 L295.4,312.1 L296.1,322.8 L296.3,320.8 L296.6,320.8 L297.1,308.2 L297.9,317.0 L298.0,315.9 L298.4,315.9 L298.9,307.7 L299.4,313.3 L299.5,313.7 L299.8,309.9 L300.2,311.4 L300.3,305.9 L300.7,303.6 L301.2,308.3 L301.3,300.7 L301.5,295.4 L302.0,296.1 L302.4,291.5 L302.9,294.4 L303.0,288.9 L303.3,286.2 L304.0,286.9 L304.2,290.8 L305.0,300.3 L305.7,305.3 L305.9,307.8 L306.3,307.8 L306.4,309.1 L306.8,300.5 L307.7,311.4 L308.3,314.7 L308.6,319.6 L308.9,320.3 L309.4,324.7 L309.8,320.8 L310.3,323.6 L311.1,323.7 L311.2,328.7 L311.9,323.6 L312.1,319.7 L312.4,317.8 L312.8,321.3 L312.9,316.1 L313.4,319.9 L313.7,328.9 L313.8,326.3 L314.5,327.1 L314.6,315.2 L314.7,312.0 L315.2,311.1 L315.5,313.9 L315.6,313.9 L316.0,315.7 L316.5,312.6 L317.0,316.5 L317.3,309.1 L318.0,316.5 L318.2,315.6 L319.1,320.4 L319.6,322.9 L319.8,324.6 L320.0,324.2 L320.6,328.7 L320.7,324.8 L320.9,324.9 L321.6,327.8 L321.7,323.4 L322.1,322.3 L322.2,320.9 L322.6,315.8 L323.4,319.4 L323.5,314.8 L323.9,310.9 L324.1,311.7 L324.4,306.4 L324.7,310.1 L324.9,307.4 L325.2,300.3 L326.1,304.3 L327.0,303.4 L327.9,309.1 L328.4,308.1 L328.5,309.5 L328.8,304.3 L329.6,311.2 L330.0,309.8 L330.1,305.7 L330.5,300.8 L330.9,300.1 L331.4,297.1 L331.9,299.4 L332.0,295.9 L332.3,290.9 L332.9,294.0 L333.1,292.6 L333.6,294.0 L333.8,295.7 L334.0,292.3 L334.6,292.2 L334.8,293.7 L334.9,293.5 L335.4,297.6 L335.5,296.5 L335.8,289.9 L336.3,291.8 L336.5,293.8 L336.7,289.6 L337.2,290.4 L337.5,288.3 L337.9,287.2 L338.4,281.2 L339.0,284.2 L339.3,273.9 L339.9,274.1 L340.2,270.0 L340.8,273.6 L341.0,270.1 L341.4,266.4 L341.9,261.8 L342.6,265.2 L342.8,264.8 L343.2,267.8 L343.7,260.6 L344.6,262.5 L344.9,262.4 L345.1,261.3 L345.4,254.6 L346.3,256.7 L346.7,256.3 L347.2,251.8 L347.9,257.8 L348.1,258.9 L348.4,257.0 L348.9,262.5 L349.8,267.5 L350.2,264.0 L350.6,265.6 L350.7,263.9 L351.1,262.2 L351.6,255.5 L352.2,257.3 L352.3,258.9 L352.5,258.6 L353.3,259.7 L354.1,267.4 L354.2,267.4 L354.7,269.7 L355.1,267.1 L355.6,269.2 L356.0,263.1 L356.4,262.0 L356.9,262.8 L357.7,269.4 L358.5,276.2 L358.6,275.2 L359.0,272.8 L359.1,271.7 L359.5,261.3 L359.9,260.4 L360.4,254.7 L360.7,255.4 L361.0,250.2 L361.2,249.9 L361.6,247.0 L361.7,248.4 L362.1,247.8 L362.9,248.2 L363.0,247.5 L363.4,249.7 L363.6,250.5 L363.9,246.1 L364.3,244.0 L364.8,242.0 L365.1,242.0 L365.4,245.7 L365.6,242.5 L366.4,242.1 L366.5,243.2 L367.3,251.1 L367.4,250.9 L367.8,245.9 L368.3,243.2 L368.9,244.6 L369.1,242.0 L369.6,242.0 L370.0,243.5 L370.7,248.5 L370.9,242.0 L371.3,242.3 L371.4,242.8 L371.8,242.0 L372.3,246.8 L372.5,243.4 L372.7,245.7 L373.2,247.5 L373.3,248.5 L373.5,242.7 L374.2,243.6 L374.3,242.0 L374.4,242.0 L374.9,247.3 L375.0,245.8 L375.3,245.7 L375.7,246.6 L376.2,248.5 L376.5,246.2 L377.0,242.0 L377.6,243.7 L377.8,243.3 L377.9,243.3 L378.7,248.1 L378.8,245.3 L379.3,244.3 L379.7,246.5 L380.6,259.6 L380.9,257.3 L381.3,254.2 L381.4,250.5 L381.8,249.6 L382.1,255.8 L382.3,248.0 L382.7,245.4 L382.9,245.5 L383.2,244.4 L383.6,243.8 L384.1,242.6 L384.8,243.2 L385.0,242.0 L385.7,246.4 L385.8,246.8 L386.2,245.5 L386.3,244.9 L386.7,242.3 L387.1,242.0 L387.6,242.0 L388.2,242.0 L388.5,244.6 L388.8,247.3 L389.3,244.7 L389.7,243.3 L390.0,242.0 L390.2,242.0 L391.0,247.4 L391.1,246.0 L391.9,253.5 L392.0,255.6 L392.7,264.0 L392.9,261.7 L393.4,264.3 L393.7,268.7 L394.1,275.2 L394.4,275.5 L394.6,267.8 L395.0,267.4 L395.5,255.7 L395.9,252.7 L396.2,255.8 L396.4,253.3 L397.1,257.9 L397.2,255.1 L398.1,268.7 L398.5,265.9 L399.0,255.6 L399.5,256.5 L399.6,257.5 L399.9,252.1 L400.3,251.5 L400.8,249.6 L401.3,252.3 L401.5,252.2 L401.6,249.4 L402.0,251.9 L402.3,246.5 L402.5,246.4 L403.0,247.6 L403.1,247.6 L403.4,245.8 L404.0,248.8 L404.1,246.9 L404.3,245.4 L405.0,251.1 L405.1,249.3 L405.5,250.0 L405.8,242.0 L406.0,242.0 L406.9,250.5 L407.3,248.8 L407.8,246.0 L408.2,245.6 L408.4,246.3 L408.7,244.1 L409.0,242.0 L409.4,242.7 L409.5,242.0 L409.9,243.9 L410.0,244.8 L410.4,242.0 L411.2,253.0 L411.3,251.0 L412.2,248.8 L412.7,254.0 L412.9,254.5 L413.1,250.6 L413.8,252.1 L413.9,255.9 L414.4,256.8 L414.8,249.2 L415.2,249.2 L415.7,245.5 L416.1,252.6 L416.6,248.9 L416.9,250.8 L417.2,246.8 L417.4,248.6 L417.9,246.3 L418.3,242.0 L419.2,248.2 L420.0,260.0 L420.1,256.4 L420.8,265.5 L421.0,263.9 L421.6,270.7 L421.7,274.6 L421.8,269.4 L422.2,268.0 L422.3,271.8 L422.7,268.9 L423.6,274.0 L424.5,295.3 L424.8,294.8 L425.0,298.3 L425.3,280.7 L426.0,285.4 L426.1,285.5 L426.2,285.5 L426.6,290.5 L427.1,272.4 L427.5,272.5 L427.9,268.2 L428.0,264.9 L428.5,268.3 L428.9,265.3 L429.2,256.2 L429.5,251.2 L429.7,249.9 L430.6,255.5 L431.0,255.5 L431.5,251.0 L431.9,249.1 L432.0,247.3 L432.4,246.0 L432.7,245.7 L433.2,247.4 L434.1,247.5 L434.5,245.0 L435.0,242.0 L435.5,244.1 L435.9,242.0 L436.3,243.9 L436.4,243.7 L436.8,242.9 L437.5,242.0 L437.6,242.2 L438.0,242.0 L438.1,243.3 L438.5,242.0 L439.4,248.2 L439.9,245.4 L440.1,242.0 L440.3,242.0 L440.7,242.7 L441.2,243.3 L441.8,248.2 L441.9,249.3 L442.0,245.6 L442.4,246.3 L442.9,246.2 L443.3,246.2 L443.4,248.3 L443.8,243.8 L444.2,242.6 L444.4,242.0 L444.7,242.0 L445.3,242.7 L445.4,242.0 L445.5,242.0 L446.3,245.6 L446.4,244.6 L446.8,243.4 L447.3,243.0 L448.2,250.9 L448.6,245.8 L448.7,247.4 L449.1,245.0 L449.6,242.1 L449.7,244.4 L449.9,242.0 L450.4,242.0 L450.7,245.8 L450.8,244.6 L451.7,252.1 L452.4,252.6 L452.6,252.5 L453.1,257.4 L453.3,261.5 L453.4,259.8 L453.8,253.9 L454.3,248.4 L454.7,249.2 L455.1,247.0 L455.2,246.0 L455.7,246.2 L456.1,250.6 L456.7,255.8 L457.0,249.3 L457.3,248.1 L457.8,246.3 L458.5,250.0 L458.7,250.5 L459.1,248.6 L459.6,245.2 L460.2,248.0 L460.5,247.3 L461.0,252.5 L461.3,246.8 L461.9,243.5 L462.2,247.1 L462.7,249.2 L463.0,256.8 L463.1,251.9 L463.9,255.4 L464.0,254.9 L464.5,255.1 L464.6,253.4 L464.9,252.2 L465.2,255.1 L465.6,252.0 L465.7,252.8 L466.1,252.5 L466.6,255.7 L467.5,258.1 L468.4,262.6 L469.3,269.9 L469.6,271.6 L470.1,261.2 L470.5,259.8 L471.0,251.0 L471.4,248.5 L471.9,242.0 L472.4,243.7 L472.8,242.0 L473.3,244.5 L473.4,243.0 L473.6,242.0 L474.0,242.5 L474.5,242.0 L474.9,242.0 L475.4,245.7 L475.8,246.8 L475.9,248.3 L476.3,242.8 L476.7,242.8 L477.2,242.0 L477.7,242.0 L478.0,255.6 L478.7,259.4 L478.9,250.2 L479.5,249.8 L479.7,243.8 L480.5,251.6 L480.7,254.9 L481.2,245.0 L481.4,252.9 L481.5,252.9 L482.0,253.9 L482.4,248.6 L483.2,255.1 L483.3,258.6 L484.2,262.3 L484.8,269.7 L484.9,262.5 L485.1,261.0 L485.4,257.0 L485.6,249.1 L485.9,249.4 L486.4,250.9 L486.8,246.7 L487.2,247.1 L487.6,253.4 L487.7,252.6 L488.1,254.9 L488.4,250.0 L488.6,251.6 L489.1,254.5 L489.4,250.8 L490.1,251.6 L490.2,254.2 L490.3,252.1 L490.8,255.5 L491.0,255.5 L491.2,249.9 L491.8,244.1 L492.0,244.1 L492.1,243.0 L492.5,245.6 L492.8,243.8 L493.0,242.0 L493.3,242.0 L493.7,245.9 L493.8,244.7 L494.3,247.2 L494.7,258.2 L495.6,260.0 L496.0,257.5 L496.5,264.5 L497.2,278.7 L497.4,275.7 L497.7,268.2 L497.9,269.6 L498.2,268.0 L499.0,279.3 L499.1,291.2 L499.5,277.4 L499.7,282.9 L500.0,277.4 L500.7,270.5 L500.9,276.3 L501.6,283.4 L501.7,280.8 L502.2,285.4 L502.6,268.6 L503.0,268.2 L503.1,271.1 L503.5,267.3 L504.0,269.3" style="fill:none;stroke:var(--qqq);stroke-width:1.3;stroke-linejoin:round"/><path d="M46.0,242.0 L46.5,242.0 L46.9,243.1 L47.5,242.0 L47.6,242.4 L47.8,242.0 L48.3,243.9 L48.6,243.7 L49.0,242.1 L49.3,244.6 L49.5,242.3 L50.0,242.3 L50.4,246.3 L50.8,245.7 L51.3,242.0 L52.0,242.0 L52.1,243.6 L52.9,246.6 L53.0,249.5 L53.4,251.3 L53.8,242.3 L53.9,243.1 L54.4,243.6 L54.8,243.7 L55.3,242.0 L55.7,243.1 L56.2,242.7 L56.5,247.5 L56.9,248.1 L57.4,242.0 L58.0,242.6 L58.3,243.4 L59.0,244.1 L59.2,247.3 L59.7,246.8 L59.8,253.4 L60.0,250.8 L60.6,249.3 L60.7,247.6 L60.9,247.2 L61.6,246.5 L61.8,256.7 L62.2,256.8 L62.6,254.6 L62.7,255.3 L63.3,251.7 L63.4,254.3 L63.6,253.4 L63.9,252.4 L64.4,243.3 L64.9,243.3 L65.1,242.5 L65.3,242.0 L65.8,243.8 L66.2,242.0 L67.1,249.0 L67.5,242.0 L67.6,242.0 L68.0,243.9 L68.7,242.0 L68.8,243.8 L69.2,242.2 L69.3,244.1 L69.7,242.0 L70.1,242.0 L70.2,243.6 L70.6,242.0 L71.0,242.0 L71.5,242.0 L72.3,245.2 L72.7,244.2 L73.1,244.6 L73.2,244.6 L74.0,245.2 L74.1,249.5 L75.0,247.9 L75.4,247.8 L75.9,246.6 L76.2,247.0 L76.4,247.6 L76.7,242.7 L77.4,244.7 L77.6,245.2 L78.4,246.3 L78.5,252.4 L78.9,251.2 L79.4,250.8 L79.7,253.3 L80.2,246.7 L80.6,246.7 L81.1,246.7 L81.9,254.7 L82.0,254.0 L82.8,260.0 L82.9,256.7 L83.4,256.2 L83.6,252.4 L83.8,253.4 L84.3,256.8 L84.5,256.1 L84.6,258.9 L85.0,257.8 L85.5,252.6 L86.1,248.8 L86.4,255.5 L86.8,253.8 L87.3,248.9 L87.9,242.0 L88.1,245.2 L88.5,244.4 L88.9,257.8 L89.0,253.7 L89.5,254.7 L89.9,254.2 L90.8,251.6 L91.2,253.0 L91.7,250.3 L92.2,243.8 L92.5,242.9 L93.2,243.8 L93.3,247.9 L93.4,245.3 L93.9,249.6 L94.3,242.8 L94.9,242.4 L95.0,242.0 L95.2,242.0 L95.9,248.0 L96.1,242.0 L96.8,252.0 L96.9,257.8 L97.3,255.6 L97.8,251.5 L98.3,251.5 L98.6,248.9 L98.7,246.3 L99.4,253.4 L99.6,257.0 L99.9,259.4 L100.4,256.8 L101.3,259.0 L102.2,269.4 L102.8,276.0 L103.1,271.5 L103.5,270.2 L104.0,275.3 L104.3,274.1 L104.8,272.3 L105.2,275.5 L105.7,268.3 L106.2,266.6 L106.3,269.1 L106.6,265.4 L107.0,265.4 L107.3,267.3 L107.5,266.7 L107.8,259.6 L108.0,259.0 L108.3,253.0 L109.0,255.9 L109.2,249.4 L109.7,253.7 L109.9,262.5 L110.1,260.5 L110.6,259.9 L110.7,264.4 L111.0,255.5 L111.5,254.5 L111.7,247.5 L111.9,251.0 L112.2,250.0 L112.7,242.0 L113.6,243.6 L114.2,256.3 L114.4,259.8 L114.5,254.0 L115.0,258.6 L115.1,260.1 L115.4,258.5 L116.0,256.8 L116.2,253.1 L117.1,254.7 L118.0,248.2 L118.4,248.4 L118.6,254.3 L118.9,253.1 L119.3,252.3 L119.8,250.8 L120.4,249.5 L120.5,252.5 L120.6,253.2 L121.0,252.1 L121.1,251.9 L121.5,249.9 L122.3,246.5 L122.4,247.1 L123.1,252.1 L123.3,242.0 L123.7,242.5 L123.8,243.9 L124.2,242.0 L124.5,244.9 L125.0,242.0 L125.4,242.0 L125.9,242.1 L126.3,242.1 L126.8,242.1 L127.5,257.0 L127.7,254.2 L128.0,256.0 L128.5,252.0 L129.2,250.4 L129.4,255.9 L129.8,257.4 L129.9,259.9 L130.3,252.0 L130.7,255.6 L130.8,256.0 L131.2,254.7 L131.8,258.2 L132.1,260.8 L132.6,264.6 L132.9,269.0 L133.3,271.9 L133.8,264.9 L134.4,265.4 L134.7,264.5 L135.6,267.0 L136.4,274.7 L136.8,277.1 L136.9,282.3 L137.3,278.1 L138.1,280.8 L138.2,278.5 L138.6,274.3 L139.1,271.0 L139.5,271.6 L140.0,262.9 L140.5,260.6 L140.8,263.1 L141.2,258.6 L141.3,258.1 L141.7,253.8 L142.5,253.8 L142.6,253.8 L143.0,253.1 L143.5,256.4 L144.2,251.8 L144.3,250.6 L145.1,243.5 L145.2,242.0 L146.1,248.7 L146.5,246.9 L147.0,242.0 L147.4,242.0 L147.9,242.0 L148.5,248.2 L148.6,249.8 L148.7,245.6 L149.1,242.0 L149.6,242.0 L150.1,245.0 L150.5,251.8 L150.9,252.3 L151.2,249.7 L151.4,246.6 L151.8,251.2 L152.0,248.7 L152.3,251.8 L153.0,247.9 L153.1,247.9 L153.9,260.8 L154.0,257.8 L154.4,255.9 L154.5,259.0 L154.9,253.6 L155.3,256.0 L155.8,254.7 L156.6,262.6 L157.0,265.5 L157.1,266.9 L157.5,264.1 L158.1,256.6 L158.4,259.6 L158.8,259.1 L159.3,250.8 L159.8,248.9 L160.2,248.6 L160.5,244.7 L161.0,245.0 L161.4,248.0 L161.9,247.4 L162.8,245.9 L163.2,244.2 L163.5,242.0 L163.7,243.1 L164.0,242.0 L164.5,244.9 L164.9,248.6 L165.4,249.8 L166.2,252.7 L166.3,252.2 L167.2,248.5 L167.7,251.4 L168.1,250.5 L168.6,246.1 L168.9,244.9 L169.4,245.3 L169.8,244.8 L170.3,246.8 L170.7,247.2 L171.6,251.7 L172.2,253.1 L172.4,253.1 L173.0,251.1 L173.1,252.9 L173.3,250.6 L173.7,249.2 L174.2,253.1 L174.7,253.5 L175.0,255.7 L175.1,253.2 L175.6,253.0 L176.0,252.7 L176.3,252.5 L176.6,250.6 L176.8,253.0 L177.2,256.0 L177.7,257.0 L178.1,255.8 L178.5,253.1 L178.6,253.1 L179.5,248.0 L180.0,248.0 L180.4,250.2 L180.9,246.5 L181.0,248.0 L181.2,246.0 L181.6,245.2 L182.1,242.3 L182.7,244.3 L183.0,242.0 L183.5,243.3 L183.9,242.0 L184.4,242.0 L184.5,248.0 L184.7,243.6 L185.2,242.9 L185.5,245.5 L185.6,244.0 L186.5,248.2 L186.9,248.2 L187.4,248.2 L187.8,259.1 L188.3,248.1 L189.0,242.5 L189.1,242.1 L190.0,243.7 L190.8,243.4 L190.9,246.1 L191.4,243.1 L191.8,244.2 L192.5,249.8 L192.6,251.7 L193.0,254.5 L193.5,259.9 L193.9,260.1 L194.4,255.2 L194.8,254.1 L195.0,252.4 L195.3,252.4 L195.7,252.4 L195.8,252.1 L196.2,253.7 L196.5,254.7 L197.0,242.0 L197.5,246.7 L197.9,243.9 L198.4,242.0 L198.8,242.0 L199.2,242.0 L199.5,246.0 L199.7,244.6 L200.3,245.5 L200.5,246.2 L201.1,244.4 L201.4,246.6 L201.9,242.0 L202.1,242.5 L202.3,244.7 L202.7,243.2 L203.1,243.1 L203.2,243.5 L203.9,244.6 L204.1,245.9 L204.4,249.4 L204.9,242.0 L205.8,242.0 L206.2,245.6 L206.7,242.0 L207.2,244.7 L207.6,243.1 L207.9,242.0 L208.3,249.4 L208.5,246.6 L209.3,251.0 L209.8,248.2 L210.2,245.6 L210.6,245.7 L211.1,242.0 L211.6,242.6 L212.0,242.3 L212.3,242.0 L212.6,242.0 L212.8,242.0 L213.2,242.0 L213.6,242.0 L213.7,242.0 L214.6,243.1 L215.0,244.8 L215.1,242.0 L215.5,242.0 L215.9,243.5 L216.4,242.0 L217.0,249.1 L217.1,251.1 L217.2,249.1 L218.1,253.4 L218.6,253.4 L219.0,244.9 L219.7,243.7 L219.9,243.0 L220.2,243.5 L220.7,244.1 L221.4,244.0 L221.6,244.5 L222.0,243.3 L222.5,243.1 L223.0,249.7 L223.1,251.5 L223.4,248.2 L224.0,250.0 L224.3,247.6 L224.6,246.9 L225.1,243.4 L225.5,243.5 L226.0,242.8 L226.6,242.0 L226.8,246.4 L226.9,245.2 L227.3,246.9 L227.8,242.4 L228.3,251.1 L228.4,248.5 L228.6,245.6 L229.0,244.3 L229.3,246.5 L229.4,246.4 L230.2,245.0 L230.4,242.0 L230.9,243.1 L231.3,242.0 L231.7,242.0 L232.2,245.3 L233.0,259.9 L233.4,261.9 L233.9,258.9 L234.4,253.1 L234.5,252.9 L234.8,252.9 L235.3,252.9 L235.7,242.0 L236.4,252.2 L236.6,258.5 L237.3,258.0 L237.4,260.5 L237.8,259.5 L237.9,260.8 L238.3,254.4 L239.1,252.6 L239.2,256.7 L239.8,255.5 L239.9,256.9 L240.1,256.4 L240.6,254.8 L240.9,251.8 L241.3,251.8 L241.4,246.7 L241.8,245.1 L242.3,251.4 L242.4,247.5 L242.7,243.9 L243.5,242.5 L243.6,245.2 L244.5,251.5 L245.0,251.5 L245.1,251.5 L245.3,244.8 L246.0,246.0 L246.1,251.8 L246.2,250.8 L246.7,249.0 L246.8,251.4 L247.1,249.0 L247.5,249.7 L247.8,245.3 L248.0,244.8 L248.7,242.0 L248.8,244.7 L249.2,242.0 L249.7,242.0 L250.4,245.9 L250.6,247.8 L251.0,249.6 L251.5,242.0 L252.0,249.8 L252.1,248.1 L252.4,252.0 L253.1,256.7 L253.2,255.1 L253.6,255.8 L254.1,246.3 L254.5,247.1 L255.0,243.4 L255.5,248.5 L255.9,245.4 L256.2,248.1 L256.7,245.8 L257.4,243.5 L257.6,243.2 L258.3,246.6 L258.5,252.4 L258.9,246.5 L259.3,242.0 L259.4,243.5 L259.9,242.0 L260.0,242.9 L260.3,242.1 L261.1,243.5 L262.0,243.9 L262.4,243.9 L262.6,244.9 L262.9,246.1 L263.5,249.2 L263.6,248.2 L263.8,248.2 L264.1,248.2 L264.7,248.8 L265.2,249.9 L265.5,247.7 L265.9,246.9 L266.4,247.0 L266.8,247.0 L267.3,248.3 L267.7,247.0 L268.2,244.5 L268.8,247.6 L269.0,248.6 L269.4,247.6 L269.5,250.0 L269.9,242.0 L270.8,246.9 L271.3,250.2 L271.7,242.0 L272.1,244.5 L272.6,248.7 L273.1,249.4 L273.4,251.6 L273.8,255.1 L274.3,255.3 L275.2,258.2 L275.8,260.7 L276.1,262.1 L276.8,255.1 L276.9,263.1 L277.3,262.2 L277.8,256.5 L278.6,265.0 L278.7,266.7 L279.5,266.7 L279.6,266.7 L280.0,257.7 L280.5,246.2 L280.8,250.2 L281.3,244.8 L282.0,244.3 L282.1,250.4 L282.2,252.1 L282.6,250.7 L283.1,242.0 L283.6,246.8 L284.0,242.7 L284.3,245.3 L284.5,249.6 L284.8,242.0 L285.2,242.0 L285.7,242.0 L286.5,242.1 L286.6,243.5 L287.4,247.7 L287.5,245.8 L288.2,247.0 L288.4,251.6 L289.2,252.6 L289.9,257.8 L290.1,246.9 L291.0,253.2 L291.5,264.3 L291.7,264.4 L291.9,256.8 L292.6,258.5 L292.8,257.4 L293.3,261.6 L293.6,251.0 L294.3,246.5 L294.5,248.7 L295.4,248.6 L296.1,260.0 L296.3,261.5 L296.6,260.9 L297.1,255.9 L297.9,247.9 L298.0,248.1 L298.4,246.3 L298.9,242.0 L299.4,246.5 L299.5,246.3 L299.8,246.2 L300.2,242.0 L300.3,245.9 L300.7,242.0 L301.2,244.8 L301.3,245.2 L301.5,244.5 L302.0,245.0 L302.4,246.2 L302.9,242.0 L303.0,246.0 L303.3,242.0 L304.0,246.5 L304.2,242.8 L305.0,247.6 L305.7,255.7 L305.9,249.5 L306.3,242.0 L306.4,242.0 L306.8,242.6 L307.7,252.4 L308.3,250.0 L308.6,250.6 L308.9,254.8 L309.4,253.0 L309.8,253.0 L310.3,253.0 L311.1,263.5 L311.2,259.3 L311.9,263.0 L312.1,261.6 L312.4,261.7 L312.8,261.0 L312.9,262.9 L313.4,269.9 L313.7,271.1 L313.8,264.0 L314.5,266.0 L314.6,268.6 L314.7,260.2 L315.2,265.1 L315.5,269.9 L315.6,270.3 L316.0,272.4 L316.5,260.9 L317.0,265.8 L317.3,269.3 L318.0,271.8 L318.2,269.8 L319.1,275.9 L319.6,280.8 L319.8,281.6 L320.0,281.7 L320.6,280.7 L320.7,283.0 L320.9,280.9 L321.6,281.9 L321.7,279.1 L322.1,276.7 L322.2,278.1 L322.6,273.1 L323.4,273.4 L323.5,271.6 L323.9,271.6 L324.1,271.6 L324.4,271.6 L324.7,271.0 L324.9,272.8 L325.2,268.9 L326.1,273.0 L327.0,274.1 L327.9,267.9 L328.4,266.7 L328.5,267.1 L328.8,267.9 L329.6,271.7 L330.0,269.3 L330.1,272.8 L330.5,268.4 L330.9,270.5 L331.4,265.5 L331.9,264.4 L332.0,265.5 L332.3,256.6 L332.9,255.4 L333.1,258.9 L333.6,262.1 L333.8,262.6 L334.0,263.0 L334.6,257.0 L334.8,258.4 L334.9,261.2 L335.4,263.3 L335.5,263.6 L335.8,260.2 L336.3,260.2 L336.5,260.6 L336.7,259.6 L337.2,251.6 L337.5,254.3 L337.9,252.5 L338.4,248.2 L339.0,255.6 L339.3,261.4 L339.9,264.3 L340.2,261.8 L340.8,257.2 L341.0,257.3 L341.4,254.6 L341.9,249.5 L342.6,250.3 L342.8,250.3 L343.2,254.0 L343.7,248.2 L344.6,242.5 L344.9,243.4 L345.1,243.5 L345.4,243.8 L346.3,245.9 L346.7,245.9 L347.2,242.0 L347.9,248.3 L348.1,247.9 L348.4,249.3 L348.9,249.5 L349.8,252.7 L350.2,253.8 L350.6,245.1 L350.7,250.2 L351.1,245.4 L351.6,242.0 L352.2,242.0 L352.3,242.5 L352.5,242.9 L353.3,243.7 L354.1,245.1 L354.2,246.7 L354.7,248.1 L355.1,249.4 L355.6,249.4 L356.0,249.4 L356.4,246.0 L356.9,244.8 L357.7,249.9 L358.5,254.0 L358.6,255.3 L359.0,256.5 L359.1,254.5 L359.5,249.7 L359.9,251.3 L360.4,245.3 L360.7,243.1 L361.0,242.0 L361.2,242.0 L361.6,243.7 L361.7,242.3 L362.1,242.0 L362.9,242.6 L363.0,242.7 L363.4,242.0 L363.6,242.9 L363.9,244.0 L364.3,242.0 L364.8,244.0 L365.1,242.0 L365.4,242.0 L365.6,242.0 L366.4,243.4 L366.5,242.2 L367.3,242.0 L367.4,242.9 L367.8,242.8 L368.3,242.5 L368.9,245.0 L369.1,242.0 L369.6,244.3 L370.0,245.4 L370.7,246.5 L370.9,243.7 L371.3,242.4 L371.4,242.2 L371.8,242.0 L372.3,242.0 L372.5,242.0 L372.7,242.0 L373.2,242.7 L373.3,245.5 L373.5,242.0 L374.2,243.9 L374.3,245.5 L374.4,242.4 L374.9,243.6 L375.0,243.6 L375.3,242.0 L375.7,246.1 L376.2,247.7 L376.5,248.4 L377.0,242.0 L377.6,245.6 L377.8,247.1 L377.9,246.7 L378.7,243.3 L378.8,243.3 L379.3,245.3 L379.7,242.0 L380.6,244.4 L380.9,252.3 L381.3,254.9 L381.4,254.5 L381.8,258.6 L382.1,256.8 L382.3,256.8 L382.7,260.4 L382.9,252.6 L383.2,253.4 L383.6,255.7 L384.1,253.7 L384.8,244.7 L385.0,247.9 L385.7,247.2 L385.8,245.5 L386.2,243.1 L386.3,248.2 L386.7,242.0 L387.1,242.0 L387.6,243.8 L388.2,243.9 L388.5,244.8 L388.8,246.6 L389.3,244.2 L389.7,242.0 L390.0,243.3 L390.2,243.1 L391.0,248.9 L391.1,256.3 L391.9,253.9 L392.0,255.2 L392.7,268.0 L392.9,267.2 L393.4,269.6 L393.7,263.7 L394.1,268.4 L394.4,266.6 L394.6,267.4 L395.0,264.2 L395.5,250.0 L395.9,251.6 L396.2,253.9 L396.4,254.0 L397.1,257.2 L397.2,252.6 L398.1,265.4 L398.5,268.3 L399.0,262.8 L399.5,262.8 L399.6,259.4 L399.9,256.5 L400.3,253.6 L400.8,244.7 L401.3,242.0 L401.5,242.0 L401.6,242.0 L402.0,242.0 L402.3,254.3 L402.5,249.3 L403.0,249.4 L403.1,250.6 L403.4,250.0 L404.0,250.1 L404.1,250.9 L404.3,251.4 L405.0,250.6 L405.1,249.4 L405.5,249.5 L405.8,252.6 L406.0,249.2 L406.9,254.4 L407.3,252.8 L407.8,253.0 L408.2,253.4 L408.4,251.2 L408.7,253.0 L409.0,252.1 L409.4,242.2 L409.5,243.5 L409.9,243.3 L410.0,243.6 L410.4,244.1 L411.2,248.2 L411.3,254.6 L412.2,255.3 L412.7,254.8 L412.9,254.9 L413.1,253.5 L413.8,255.5 L413.9,255.2 L414.4,255.1 L414.8,255.8 L415.2,256.2 L415.7,257.5 L416.1,256.6 L416.6,256.6 L416.9,256.6 L417.2,261.2 L417.4,259.1 L417.9,259.9 L418.3,258.8 L419.2,267.9 L420.0,271.5 L420.1,276.6 L420.8,276.1 L421.0,277.4 L421.6,280.9 L421.7,275.8 L421.8,275.1 L422.2,275.3 L422.3,274.8 L422.7,275.1 L423.6,274.7 L424.5,277.5 L424.8,290.2 L425.0,283.8 L425.3,279.1 L426.0,274.7 L426.1,274.3 L426.2,276.1 L426.6,278.0 L427.1,272.9 L427.5,273.7 L427.9,276.8 L428.0,276.8 L428.5,276.0 L428.9,272.6 L429.2,270.8 L429.5,266.1 L429.7,265.6 L430.6,263.5 L431.0,263.6 L431.5,262.1 L431.9,262.1 L432.0,263.5 L432.4,264.9 L432.7,264.1 L433.2,266.3 L434.1,264.8 L434.5,261.1 L435.0,258.9 L435.5,258.9 L435.9,257.6 L436.3,258.8 L436.4,258.5 L436.8,257.6 L437.5,258.2 L437.6,256.6 L438.0,254.6 L438.1,247.2 L438.5,248.5 L439.4,251.7 L439.9,249.8 L440.1,242.0 L440.3,242.0 L440.7,242.0 L441.2,242.0 L441.8,247.4 L441.9,247.0 L442.0,248.8 L442.4,244.8 L442.9,247.3 L443.3,249.9 L443.4,249.7 L443.8,247.2 L444.2,247.8 L444.4,248.4 L444.7,246.7 L445.3,242.0 L445.4,245.6 L445.5,242.0 L446.3,244.3 L446.4,245.3 L446.8,246.1 L447.3,246.3 L448.2,242.0 L448.6,244.0 L448.7,242.0 L449.1,244.2 L449.6,243.0 L449.7,242.5 L449.9,242.0 L450.4,243.1 L450.7,242.0 L450.8,243.5 L451.7,242.8 L452.4,242.0 L452.6,245.0 L453.1,248.0 L453.3,244.8 L453.4,248.1 L453.8,247.5 L454.3,244.5 L454.7,244.9 L455.1,244.6 L455.2,244.7 L455.7,246.5 L456.1,247.4 L456.7,252.1 L457.0,249.2 L457.3,246.0 L457.8,250.1 L458.5,253.0 L458.7,253.0 L459.1,249.6 L459.6,243.9 L460.2,245.6 L460.5,248.2 L461.0,248.5 L461.3,252.9 L461.9,253.0 L462.2,247.4 L462.7,256.6 L463.0,250.6 L463.1,251.7 L463.9,242.0 L464.0,246.3 L464.5,246.3 L464.6,246.3 L464.9,246.3 L465.2,246.3 L465.6,243.9 L465.7,242.0 L466.1,242.0 L466.6,242.3 L467.5,245.4 L468.4,247.6 L469.3,251.7 L469.6,254.3 L470.1,250.7 L470.5,250.7 L471.0,243.4 L471.4,244.0 L471.9,244.0 L472.4,243.2 L472.8,242.0 L473.3,242.0 L473.4,242.3 L473.6,242.2 L474.0,242.2 L474.5,242.3 L474.9,242.0 L475.4,243.6 L475.8,242.9 L475.9,242.9 L476.3,245.0 L476.7,242.0 L477.2,242.0 L477.7,242.6 L478.0,243.2 L478.7,246.8 L478.9,246.1 L479.5,244.1 L479.7,244.9 L480.5,253.3 L480.7,253.9 L481.2,256.0 L481.4,248.9 L481.5,248.7 L482.0,243.5 L482.4,245.8 L483.2,246.4 L483.3,243.8 L484.2,245.2 L484.8,245.5 L484.9,244.9 L485.1,244.6 L485.4,248.2 L485.6,249.7 L485.9,243.2 L486.4,242.6 L486.8,245.8 L487.2,246.6 L487.6,245.9 L487.7,245.7 L488.1,245.0 L488.4,244.5 L488.6,244.4 L489.1,244.7 L489.4,245.1 L490.1,244.8 L490.2,245.2 L490.3,245.3 L490.8,245.4 L491.0,246.3 L491.2,249.0 L491.8,246.3 L492.0,245.5 L492.1,245.5 L492.5,245.4 L492.8,244.4 L493.0,244.4 L493.3,244.4 L493.7,242.0 L493.8,242.0 L494.3,242.0 L494.7,242.0 L495.6,243.6 L496.0,243.4 L496.5,242.0 L497.2,255.3 L497.4,253.6 L497.7,250.0 L497.9,251.7 L498.2,247.7 L499.0,244.1 L499.1,242.9 L499.5,244.5 L499.7,246.7 L500.0,246.4 L500.7,246.3 L500.9,246.3 L501.6,242.0 L501.7,242.0 L502.2,245.8 L502.6,242.0 L503.0,245.3 L503.1,242.7 L503.5,244.8 L504.0,245.3" style="fill:none;stroke:var(--ink-2);stroke-width:1.15;stroke-dasharray:4 3;stroke-linejoin:round;opacity:.8"/><path d="M46.0,242.0 L46.5,242.0 L46.9,242.0 L47.5,243.2 L47.6,242.0 L47.8,242.0 L48.3,243.4 L48.6,243.4 L49.0,242.0 L49.3,242.3 L49.5,243.4 L50.0,244.5 L50.4,244.1 L50.8,243.0 L51.3,242.0 L52.0,242.0 L52.1,242.0 L52.9,242.0 L53.0,242.0 L53.4,242.0 L53.8,244.4 L53.9,243.2 L54.4,244.5 L54.8,242.0 L55.3,242.0 L55.7,244.3 L56.2,247.7 L56.5,249.1 L56.9,248.5 L57.4,247.5 L58.0,245.0 L58.3,246.4 L59.0,245.9 L59.2,245.9 L59.7,251.0 L59.8,251.1 L60.0,249.3 L60.6,246.2 L60.7,246.5 L60.9,242.0 L61.6,242.0 L61.8,243.4 L62.2,244.9 L62.6,245.2 L62.7,245.3 L63.3,250.0 L63.4,248.7 L63.6,248.9 L63.9,248.8 L64.4,243.4 L64.9,242.6 L65.1,242.0 L65.3,242.0 L65.8,243.4 L66.2,245.1 L67.1,245.4 L67.5,242.6 L67.6,242.8 L68.0,242.0 L68.7,250.0 L68.8,251.6 L69.2,252.3 L69.3,252.3 L69.7,250.2 L70.1,248.8 L70.2,248.4 L70.6,242.0 L71.0,243.1 L71.5,242.0 L72.3,249.3 L72.7,251.6 L73.1,253.2 L73.2,252.0 L74.0,255.2 L74.1,254.9 L75.0,261.1 L75.4,261.3 L75.9,258.1 L76.2,258.4 L76.4,257.8 L76.7,253.6 L77.4,254.3 L77.6,251.0 L78.4,250.9 L78.5,252.4 L78.9,253.0 L79.4,249.4 L79.7,249.5 L80.2,243.2 L80.6,242.9 L81.1,242.0 L81.9,242.0 L82.0,242.0 L82.8,243.0 L82.9,242.0 L83.4,246.9 L83.6,247.9 L83.8,243.1 L84.3,245.8 L84.5,242.9 L84.6,242.0 L85.0,243.7 L85.5,244.7 L86.1,246.5 L86.4,245.6 L86.8,245.3 L87.3,242.0 L87.9,246.0 L88.1,247.0 L88.5,248.3 L88.9,243.9 L89.0,242.5 L89.5,242.3 L89.9,242.0 L90.8,245.5 L91.2,245.5 L91.7,248.1 L92.2,245.6 L92.5,242.0 L93.2,242.7 L93.3,242.1 L93.4,242.0 L93.9,244.3 L94.3,242.6 L94.9,242.7 L95.0,242.0 L95.2,242.0 L95.9,249.4 L96.1,257.8 L96.8,279.0 L96.9,272.1 L97.3,271.2 L97.8,262.5 L98.3,263.5 L98.6,263.3 L98.7,259.3 L99.4,268.4 L99.6,266.0 L99.9,264.2 L100.4,254.6 L101.3,256.3 L102.2,274.1 L102.8,273.4 L103.1,269.5 L103.5,274.4 L104.0,273.1 L104.3,271.4 L104.8,266.3 L105.2,264.6 L105.7,262.7 L106.2,267.2 L106.3,265.8 L106.6,262.7 L107.0,266.3 L107.3,269.6 L107.5,266.4 L107.8,265.2 L108.0,265.0 L108.3,255.4 L109.0,258.4 L109.2,258.7 L109.7,257.9 L109.9,256.2 L110.1,256.3 L110.6,258.4 L110.7,255.5 L111.0,248.0 L111.5,246.3 L111.7,246.7 L111.9,246.6 L112.2,246.0 L112.7,242.7 L113.6,244.2 L114.2,251.4 L114.4,249.2 L114.5,249.2 L115.0,249.0 L115.1,249.0 L115.4,243.7 L116.0,242.2 L116.2,242.0 L117.1,245.6 L118.0,244.0 L118.4,244.5 L118.6,243.4 L118.9,242.0 L119.3,242.0 L119.8,243.1 L120.4,243.4 L120.5,242.9 L120.6,242.3 L121.0,242.0 L121.1,243.3 L121.5,242.0 L122.3,242.8 L122.4,244.7 L123.1,249.4 L123.3,248.1 L123.7,249.0 L123.8,248.5 L124.2,249.5 L124.5,251.3 L125.0,247.1 L125.4,247.3 L125.9,242.7 L126.3,242.2 L126.8,242.0 L127.5,257.2 L127.7,251.8 L128.0,251.7 L128.5,254.0 L129.2,261.4 L129.4,260.1 L129.8,259.0 L129.9,257.9 L130.3,259.6 L130.7,255.9 L130.8,260.5 L131.2,253.7 L131.8,255.6 L132.1,251.2 L132.6,248.1 L132.9,250.1 L133.3,250.6 L133.8,243.7 L134.4,246.0 L134.7,244.4 L135.6,246.2 L136.4,248.8 L136.8,251.7 L136.9,251.7 L137.3,243.6 L138.1,245.8 L138.2,242.0 L138.6,242.0 L139.1,243.1 L139.5,244.6 L140.0,244.7 L140.5,242.7 L140.8,245.9 L141.2,245.9 L141.3,245.1 L141.7,242.0 L142.5,245.4 L142.6,243.3 L143.0,244.9 L143.5,242.0 L144.2,243.7 L144.3,242.0 L145.1,242.0 L145.2,242.0 L146.1,247.6 L146.5,250.6 L147.0,251.2 L147.4,250.1 L147.9,245.3 L148.5,247.8 L148.6,248.2 L148.7,246.9 L149.1,245.4 L149.6,246.1 L150.1,246.8 L150.5,248.8 L150.9,247.4 L151.2,253.0 L151.4,253.0 L151.8,251.5 L152.0,248.4 L152.3,244.9 L153.0,257.4 L153.1,256.5 L153.9,258.0 L154.0,257.6 L154.4,264.4 L154.5,265.1 L154.9,259.0 L155.3,261.2 L155.8,261.3 L156.6,265.3 L157.0,268.6 L157.1,267.8 L157.5,265.7 L158.1,267.5 L158.4,270.0 L158.8,267.7 L159.3,262.4 L159.8,266.5 L160.2,271.3 L160.5,267.6 L161.0,264.1 L161.4,267.0 L161.9,267.0 L162.8,269.9 L163.2,268.6 L163.5,268.5 L163.7,256.5 L164.0,256.5 L164.5,257.8 L164.9,269.2 L165.4,260.9 L166.2,267.9 L166.3,266.5 L167.2,270.2 L167.7,267.3 L168.1,263.1 L168.6,264.3 L168.9,260.4 L169.4,263.3 L169.8,259.8 L170.3,260.7 L170.7,256.0 L171.6,260.0 L172.2,270.1 L172.4,265.5 L173.0,268.6 L173.1,267.3 L173.3,264.9 L173.7,265.1 L174.2,261.6 L174.7,260.8 L175.0,260.8 L175.1,258.0 L175.6,257.0 L176.0,255.0 L176.3,252.6 L176.6,251.8 L176.8,250.2 L177.2,252.0 L177.7,247.3 L178.1,247.9 L178.5,249.4 L178.6,248.7 L179.5,246.5 L180.0,247.3 L180.4,242.0 L180.9,242.0 L181.0,242.0 L181.2,242.3 L181.6,242.0 L182.1,242.0 L182.7,243.9 L183.0,242.5 L183.5,244.1 L183.9,243.1 L184.4,242.0 L184.5,242.0 L184.7,242.0 L185.2,242.0 L185.5,242.0 L185.6,242.0 L186.5,245.6 L186.9,249.8 L187.4,248.6 L187.8,243.2 L188.3,242.5 L189.0,244.1 L189.1,244.3 L190.0,246.4 L190.8,272.1 L190.9,272.7 L191.4,269.3 L191.8,263.3 L192.5,279.2 L192.6,268.6 L193.0,276.5 L193.5,282.0 L193.9,284.7 L194.4,272.8 L194.8,269.3 L195.0,270.9 L195.3,268.4 L195.7,266.8 L195.8,266.6 L196.2,263.5 L196.5,264.6 L197.0,251.1 L197.5,260.8 L197.9,247.0 L198.4,255.4 L198.8,250.5 L199.2,250.2 L199.5,246.2 L199.7,244.4 L200.3,247.5 L200.5,243.7 L201.1,245.5 L201.4,246.2 L201.9,247.9 L202.1,249.7 L202.3,243.0 L202.7,243.3 L203.1,246.9 L203.2,245.8 L203.9,253.1 L204.1,252.5 L204.4,253.4 L204.9,246.7 L205.8,250.0 L206.2,247.0 L206.7,242.0 L207.2,242.9 L207.6,243.1 L207.9,246.3 L208.3,246.0 L208.5,245.2 L209.3,252.0 L209.8,250.2 L210.2,260.2 L210.6,258.9 L211.1,257.5 L211.6,260.6 L212.0,258.5 L212.3,256.5 L212.6,253.6 L212.8,253.1 L213.2,252.1 L213.6,248.9 L213.7,249.1 L214.6,252.4 L215.0,252.4 L215.1,258.3 L215.5,259.9 L215.9,259.8 L216.4,259.5 L217.0,266.1 L217.1,265.7 L217.2,263.3 L218.1,265.5 L218.6,266.7 L219.0,252.7 L219.7,256.1 L219.9,255.5 L220.2,261.0 L220.7,252.7 L221.4,270.8 L221.6,262.6 L222.0,261.1 L222.5,245.0 L223.0,244.1 L223.1,244.6 L223.4,243.7 L224.0,247.8 L224.3,244.4 L224.6,246.6 L225.1,242.0 L225.5,245.9 L226.0,242.0 L226.6,242.0 L226.8,242.0 L226.9,242.1 L227.3,245.3 L227.8,244.8 L228.3,248.3 L228.4,248.5 L228.6,247.3 L229.0,244.4 L229.3,246.9 L229.4,244.5 L230.2,249.2 L230.4,242.5 L230.9,248.2 L231.3,242.0 L231.7,242.0 L232.2,242.0 L233.0,249.8 L233.4,248.9 L233.9,242.0 L234.4,245.0 L234.5,242.7 L234.8,242.0 L235.3,242.0 L235.7,247.1 L236.4,247.0 L236.6,246.0 L237.3,248.0 L237.4,242.0 L237.8,247.1 L237.9,245.7 L238.3,244.0 L239.1,260.1 L239.2,259.6 L239.8,261.7 L239.9,260.0 L240.1,259.1 L240.6,257.8 L240.9,253.1 L241.3,248.2 L241.4,250.0 L241.8,245.5 L242.3,247.6 L242.4,248.0 L242.7,242.0 L243.5,245.8 L243.6,242.1 L244.5,243.9 L245.0,243.3 L245.1,242.0 L245.3,242.0 L246.0,247.9 L246.1,244.8 L246.2,242.0 L246.7,244.0 L246.8,242.4 L247.1,242.5 L247.5,242.0 L247.8,244.0 L248.0,244.0 L248.7,242.8 L248.8,242.0 L249.2,242.0 L249.7,247.1 L250.4,249.6 L250.6,251.4 L251.0,247.6 L251.5,243.4 L252.0,244.1 L252.1,244.2 L252.4,242.0 L253.1,242.7 L253.2,243.3 L253.6,242.0 L254.1,245.2 L254.5,246.6 L255.0,242.0 L255.5,243.8 L255.9,244.7 L256.2,243.1 L256.7,242.8 L257.4,244.9 L257.6,243.2 L258.3,245.1 L258.5,242.3 L258.9,242.0 L259.3,243.7 L259.4,242.2 L259.9,243.7 L260.0,243.7 L260.3,244.0 L261.1,255.5 L262.0,259.8 L262.4,259.0 L262.6,259.2 L262.9,256.0 L263.5,263.3 L263.6,263.6 L263.8,261.8 L264.1,266.4 L264.7,257.1 L265.2,260.4 L265.5,253.9 L265.9,252.2 L266.4,254.5 L266.8,254.0 L267.3,242.0 L267.7,248.3 L268.2,244.1 L268.8,246.7 L269.0,246.2 L269.4,247.0 L269.5,247.7 L269.9,245.6 L270.8,251.3 L271.3,256.9 L271.7,257.9 L272.1,256.6 L272.6,253.6 L273.1,257.3 L273.4,244.7 L273.8,244.0 L274.3,242.0 L275.2,245.4 L275.8,258.2 L276.1,251.9 L276.8,248.5 L276.9,250.2 L277.3,250.2 L277.8,255.0 L278.6,259.6 L278.7,255.6 L279.5,255.7 L279.6,256.9 L280.0,256.3 L280.5,258.7 L280.8,258.7 L281.3,256.0 L282.0,257.0 L282.1,254.7 L282.2,250.9 L282.6,251.4 L283.1,245.2 L283.6,246.6 L284.0,243.5 L284.3,242.2 L284.5,242.0 L284.8,242.0 L285.2,242.0 L285.7,242.3 L286.5,244.4 L286.6,242.0 L287.4,242.0 L287.5,242.0 L288.2,246.4 L288.4,246.4 L289.2,256.6 L289.9,253.8 L290.1,250.6 L291.0,248.5 L291.5,253.5 L291.7,250.8 L291.9,250.4 L292.6,255.5 L292.8,249.9 L293.3,246.7 L293.6,242.0 L294.3,247.4 L294.5,251.6 L295.4,253.6 L296.1,265.3 L296.3,264.1 L296.6,264.1 L297.1,248.8 L297.9,249.4 L298.0,249.2 L298.4,249.2 L298.9,242.0 L299.4,245.3 L299.5,244.2 L299.8,242.0 L300.2,246.2 L300.3,244.3 L300.7,243.2 L301.2,242.0 L301.3,243.1 L301.5,242.8 L302.0,246.9 L302.4,255.1 L302.9,254.3 L303.0,253.6 L303.3,251.7 L304.0,247.9 L304.2,245.2 L305.0,248.3 L305.7,254.5 L305.9,254.5 L306.3,254.5 L306.4,252.0 L306.8,247.3 L307.7,254.2 L308.3,259.5 L308.6,253.0 L308.9,254.7 L309.4,247.8 L309.8,248.5 L310.3,246.3 L311.1,243.9 L311.2,244.2 L311.9,245.1 L312.1,242.0 L312.4,242.0 L312.8,242.6 L312.9,242.0 L313.4,245.9 L313.7,242.1 L313.8,243.9 L314.5,243.4 L314.6,242.0 L314.7,248.7 L315.2,249.3 L315.5,243.4 L315.6,243.0 L316.0,243.2 L316.5,242.0 L317.0,242.7 L317.3,242.0 L318.0,243.1 L318.2,247.5 L319.1,247.9 L319.6,248.0 L319.8,245.7 L320.0,244.6 L320.6,245.6 L320.7,244.9 L320.9,245.4 L321.6,247.6 L321.7,246.2 L322.1,250.6 L322.2,249.6 L322.6,242.0 L323.4,245.4 L323.5,247.0 L323.9,248.3 L324.1,245.8 L324.4,246.5 L324.7,247.0 L324.9,245.8 L325.2,245.2 L326.1,255.2 L327.0,261.1 L327.9,269.6 L328.4,272.3 L328.5,270.9 L328.8,265.5 L329.6,270.3 L330.0,267.7 L330.1,266.8 L330.5,259.9 L330.9,258.9 L331.4,253.1 L331.9,257.7 L332.0,257.9 L332.3,252.6 L332.9,245.4 L333.1,242.0 L333.6,246.9 L333.8,246.1 L334.0,242.0 L334.6,248.7 L334.8,246.0 L334.9,242.4 L335.4,244.3 L335.5,247.3 L335.8,242.0 L336.3,244.6 L336.5,243.6 L336.7,242.9 L337.2,243.8 L337.5,242.0 L337.9,243.0 L338.4,242.0 L339.0,248.6 L339.3,245.0 L339.9,245.6 L340.2,242.0 L340.8,248.5 L341.0,246.0 L341.4,244.9 L341.9,245.2 L342.6,246.6 L342.8,243.2 L343.2,248.8 L343.7,242.9 L344.6,248.0 L344.9,250.6 L345.1,253.8 L345.4,243.1 L346.3,244.7 L346.7,244.0 L347.2,242.0 L347.9,248.4 L348.1,248.6 L348.4,244.2 L348.9,242.0 L349.8,244.0 L350.2,242.3 L350.6,245.5 L350.7,244.0 L351.1,243.0 L351.6,242.0 L352.2,242.7 L352.3,242.0 L352.5,242.0 L353.3,246.9 L354.1,258.3 L354.2,258.4 L354.7,259.8 L355.1,261.0 L355.6,262.5 L356.0,249.2 L356.4,247.0 L356.9,242.0 L357.7,251.9 L358.5,265.8 L358.6,267.6 L359.0,264.6 L359.1,267.6 L359.5,260.6 L359.9,253.6 L360.4,251.2 L360.7,248.2 L361.0,251.5 L361.2,250.3 L361.6,248.2 L361.7,248.8 L362.1,247.1 L362.9,252.5 L363.0,254.6 L363.4,256.2 L363.6,254.9 L363.9,249.1 L364.3,253.5 L364.8,256.8 L365.1,252.6 L365.4,252.8 L365.6,250.4 L366.4,249.0 L366.5,248.9 L367.3,245.2 L367.4,244.9 L367.8,242.0 L368.3,242.0 L368.9,244.1 L369.1,242.0 L369.6,242.0 L370.0,242.0 L370.7,253.4 L370.9,247.4 L371.3,242.0 L371.4,242.0 L371.8,242.0 L372.3,243.0 L372.5,244.3 L372.7,242.0 L373.2,246.3 L373.3,242.0 L373.5,242.1 L374.2,249.7 L374.3,248.9 L374.4,244.9 L374.9,248.9 L375.0,249.5 L375.3,249.6 L375.7,252.8 L376.2,246.8 L376.5,242.0 L377.0,242.0 L377.6,242.0 L377.8,242.0 L377.9,242.0 L378.7,246.4 L378.8,242.3 L379.3,244.1 L379.7,244.5 L380.6,251.3 L380.9,249.0 L381.3,250.2 L381.4,242.0 L381.8,245.4 L382.1,242.0 L382.3,246.5 L382.7,242.0 L382.9,243.7 L383.2,246.6 L383.6,246.6 L384.1,242.4 L384.8,244.0 L385.0,243.2 L385.7,243.9 L385.8,242.8 L386.2,242.0 L386.3,242.0 L386.7,242.0 L387.1,242.0 L387.6,242.0 L388.2,242.4 L388.5,242.0 L388.8,242.0 L389.3,244.5 L389.7,242.7 L390.0,243.3 L390.2,242.0 L391.0,246.0 L391.1,244.3 L391.9,262.4 L392.0,261.2 L392.7,272.3 L392.9,274.8 L393.4,274.8 L393.7,275.0 L394.1,282.5 L394.4,283.1 L394.6,263.8 L395.0,265.6 L395.5,259.8 L395.9,257.7 L396.2,254.9 L396.4,254.0 L397.1,258.0 L397.2,254.3 L398.1,269.5 L398.5,269.9 L399.0,262.6 L399.5,264.0 L399.6,263.9 L399.9,259.4 L400.3,260.8 L400.8,265.3 L401.3,262.6 L401.5,263.1 L401.6,262.2 L402.0,263.0 L402.3,260.6 L402.5,258.1 L403.0,259.4 L403.1,259.2 L403.4,258.9 L404.0,261.3 L404.1,263.0 L404.3,261.3 L405.0,266.7 L405.1,268.1 L405.5,271.1 L405.8,271.0 L406.0,262.2 L406.9,277.3 L407.3,278.3 L407.8,281.5 L408.2,278.9 L408.4,273.4 L408.7,272.5 L409.0,270.4 L409.4,266.2 L409.5,264.8 L409.9,267.5 L410.0,262.4 L410.4,261.2 L411.2,266.3 L411.3,263.2 L412.2,260.3 L412.7,263.8 L412.9,263.0 L413.1,261.0 L413.8,258.9 L413.9,258.2 L414.4,267.7 L414.8,266.7 L415.2,266.7 L415.7,255.5 L416.1,255.0 L416.6,247.3 L416.9,249.0 L417.2,250.3 L417.4,248.6 L417.9,250.6 L418.3,253.4 L419.2,252.5 L420.0,254.5 L420.1,251.2 L420.8,251.1 L421.0,257.6 L421.6,263.8 L421.7,266.4 L421.8,264.9 L422.2,263.4 L422.3,263.6 L422.7,261.6 L423.6,263.5 L424.5,276.4 L424.8,278.3 L425.0,277.9 L425.3,277.1 L426.0,276.7 L426.1,263.0 L426.2,263.0 L426.6,265.8 L427.1,257.0 L427.5,257.9 L427.9,266.7 L428.0,262.9 L428.5,268.0 L428.9,273.3 L429.2,270.5 L429.5,275.7 L429.7,269.3 L430.6,274.3 L431.0,274.3 L431.5,268.7 L431.9,269.0 L432.0,270.3 L432.4,262.6 L432.7,260.4 L433.2,254.5 L434.1,268.1 L434.5,267.9 L435.0,258.5 L435.5,260.2 L435.9,257.1 L436.3,260.0 L436.4,260.9 L436.8,254.8 L437.5,257.3 L437.6,254.8 L438.0,253.0 L438.1,250.1 L438.5,243.5 L439.4,253.6 L439.9,249.5 L440.1,266.8 L440.3,265.9 L440.7,264.7 L441.2,252.8 L441.8,255.2 L441.9,254.3 L442.0,249.9 L442.4,250.7 L442.9,242.3 L443.3,242.3 L443.4,242.0 L443.8,242.5 L444.2,242.0 L444.4,242.0 L444.7,242.0 L445.3,243.5 L445.4,242.0 L445.5,242.0 L446.3,252.0 L446.4,250.3 L446.8,251.5 L447.3,242.0 L448.2,251.1 L448.6,248.7 L448.7,248.2 L449.1,245.0 L449.6,247.0 L449.7,244.7 L449.9,242.0 L450.4,243.7 L450.7,242.0 L450.8,242.0 L451.7,246.4 L452.4,245.3 L452.6,245.9 L453.1,242.0 L453.3,244.2 L453.4,242.0 L453.8,242.0 L454.3,246.7 L454.7,250.7 L455.1,253.8 L455.2,252.6 L455.7,257.0 L456.1,255.9 L456.7,261.0 L457.0,253.7 L457.3,252.1 L457.8,250.4 L458.5,250.9 L458.7,249.3 L459.1,253.1 L459.6,246.1 L460.2,242.7 L460.5,248.8 L461.0,251.5 L461.3,246.7 L461.9,247.0 L462.2,245.9 L462.7,249.0 L463.0,252.2 L463.1,251.2 L463.9,258.6 L464.0,259.5 L464.5,261.3 L464.6,262.6 L464.9,259.4 L465.2,255.3 L465.6,260.9 L465.7,253.5 L466.1,259.2 L466.6,259.7 L467.5,258.8 L468.4,268.0 L469.3,271.2 L469.6,270.1 L470.1,264.1 L470.5,265.1 L471.0,263.6 L471.4,263.3 L471.9,256.4 L472.4,262.6 L472.8,263.8 L473.3,263.1 L473.4,265.8 L473.6,242.0 L474.0,242.3 L474.5,245.5 L474.9,247.5 L475.4,245.0 L475.8,246.9 L475.9,246.2 L476.3,242.8 L476.7,242.8 L477.2,247.6 L477.7,258.2 L478.0,247.8 L478.7,251.2 L478.9,250.5 L479.5,251.4 L479.7,251.5 L480.5,256.3 L480.7,249.5 L481.2,242.2 L481.4,242.0 L481.5,242.0 L482.0,242.0 L482.4,245.5 L483.2,248.4 L483.3,249.8 L484.2,256.5 L484.8,249.7 L484.9,256.5 L485.1,250.1 L485.4,247.5 L485.6,246.8 L485.9,246.8 L486.4,248.1 L486.8,250.9 L487.2,251.2 L487.6,247.0 L487.7,244.6 L488.1,244.5 L488.4,254.2 L488.6,252.5 L489.1,261.6 L489.4,261.6 L490.1,266.7 L490.2,266.2 L490.3,265.1 L490.8,261.0 L491.0,261.4 L491.2,257.8 L491.8,261.6 L492.0,257.0 L492.1,256.3 L492.5,256.5 L492.8,261.6 L493.0,260.7 L493.3,259.8 L493.7,256.4 L493.8,254.4 L494.3,255.0 L494.7,251.4 L495.6,250.6 L496.0,251.1 L496.5,248.0 L497.2,252.7 L497.4,253.3 L497.7,248.2 L497.9,246.4 L498.2,245.2 L499.0,253.2 L499.1,253.6 L499.5,252.0 L499.7,244.0 L500.0,243.9 L500.7,244.0 L500.9,242.0 L501.6,247.0 L501.7,246.6 L502.2,248.9 L502.6,251.7 L503.0,251.7 L503.1,251.1 L503.5,248.6 L504.0,248.5" style="fill:none;stroke:var(--accent);stroke-width:1.35;stroke-linejoin:round;opacity:.9"/><path d="M46.0,242.0 L46.5,242.0 L46.9,242.0 L47.5,242.3 L47.6,242.0 L47.8,242.0 L48.3,243.6 L48.6,243.2 L49.0,242.0 L49.3,242.7 L49.5,242.2 L50.0,242.8 L50.4,244.6 L50.8,243.7 L51.3,242.0 L52.0,242.0 L52.1,242.3 L52.9,242.9 L53.0,244.4 L53.4,245.0 L53.8,243.0 L53.9,242.8 L54.4,243.3 L54.8,242.0 L55.3,242.0 L55.7,243.2 L56.2,244.6 L56.5,247.8 L56.9,247.8 L57.4,244.0 L58.0,243.1 L58.3,244.0 L59.0,244.1 L59.2,245.7 L59.7,248.0 L59.8,251.4 L60.0,249.1 L60.6,246.8 L60.7,246.2 L60.9,242.7 L61.6,242.0 L61.8,246.2 L62.2,247.0 L62.6,246.0 L62.7,246.4 L63.3,247.0 L63.4,247.6 L63.6,247.3 L63.9,246.7 L64.4,242.5 L64.9,242.1 L65.1,242.0 L65.3,242.0 L65.8,243.6 L66.2,242.0 L67.1,245.9 L67.5,242.0 L67.6,242.0 L68.0,242.0 L68.7,242.9 L68.8,244.6 L69.2,244.2 L69.3,245.1 L69.7,242.0 L70.1,242.0 L70.2,242.6 L70.6,242.0 L71.0,242.5 L71.5,242.0 L72.3,246.9 L72.7,247.4 L73.1,248.4 L73.2,247.8 L74.0,249.7 L74.1,251.8 L75.0,254.0 L75.4,254.0 L75.9,251.8 L76.2,252.2 L76.4,252.2 L76.7,247.6 L77.4,249.0 L77.6,247.7 L78.4,248.2 L78.5,252.1 L78.9,251.8 L79.4,249.8 L79.7,251.1 L80.2,244.7 L80.6,244.6 L81.1,242.5 L81.9,246.3 L82.0,245.7 L82.8,249.3 L82.9,246.8 L83.4,249.0 L83.6,247.5 L83.8,245.7 L84.3,248.7 L84.5,247.0 L84.6,247.8 L85.0,248.0 L85.5,245.0 L86.1,244.4 L86.4,247.5 L86.8,246.5 L87.3,242.1 L87.9,242.3 L88.1,244.4 L88.5,244.6 L88.9,249.3 L89.0,246.6 L89.5,247.0 L89.9,245.4 L90.8,246.3 L91.2,247.0 L91.7,247.0 L92.2,242.4 L92.5,242.0 L93.2,243.2 L93.3,245.0 L93.4,242.2 L93.9,245.6 L94.3,242.0 L94.9,242.5 L95.0,242.0 L95.2,242.0 L95.9,248.7 L96.1,248.0 L96.8,263.4 L96.9,263.2 L97.3,261.6 L97.8,255.2 L98.3,255.7 L98.6,254.2 L98.7,251.0 L99.4,259.0 L99.6,259.8 L99.9,260.2 L100.4,254.1 L101.3,256.1 L102.2,270.2 L102.8,273.3 L103.1,269.0 L103.5,270.7 L104.0,272.8 L104.3,271.3 L104.8,267.9 L105.2,268.8 L105.7,264.1 L106.2,265.4 L106.3,266.0 L106.6,262.6 L107.0,264.3 L107.3,266.9 L107.5,265.1 L107.8,260.8 L108.0,260.3 L108.3,252.6 L109.0,255.5 L109.2,252.3 L109.7,254.1 L109.9,257.9 L110.1,256.9 L110.6,257.6 L110.7,258.5 L111.0,250.3 L111.5,249.0 L111.7,245.5 L111.9,247.2 L112.2,246.5 L112.7,242.0 L113.6,242.9 L114.2,253.0 L114.4,253.8 L114.5,250.8 L115.0,253.0 L115.1,253.8 L115.4,250.4 L116.0,248.6 L116.2,243.6 L117.1,245.6 L118.0,243.9 L118.4,244.3 L118.6,246.6 L118.9,244.6 L119.3,243.4 L119.8,243.3 L120.4,243.4 L120.5,244.7 L120.6,244.7 L121.0,243.7 L121.1,244.3 L121.5,242.0 L122.3,242.3 L122.4,243.6 L123.1,248.5 L123.3,242.8 L123.7,243.6 L123.8,244.0 L124.2,242.0 L124.5,244.4 L125.0,242.0 L125.4,242.1 L125.9,242.0 L126.3,242.0 L126.8,242.0 L127.5,257.1 L127.7,253.0 L128.0,253.8 L128.5,253.0 L129.2,255.9 L129.4,258.0 L129.8,258.1 L129.9,258.9 L130.3,255.9 L130.7,255.7 L130.8,258.3 L131.2,254.1 L131.8,256.9 L132.1,255.9 L132.6,256.2 L132.9,259.4 L133.3,261.0 L133.8,254.1 L134.4,255.5 L134.7,253.5 L135.6,255.6 L136.4,260.8 L136.8,263.4 L136.9,266.0 L137.3,259.8 L138.1,261.7 L138.2,257.8 L138.6,255.3 L139.1,253.2 L139.5,254.3 L140.0,248.9 L140.5,246.8 L140.8,249.2 L141.2,246.9 L141.3,246.3 L141.7,242.0 L142.5,243.8 L142.6,242.7 L143.0,243.2 L143.5,243.2 L144.2,243.0 L144.3,242.0 L145.1,242.2 L145.2,242.0 L146.1,247.6 L146.5,248.4 L147.0,245.1 L147.4,242.2 L147.9,242.0 L148.5,246.3 L148.6,247.3 L148.7,244.6 L149.1,242.0 L149.6,242.0 L150.1,243.8 L150.5,248.3 L150.9,247.8 L151.2,249.3 L151.4,247.8 L151.8,249.3 L152.0,246.5 L152.3,246.3 L153.0,250.7 L153.1,250.2 L153.9,257.4 L154.0,255.8 L154.4,258.3 L154.5,260.1 L154.9,254.4 L155.3,256.6 L155.8,256.0 L156.6,262.0 L157.0,265.1 L157.1,265.5 L157.5,263.0 L158.1,260.1 L158.4,262.9 L158.8,261.5 L159.3,254.7 L159.8,255.8 L160.2,258.0 L160.5,254.3 L161.0,252.6 L161.4,255.6 L161.9,255.3 L162.8,256.0 L163.2,254.5 L163.5,253.0 L163.7,247.5 L164.0,246.7 L164.5,246.6 L164.9,254.3 L165.4,250.6 L166.2,255.7 L166.3,254.8 L167.2,254.7 L167.7,254.7 L168.1,252.1 L168.6,250.5 L168.9,247.9 L169.4,249.5 L169.8,247.5 L170.3,249.0 L170.7,246.8 L171.6,251.1 L172.2,257.0 L172.4,254.7 L173.0,255.2 L173.1,255.4 L173.3,253.1 L173.7,252.5 L174.2,252.7 L174.7,252.5 L175.0,253.6 L175.1,250.9 L175.6,250.3 L176.0,249.2 L176.3,247.8 L176.6,246.4 L176.8,246.9 L177.2,249.3 L177.7,247.4 L178.1,247.1 L178.5,246.5 L178.6,246.1 L179.5,244.7 L180.0,245.2 L180.4,242.9 L180.9,242.0 L181.0,242.6 L181.2,242.0 L181.6,242.0 L182.1,242.0 L182.7,243.6 L183.0,242.0 L183.5,242.6 L183.9,242.5 L184.4,242.0 L184.5,244.0 L184.7,242.0 L185.2,242.0 L185.5,242.0 L185.6,242.0 L186.5,244.9 L186.9,247.1 L187.4,246.4 L187.8,248.9 L188.3,242.0 L189.0,242.9 L189.1,242.8 L190.0,244.5 L190.8,257.8 L190.9,259.4 L191.4,256.2 L191.8,253.0 L192.5,264.1 L192.6,259.4 L193.0,264.9 L193.5,270.4 L193.9,271.9 L194.4,263.3 L194.8,261.0 L195.0,261.0 L195.3,259.6 L195.7,258.8 L195.8,258.6 L196.2,257.7 L196.5,258.8 L197.0,245.5 L197.5,252.8 L197.9,244.3 L198.4,245.1 L198.8,243.8 L199.2,243.7 L199.5,245.0 L199.7,243.3 L200.3,245.8 L200.5,244.3 L201.1,244.3 L201.4,245.7 L201.9,244.1 L202.1,245.3 L202.3,242.8 L202.7,242.3 L203.1,244.2 L203.2,243.8 L203.9,248.2 L204.1,248.5 L204.4,250.6 L204.9,242.9 L205.8,245.6 L206.2,245.8 L206.7,242.0 L207.2,243.8 L207.6,242.7 L207.9,242.1 L208.3,245.6 L208.5,243.8 L209.3,250.6 L209.8,248.3 L210.2,252.2 L210.6,251.5 L211.1,248.8 L211.6,250.7 L212.0,247.6 L212.3,246.1 L212.6,243.2 L212.8,242.0 L213.2,242.0 L213.6,242.0 L213.7,242.0 L214.6,246.7 L215.0,247.6 L215.1,246.4 L215.5,245.9 L215.9,246.7 L216.4,242.0 L217.0,249.1 L217.1,250.0 L217.2,247.8 L218.1,251.2 L218.6,251.8 L219.0,242.0 L219.7,244.5 L219.9,243.8 L220.2,246.6 L220.7,243.2 L221.4,251.4 L221.6,247.9 L222.0,246.5 L222.5,243.4 L223.0,245.8 L223.1,247.0 L223.4,244.8 L224.0,247.7 L224.3,244.8 L224.6,245.4 L225.1,242.0 L225.5,243.8 L226.0,242.0 L226.6,242.0 L226.8,243.8 L226.9,243.2 L227.3,245.6 L227.8,242.1 L228.3,248.5 L228.4,247.1 L228.6,245.0 L229.0,242.9 L229.3,245.3 L229.4,244.1 L230.2,245.6 L230.4,242.0 L230.9,243.6 L231.3,242.0 L231.7,242.0 L232.2,242.4 L233.0,252.7 L233.4,253.3 L233.9,246.4 L234.4,243.8 L234.5,242.6 L234.8,242.0 L235.3,242.0 L235.7,242.0 L236.4,247.5 L236.6,250.4 L237.3,251.0 L237.4,248.8 L237.8,250.7 L237.9,250.8 L238.3,246.5 L239.1,253.2 L239.2,255.2 L239.8,255.5 L239.9,255.5 L240.1,254.7 L240.6,253.3 L240.9,249.4 L241.3,247.1 L241.4,245.2 L241.8,242.2 L242.3,246.6 L242.4,244.7 L242.7,242.0 L243.5,243.6 L243.6,243.4 L244.5,248.0 L245.0,247.7 L245.1,246.2 L245.3,242.0 L246.0,245.1 L246.1,246.8 L246.2,244.6 L246.7,244.5 L246.8,245.0 L247.1,242.3 L247.5,242.0 L247.8,242.1 L248.0,242.0 L248.7,242.0 L248.8,242.4 L249.2,242.0 L249.7,243.8 L250.4,246.5 L250.6,248.3 L251.0,247.4 L251.5,242.0 L252.0,246.3 L252.1,245.5 L252.4,244.9 L253.1,246.7 L253.2,246.1 L253.6,245.5 L254.1,242.3 L254.5,243.5 L255.0,242.0 L255.5,245.2 L255.9,242.4 L256.2,242.9 L256.7,242.0 L257.4,242.1 L257.6,242.1 L258.3,245.8 L258.5,247.2 L258.9,243.9 L259.3,242.0 L259.4,242.0 L259.9,242.0 L260.0,242.4 L260.3,242.0 L261.1,248.0 L262.0,250.2 L262.4,249.8 L262.6,250.4 L262.9,249.4 L263.5,254.6 L263.6,254.2 L263.8,253.4 L264.1,255.6 L264.7,251.4 L265.2,253.6 L265.5,249.3 L265.9,248.0 L266.4,249.2 L266.8,249.0 L267.3,243.1 L267.7,245.5 L268.2,242.8 L268.8,245.7 L269.0,246.0 L269.4,245.8 L269.5,247.4 L269.9,242.0 L270.8,246.5 L271.3,250.9 L271.7,244.0 L272.1,244.7 L272.6,245.5 L273.1,247.7 L273.4,247.4 L273.8,248.9 L274.3,245.0 L275.2,246.7 L275.8,254.3 L276.1,251.9 L276.8,244.8 L276.9,249.9 L277.3,249.4 L277.8,248.9 L278.6,255.6 L278.7,254.5 L279.5,254.6 L279.6,255.2 L280.0,250.2 L280.5,245.3 L280.8,247.4 L281.3,243.2 L282.0,243.4 L282.1,245.5 L282.2,244.5 L282.6,243.9 L283.1,242.0 L283.6,244.9 L284.0,242.3 L284.3,243.0 L284.5,243.7 L284.8,242.0 L285.2,242.0 L285.7,242.0 L286.5,242.8 L286.6,242.2 L287.4,242.7 L287.5,242.0 L288.2,244.7 L288.4,247.1 L289.2,252.7 L289.9,254.0 L290.1,246.8 L291.0,249.0 L291.5,257.2 L291.7,255.9 L291.9,251.8 L292.6,255.2 L292.8,251.9 L293.3,252.5 L293.6,243.2 L294.3,245.9 L294.5,249.0 L295.4,250.0 L296.1,261.6 L296.3,261.7 L296.6,261.5 L297.1,251.4 L297.9,247.6 L298.0,247.6 L298.4,246.6 L298.9,242.0 L299.4,245.8 L299.5,245.1 L299.8,243.1 L300.2,242.0 L300.3,243.1 L300.7,242.0 L301.2,242.8 L301.3,243.6 L301.5,243.1 L302.0,245.0 L302.4,249.5 L302.9,242.8 L303.0,244.6 L303.3,242.0 L304.0,244.1 L304.2,242.0 L305.0,246.6 L305.7,253.9 L305.9,250.4 L306.3,245.9 L306.4,242.8 L306.8,242.0 L307.7,249.8 L308.3,250.8 L308.6,248.3 L308.9,251.4 L309.4,247.2 L309.8,247.6 L310.3,246.6 L311.1,251.5 L311.2,249.2 L311.9,251.7 L312.1,248.6 L312.4,247.3 L312.8,245.3 L312.9,245.6 L313.4,250.9 L313.7,249.8 L313.8,246.7 L314.5,246.6 L314.6,247.0 L314.7,245.5 L315.2,248.5 L315.5,248.5 L315.6,248.5 L316.0,249.7 L316.5,242.4 L317.0,245.4 L317.3,245.9 L318.0,247.8 L318.2,248.8 L319.1,252.5 L319.6,255.2 L319.8,254.6 L320.0,254.1 L320.6,254.1 L320.7,255.0 L320.9,254.0 L321.6,255.7 L321.7,253.5 L322.1,254.2 L322.2,254.5 L322.6,247.1 L323.4,248.9 L323.5,248.7 L323.9,249.3 L324.1,248.1 L324.4,248.4 L324.7,248.3 L324.9,248.8 L325.2,246.3 L326.1,253.3 L327.0,256.8 L327.9,257.4 L328.4,258.1 L328.5,257.6 L328.8,255.4 L329.6,259.9 L330.0,257.3 L330.1,258.8 L330.5,252.9 L330.9,253.7 L331.4,248.0 L331.9,249.6 L332.0,250.3 L332.3,242.7 L332.9,242.0 L333.1,242.2 L333.6,246.3 L333.8,246.2 L334.0,243.1 L334.6,243.1 L334.8,242.6 L334.9,242.4 L335.4,244.4 L335.5,246.1 L335.8,242.0 L336.3,243.3 L336.5,243.1 L336.7,242.2 L337.2,242.9 L337.5,242.0 L337.9,242.0 L338.4,242.0 L339.0,249.0 L339.3,250.1 L339.9,251.9 L340.2,247.8 L340.8,247.5 L341.0,246.2 L341.4,244.3 L341.9,243.1 L342.6,244.2 L342.8,242.4 L343.2,247.1 L343.7,242.0 L344.6,245.0 L344.9,246.8 L345.1,248.5 L345.4,243.1 L346.3,244.7 L346.7,244.3 L347.2,242.0 L347.9,248.3 L348.1,248.2 L348.4,246.6 L348.9,242.3 L349.8,245.4 L350.2,245.0 L350.6,242.6 L350.7,244.1 L351.1,242.0 L351.6,242.0 L352.2,242.3 L352.3,242.0 L352.5,242.0 L353.3,245.1 L354.1,252.0 L354.2,252.8 L354.7,254.2 L355.1,255.4 L355.6,256.3 L356.0,249.0 L356.4,246.2 L356.9,242.0 L357.7,249.8 L358.5,259.4 L358.6,261.0 L359.0,259.9 L359.1,260.6 L359.5,254.6 L359.9,251.4 L360.4,247.4 L360.7,244.8 L361.0,245.6 L361.2,244.8 L361.6,244.5 L361.7,244.1 L362.1,242.0 L362.9,244.5 L363.0,245.7 L363.4,246.1 L363.6,245.7 L363.9,243.0 L364.3,244.0 L364.8,245.6 L365.1,242.4 L365.4,242.0 L365.6,242.0 L366.4,242.8 L366.5,242.2 L367.3,242.5 L367.4,242.8 L367.8,242.0 L368.3,242.0 L368.9,244.5 L369.1,242.0 L369.6,242.7 L370.0,242.0 L370.7,249.3 L370.9,244.8 L371.3,242.0 L371.4,242.0 L371.8,242.0 L372.3,242.5 L372.5,243.2 L372.7,242.0 L373.2,244.6 L373.3,243.1 L373.5,242.0 L374.2,247.0 L374.3,247.3 L374.4,243.7 L374.9,244.6 L375.0,244.9 L375.3,243.6 L375.7,247.2 L376.2,244.7 L376.5,242.0 L377.0,242.0 L377.6,243.3 L377.8,243.6 L377.9,243.4 L378.7,244.4 L378.8,242.2 L379.3,244.0 L379.7,242.8 L380.6,245.7 L380.9,248.1 L381.3,250.0 L381.4,242.9 L381.8,246.7 L382.1,243.1 L382.3,245.7 L382.7,244.1 L382.9,242.0 L383.2,244.0 L383.6,245.1 L384.1,242.1 L384.8,242.9 L385.0,243.9 L385.7,245.2 L385.8,243.9 L386.2,242.0 L386.3,243.9 L386.7,242.0 L387.1,242.0 L387.6,242.6 L388.2,242.6 L388.5,242.3 L388.8,242.7 L389.3,242.0 L389.7,242.0 L390.0,243.1 L390.2,242.0 L391.0,246.0 L391.1,248.3 L391.9,257.5 L392.0,257.4 L392.7,269.3 L392.9,270.3 L393.4,271.4 L393.7,268.9 L394.1,275.2 L394.4,274.8 L394.6,264.2 L395.0,263.8 L395.5,254.3 L395.9,253.8 L396.2,253.2 L396.4,252.8 L397.1,256.4 L397.2,252.3 L398.1,266.5 L398.5,268.0 L399.0,261.5 L399.5,262.3 L399.6,260.7 L399.9,256.9 L400.3,256.5 L400.8,254.4 L401.3,251.4 L401.5,251.6 L401.6,251.1 L402.0,251.6 L402.3,255.7 L402.5,252.1 L403.0,252.9 L403.1,253.2 L403.4,252.8 L404.0,254.2 L404.1,255.5 L404.3,254.8 L405.0,257.5 L405.1,257.8 L405.5,259.5 L405.8,260.8 L406.0,254.4 L406.9,265.2 L407.3,265.1 L407.8,267.0 L408.2,265.7 L408.4,261.5 L408.7,261.9 L409.0,260.3 L409.4,253.5 L409.5,253.3 L409.9,254.7 L410.0,252.0 L410.4,250.3 L411.2,252.5 L411.3,253.7 L412.2,252.4 L412.7,254.1 L412.9,253.7 L413.1,251.9 L413.8,251.7 L413.9,251.2 L414.4,256.5 L414.8,256.2 L415.2,256.4 L415.7,250.6 L416.1,250.0 L416.6,245.6 L416.9,246.6 L417.2,249.4 L417.4,247.5 L417.9,248.9 L418.3,250.1 L419.2,253.7 L420.0,256.5 L420.1,257.0 L420.8,256.7 L421.0,261.0 L421.6,266.1 L421.7,265.2 L421.8,264.0 L422.2,263.2 L422.3,263.2 L422.7,262.2 L423.6,263.1 L424.5,271.7 L424.8,278.5 L425.0,275.4 L425.3,272.8 L426.0,270.6 L426.1,262.6 L426.2,263.4 L426.6,265.8 L427.1,258.6 L427.5,259.5 L427.9,265.8 L428.0,263.7 L428.5,266.2 L428.9,267.7 L429.2,265.3 L429.5,266.1 L429.7,262.2 L430.6,264.1 L431.0,264.1 L431.5,260.2 L431.9,260.4 L432.0,261.8 L432.4,258.1 L432.7,256.4 L433.2,254.1 L434.1,261.2 L434.5,259.3 L435.0,253.0 L435.5,254.0 L435.9,251.6 L436.3,253.8 L436.4,254.2 L436.8,250.3 L437.5,252.0 L437.6,249.9 L438.0,247.9 L438.1,242.9 L438.5,242.1 L439.4,249.2 L439.9,246.0 L440.1,252.1 L440.3,251.3 L440.7,250.1 L441.2,242.5 L441.8,246.2 L441.9,245.6 L442.0,243.9 L442.4,242.5 L442.9,242.0 L443.3,243.2 L443.4,242.0 L443.8,242.0 L444.2,242.0 L444.4,242.3 L444.7,242.0 L445.3,242.0 L445.4,242.5 L445.5,242.0 L446.3,248.0 L446.4,247.4 L446.8,248.4 L447.3,242.0 L448.2,244.6 L448.6,244.0 L448.7,242.0 L449.1,243.6 L449.6,245.0 L449.7,243.5 L449.9,242.0 L450.4,243.5 L450.7,242.0 L450.8,242.0 L451.7,244.9 L452.4,244.0 L452.6,245.5 L453.1,244.2 L453.3,242.2 L453.4,242.0 L453.8,242.0 L454.3,244.5 L454.7,247.1 L455.1,248.9 L455.2,248.2 L455.7,251.6 L456.1,251.3 L456.7,256.3 L457.0,250.6 L457.3,248.4 L457.8,248.9 L458.5,250.3 L458.7,249.3 L459.1,250.4 L459.6,243.8 L460.2,242.9 L460.5,247.8 L461.0,249.6 L461.3,248.2 L461.9,248.4 L462.2,245.6 L462.7,251.1 L463.0,250.3 L463.1,250.1 L463.9,251.1 L464.0,253.2 L464.5,254.4 L464.6,255.1 L464.9,253.2 L465.2,250.6 L465.6,253.2 L465.7,247.7 L466.1,249.0 L466.6,248.3 L467.5,249.0 L468.4,255.6 L469.3,259.2 L469.6,259.6 L470.1,254.4 L470.5,255.0 L471.0,250.1 L471.4,250.2 L471.9,242.0 L472.4,245.5 L472.8,245.3 L473.3,242.6 L473.4,244.4 L473.6,242.0 L474.0,242.2 L474.5,243.4 L474.9,243.2 L475.4,243.2 L475.8,244.0 L475.9,243.6 L476.3,242.4 L476.7,242.0 L477.2,242.0 L477.7,246.2 L478.0,242.8 L478.7,246.3 L478.9,245.6 L479.5,245.3 L479.7,245.7 L480.5,252.1 L480.7,248.5 L481.2,245.1 L481.4,242.0 L481.5,242.0 L482.0,242.0 L482.4,243.7 L483.2,246.1 L483.3,245.7 L484.2,248.5 L484.8,244.8 L484.9,248.4 L485.1,244.6 L485.4,244.7 L485.6,245.0 L485.9,242.6 L486.4,245.7 L486.8,248.6 L487.2,249.1 L487.6,245.8 L487.7,244.4 L488.1,244.0 L488.4,249.2 L488.6,248.3 L489.1,253.5 L489.4,253.7 L490.1,256.4 L490.2,256.3 L490.3,255.7 L490.8,253.4 L491.0,254.1 L491.2,253.2 L491.8,254.2 L492.0,251.2 L492.1,250.8 L492.5,250.9 L492.8,253.3 L493.0,252.8 L493.3,252.3 L493.7,249.0 L493.8,246.9 L494.3,246.1 L494.7,244.0 L495.6,244.9 L496.0,245.0 L496.5,242.0 L497.2,250.7 L497.4,250.3 L497.7,245.8 L497.9,245.6 L498.2,243.1 L499.0,246.0 L499.1,245.6 L499.5,245.5 L499.7,242.1 L500.0,243.3 L500.7,244.3 L500.9,242.7 L501.6,243.3 L501.7,242.6 L502.2,245.6 L502.6,245.3 L503.0,246.8 L503.1,245.2 L503.5,244.8 L504.0,244.9" style="fill:none;stroke:var(--fw);stroke-width:2.0;stroke-linejoin:round"/><text x="510" y="29.9" style="fill:var(--accent);font-weight:600">US 21.28</text><text x="510" y="42.9" style="fill:var(--fw);font-weight:600">Both 19.85</text><text x="510" y="55.9" style="fill:var(--ink-2)">A-share 18.42</text><text x="510" y="107.6" style="fill:var(--qqq)">QQQ 6.09</text><circle cx="424.8" cy="278.5" r="2.8" style="fill:var(--fw)"/><text x="510" y="282.5" style="fill:var(--fw);font-weight:600">Both −14.8%</text><circle cx="313.7" cy="328.9" r="2.6" style="fill:var(--qqq)"/><text x="510" y="332.9" style="fill:var(--qqq)">QQQ −35.1%</text></svg></div><div class="leg"><span><i class="ffw"></i>Both accounts (50/50 isolated start)</span><span><i class="f1"></i>US Account (GOOGL + LLY + FTNT)</span><span><i class="fe"></i>A-share Account (601225 + 513300, 12.5% loan)</span><span><i class="fgr"></i>QQQ (USD)</span></div><p class="fn">Starting half and half with no cross-border transfers, 1.00 grew to 19.85 (+34.84% annualized, Sharpe 2.11). Monthly correlation was +0.29: alone, the A-share sleeve fell −19.49% and the US sleeve fell −17.26%, while the combined book’s deepest fall was −14.77% (Jul 9, 2024 to Apr 7, 2025, recovered Jul 23, 2025).</p></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>Ten-year combined record (<code>Dec 30, 2016 → Dec 29, 2026</code>)</th>
+  <th class="num" style="text-align:right">Annualized return</th>
+  <th class="num" style="text-align:right">1.00 became</th>
+  <th class="num" style="text-align:right">Max drawdown</th>
+  <th class="num" style="text-align:right">Daily Sharpe</th>
+  <th class="num" style="text-align:right">Worst calendar year (<code>2018</code>)</th>
+  <th class="num" style="text-align:right">All in CNY</th>
+  <th class="num" style="text-align:right">All in USD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Signed-off pair (<code>12.5%</code> domestic VIX loan)</strong></td>
+  <td class="num" style="text-align:right"><strong>+34.84%</strong></td>
+  <td class="num" style="text-align:right"><strong>19.85</strong></td>
+  <td class="num" style="text-align:right"><strong>−14.77%</strong></td>
+  <td class="num" style="text-align:right"><strong>2.11</strong></td>
+  <td class="num" style="text-align:right"><strong>+18.04%</strong></td>
+  <td class="num" style="text-align:right">+34.56%</td>
+  <td class="num" style="text-align:right">+35.10%</td>
+</tr>
+<tr>
+  <td>Higher-credit variant (<code>25%</code> domestic VIX loan)</td>
+  <td class="num" style="text-align:right">+35.67%</td>
+  <td class="num" style="text-align:right">21.09</td>
+  <td class="num" style="text-align:right">−14.81%</td>
+  <td class="num" style="text-align:right">2.15</td>
+  <td class="num" style="text-align:right">+18.15%</td>
+  <td class="num" style="text-align:right">+35.40%</td>
+  <td class="num" style="text-align:right">+35.94%</td>
+</tr>
+<tr>
+  <td>Zero-debt pair (<code>0%</code> loan in both accounts)</td>
+  <td class="num" style="text-align:right">+33.95%</td>
+  <td class="num" style="text-align:right">18.58</td>
+  <td class="num" style="text-align:right">−14.72%</td>
+  <td class="num" style="text-align:right">2.07</td>
+  <td class="num" style="text-align:right">+17.93%</td>
+  <td class="num" style="text-align:right">+33.65%</td>
+  <td class="num" style="text-align:right">+34.18%</td>
+</tr>
+<tr>
+  <td>A-share Account alone (<code>12.5%</code> loan, <code>Dec 29 → Dec 29</code>)</td>
+  <td class="num" style="text-align:right">+33.76%</td>
+  <td class="num" style="text-align:right">18.34</td>
+  <td class="num" style="text-align:right">−19.49%</td>
+  <td class="num" style="text-align:right">—</td>
+  <td class="num" style="text-align:right">+6.04%</td>
+  <td class="num" style="text-align:right">+33.76%</td>
+  <td class="num" style="text-align:right">—</td>
+</tr>
+<tr>
+  <td>US Account alone (<code>GOOGL + LLY + FTNT</code>, <code>Dec 30 → Dec 30</code>)</td>
+  <td class="num" style="text-align:right">+35.72%</td>
+  <td class="num" style="text-align:right">21.20</td>
+  <td class="num" style="text-align:right">−17.26%</td>
+  <td class="num" style="text-align:right">1.57</td>
+  <td class="num" style="text-align:right">+30.16%</td>
+  <td class="num" style="text-align:right">—</td>
+  <td class="num" style="text-align:right">+35.72%</td>
+</tr>
+<tr>
+  <td><code>QQQ</code> benchmark (<code>USD</code>, <code>Dec 30 → Dec 30</code>)</td>
+  <td class="num" style="text-align:right">+19.72%</td>
+  <td class="num" style="text-align:right">6.05</td>
+  <td class="num" style="text-align:right">−35.12%</td>
+  <td class="num" style="text-align:right">0.90</td>
+  <td class="num" style="text-align:right">−0.12%</td>
+  <td class="num" style="text-align:right">+19.26%</td>
+  <td class="num" style="text-align:right">+19.72%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Monthly returns between the two sleeves had a correlation of <strong><code>+0.29</code></strong>. In the years when onshore coal lagged (<code>2018 +6.0%</code>, <code>2025 +17.4%</code>), the US sleeve gained <code>+30.2%</code> and <code>+61.9%</code>; in <code>2026</code>, when the US gate sat in Treasury bills late in the year (<code>+17.2%</code> through Dec 30), Shaanxi Coal and the premium gate carried the onshore sleeve to <code>+67.3%</code>.</p>
+<div class="fig"><div class="fk">2027 Plan · Figure 2</div><div class="ft">Calendar-year returns across both accounts (2017 – 2026)</div><div class="fs">%, 2026 through Dec 29 joint session · bars from top: Both accounts (50/50 start), US Account, A-share Account (12.5% loan)</div><div class="yb"><div class="yb-row"><div class="yb-y">2017</div><div class="yb-tr"><span class="z" style="left:4.00%"></span><i class="ffw a" style="left:4.00%;width:31.76%"></i><i class="f1 b" style="left:4.00%;width:30.99%"></i><i class="fgr c" style="left:4.00%;width:32.52%"></i></div><div class="yb-v">Both <b>+27.6</b><br>US <b>+27.0</b><br>CN <b>+28.3</b></div></div><div class="yb-row"><div class="yb-y">2018</div><div class="yb-tr"><span class="z" style="left:4.00%"></span><i class="ffw a" style="left:4.00%;width:20.75%"></i><i class="f1 b" style="left:4.00%;width:34.69%"></i><i class="fgr c" style="left:4.00%;width:6.95%"></i></div><div class="yb-v">Both <b>+18.0</b><br>US <b>+30.2</b><br>CN <b>+6.0</b></div></div><div class="yb-row"><div class="yb-y">2019</div><div class="yb-tr"><span class="z" style="left:4.00%"></span><i class="ffw a" style="left:4.00%;width:29.37%"></i><i class="f1 b" style="left:4.00%;width:18.02%"></i><i class="fgr c" style="left:4.00%;width:43.16%"></i></div><div class="yb-v">Both <b>+25.5</b><br>US <b>+15.7</b><br>CN <b>+37.5</b></div></div><div class="yb-row"><div class="yb-y">2020</div><div class="yb-tr"><span class="z" style="left:4.00%"></span><i class="ffw a" style="left:4.00%;width:48.96%"></i><i class="f1 b" style="left:4.00%;width:36.09%"></i><i class="fgr c" style="left:4.00%;width:62.10%"></i></div><div class="yb-v">Both <b>+42.6</b><br>US <b>+31.4</b><br>CN <b>+54.0</b></div></div><div class="yb-row"><div class="yb-y">2021</div><div class="yb-tr"><span class="z" style="left:4.00%"></span><i class="ffw a" style="left:4.00%;width:72.67%"></i><i class="f1 b" style="left:4.00%;width:85.99%"></i><i class="fgr c" style="left:4.00%;width:61.07%"></i></div><div class="yb-v">Both <b>+63.2</b><br>US <b>+74.8</b><br>CN <b>+53.1</b></div></div><div class="yb-row"><div class="yb-y">2022</div><div class="yb-tr"><span class="z" style="left:4.00%"></span><i class="ffw a" style="left:4.00%;width:23.52%"></i><i class="f1 b" style="left:4.00%;width:23.92%"></i><i class="fgr c" style="left:4.00%;width:23.13%"></i></div><div class="yb-v">Both <b>+20.5</b><br>US <b>+20.8</b><br>CN <b>+20.1</b></div></div><div class="yb-row"><div class="yb-y">2023</div><div class="yb-tr"><span class="z" style="left:4.00%"></span><i class="ffw a" style="left:4.00%;width:49.18%"></i><i class="f1 b" style="left:4.00%;width:58.45%"></i><i class="fgr c" style="left:4.00%;width:39.91%"></i></div><div class="yb-v">Both <b>+42.8</b><br>US <b>+50.8</b><br>CN <b>+34.7</b></div></div><div class="yb-row"><div class="yb-y">2024</div><div class="yb-tr"><span class="z" style="left:4.00%"></span><i class="ffw a" style="left:4.00%;width:41.18%"></i><i class="f1 b" style="left:4.00%;width:45.71%"></i><i class="fgr c" style="left:4.00%;width:36.10%"></i></div><div class="yb-v">Both <b>+35.8</b><br>US <b>+39.7</b><br>CN <b>+31.4</b></div></div><div class="yb-row"><div class="yb-y">2025</div><div class="yb-tr"><span class="z" style="left:4.00%"></span><i class="ffw a" style="left:4.00%;width:47.82%"></i><i class="f1 b" style="left:4.00%;width:71.13%"></i><i class="fgr c" style="left:4.00%;width:20.03%"></i></div><div class="yb-v">Both <b>+41.6</b><br>US <b>+61.9</b><br>CN <b>+17.4</b></div></div><div class="yb-row"><div class="yb-y">2026</div><div class="yb-tr"><span class="z" style="left:4.00%"></span><i class="ffw a" style="left:4.00%;width:41.90%"></i><i class="f1 b" style="left:4.00%;width:20.31%"></i><i class="fgr c" style="left:4.00%;width:77.36%"></i></div><div class="yb-v">Both <b>+36.4</b><br>US <b>+17.7</b><br>CN <b>+67.3</b></div></div></div><div class="leg"><span><i class="ffw"></i>Both accounts (worst year +18.0% in 2018)</span><span><i class="f1"></i>US Account (GOOGL + LLY + FTNT)</span><span><i class="fgr"></i>A-share Account (Shanxi Meiye 60/40)</span></div></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>Calendar year</th>
+  <th class="num" style="text-align:right">A-share (<code>12.5%</code> loan)</th>
+  <th class="num" style="text-align:right">A-share (<code>25%</code> loan)</th>
+  <th class="num" style="text-align:right">US (<code>GOOGL + LLY + FTNT</code>)</th>
+  <th class="num" style="text-align:right">US (without <code>FTNT</code>)</th>
+  <th class="num" style="text-align:right"><strong>Both (<code>12.5%</code> loan)</strong></th>
+  <th class="num" style="text-align:right">Both (<code>25%</code> loan)</th>
+  <th class="num" style="text-align:right"><code>QQQ</code> (<code>USD</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>2017</strong></td>
+  <td class="num" style="text-align:right">+28.3%</td>
+  <td class="num" style="text-align:right">+28.3%</td>
+  <td class="num" style="text-align:right">+27.0%</td>
+  <td class="num" style="text-align:right">+25.3%</td>
+  <td class="num" style="text-align:right"><strong>+27.6%</strong></td>
+  <td class="num" style="text-align:right">+27.6%</td>
+  <td class="num" style="text-align:right">+32.7%</td>
+</tr>
+<tr>
+  <td><strong>2018</strong></td>
+  <td class="num" style="text-align:right">+6.0%</td>
+  <td class="num" style="text-align:right">+6.3%</td>
+  <td class="num" style="text-align:right">+30.2%</td>
+  <td class="num" style="text-align:right">+19.8%</td>
+  <td class="num" style="text-align:right"><strong>+18.0%</strong></td>
+  <td class="num" style="text-align:right">+18.1%</td>
+  <td class="num" style="text-align:right">−0.1%</td>
+</tr>
+<tr>
+  <td><strong>2019</strong></td>
+  <td class="num" style="text-align:right">+37.5%</td>
+  <td class="num" style="text-align:right">+39.8%</td>
+  <td class="num" style="text-align:right">+15.7%</td>
+  <td class="num" style="text-align:right">+15.3%</td>
+  <td class="num" style="text-align:right"><strong>+25.5%</strong></td>
+  <td class="num" style="text-align:right">+26.6%</td>
+  <td class="num" style="text-align:right">+39.0%</td>
+</tr>
+<tr>
+  <td><strong>2020</strong></td>
+  <td class="num" style="text-align:right">+54.0%</td>
+  <td class="num" style="text-align:right">+62.5%</td>
+  <td class="num" style="text-align:right">+31.4%</td>
+  <td class="num" style="text-align:right">+32.6%</td>
+  <td class="num" style="text-align:right"><strong>+42.6%</strong></td>
+  <td class="num" style="text-align:right">+46.9%</td>
+  <td class="num" style="text-align:right">+48.6%</td>
+</tr>
+<tr>
+  <td><strong>2021</strong></td>
+  <td class="num" style="text-align:right">+53.1%</td>
+  <td class="num" style="text-align:right">+53.1%</td>
+  <td class="num" style="text-align:right">+74.8%</td>
+  <td class="num" style="text-align:right">+65.7%</td>
+  <td class="num" style="text-align:right"><strong>+63.2%</strong></td>
+  <td class="num" style="text-align:right">+62.8%</td>
+  <td class="num" style="text-align:right">+27.4%</td>
+</tr>
+<tr>
+  <td><strong>2022</strong></td>
+  <td class="num" style="text-align:right">+20.1%</td>
+  <td class="num" style="text-align:right">+19.8%</td>
+  <td class="num" style="text-align:right">+20.8%</td>
+  <td class="num" style="text-align:right">+14.0%</td>
+  <td class="num" style="text-align:right"><strong>+20.5%</strong></td>
+  <td class="num" style="text-align:right">+20.3%</td>
+  <td class="num" style="text-align:right">−32.6%</td>
+</tr>
+<tr>
+  <td><strong>2023</strong></td>
+  <td class="num" style="text-align:right">+34.7%</td>
+  <td class="num" style="text-align:right">+35.4%</td>
+  <td class="num" style="text-align:right">+50.8%</td>
+  <td class="num" style="text-align:right">+44.2%</td>
+  <td class="num" style="text-align:right"><strong>+42.8%</strong></td>
+  <td class="num" style="text-align:right">+42.9%</td>
+  <td class="num" style="text-align:right">+54.9%</td>
+</tr>
+<tr>
+  <td><strong>2024</strong></td>
+  <td class="num" style="text-align:right">+31.4%</td>
+  <td class="num" style="text-align:right">+31.3%</td>
+  <td class="num" style="text-align:right">+39.7%</td>
+  <td class="num" style="text-align:right">+34.7%</td>
+  <td class="num" style="text-align:right"><strong>+35.8%</strong></td>
+  <td class="num" style="text-align:right">+35.6%</td>
+  <td class="num" style="text-align:right">+25.6%</td>
+</tr>
+<tr>
+  <td><strong>2025</strong></td>
+  <td class="num" style="text-align:right">+17.4%</td>
+  <td class="num" style="text-align:right">+20.8%</td>
+  <td class="num" style="text-align:right">+61.9%</td>
+  <td class="num" style="text-align:right">+58.8%</td>
+  <td class="num" style="text-align:right"><strong>+41.6%</strong></td>
+  <td class="num" style="text-align:right">+42.4%</td>
+  <td class="num" style="text-align:right">+20.8%</td>
+</tr>
+<tr>
+  <td><strong>2026</strong></td>
+  <td class="num" style="text-align:right">+67.3%</td>
+  <td class="num" style="text-align:right">+71.2%</td>
+  <td class="num" style="text-align:right">+17.2%</td>
+  <td class="num" style="text-align:right">+7.8%</td>
+  <td class="num" style="text-align:right"><strong>+36.4%</strong></td>
+  <td class="num" style="text-align:right">+39.2%</td>
+  <td class="num" style="text-align:right">+9.6%</td>
+</tr>
+<tr>
+  <td><strong>Annualized</strong></td>
+  <td class="num" style="text-align:right"><strong>+33.76%</strong></td>
+  <td class="num" style="text-align:right">+35.54%</td>
+  <td class="num" style="text-align:right"><strong>+35.72%</strong></td>
+  <td class="num" style="text-align:right">+30.58%</td>
+  <td class="num" style="text-align:right"><strong>+34.84%</strong></td>
+  <td class="num" style="text-align:right">+35.67%</td>
+  <td class="num" style="text-align:right">+19.72%</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="a-share-account-shanxi-meiye-60-40-cny">A-share Account: Shanxi Meiye 60/40 (<code>CNY</code>)<a class="anchor" href="#a-share-account-shanxi-meiye-60-40-cny" aria-label="Link to this section">#</a></h2>
+<p>The onshore sleeve pairs <strong>Shaanxi Coal (<code>601225</code>)</strong> with an onshore <strong>Nasdaq-100 QDII ETF (<code>513300</code></strong>, using <code>513100</code> prior to <code>Nov 5, 2020</code>). Compared with the older three-zone <code>C1</code> specification (<code>95/70/10</code> coal without ETF premium checks, <code>613</code> filled orders over ten years), the 2027 <code>60/40</code> specification removes low-rank coal leverage, caps single-company drift, refuses to buy or hold overpriced QDII shares, and cuts ten-year turnover to <strong><code>190</code> filled orders</strong>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>Rule component</th>
+  <th>Pre-fixed trigger</th>
+  <th>Mechanical execution at Shanghai open</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Normal base &amp; drift trim</strong></td>
+  <td>Default weight when score <code>&lt; 80</code>; coal weight exceeds <strong><code>65%</code></strong> of NAV</td>
+  <td>Hold <strong><code>60%</code> Shaanxi Coal (<code>601225</code>) / <code>40%</code> Nasdaq ETF (<code>513300</code>)</strong> (<code>3%</code> working cash reserve); trim coal back to <code>60%</code> above <code>65%</code></td>
+</tr>
+<tr>
+  <td><strong>Off-peak score (<code>0–100</code>)</strong></td>
+  <td><code>90d</code> rolling beta of coal on <code>QQQ</code> → <code>42d</code> residual coal run (<code>coal 42d − β × QQQ 42d</code>) → percentile rank over trailing <code>500</code> closes</td>
+  <td><strong><code>3</code> consecutive closes <code>&gt;= 80</code></strong> → cut to <strong><code>10%</code> coal / <code>90%</code> ETF</strong> (sell coal first, buy ETF next session); <strong><code>3</code> closes <code>&lt; 80</code></strong> → restore <strong><code>60/40</code></strong></td>
+</tr>
+<tr>
+  <td><strong>Hard ETF premium gate</strong></td>
+  <td>Pre-open estimated fund value (<code>last published NAV × QQQ move × USD/CNY move</code>) compared against opening price</td>
+  <td><strong><code>&lt;= +5.0%</code> premium:</strong> buy allowed · <strong><code>+5.0%</code> to <code>+10.0%</code>:</strong> hold existing units, buy zero · <strong><code>&gt; +10.0%</code>:</strong> <strong>sell all ETF units</strong> (core &amp; loan) into <code>1.5%</code> CNY cash</td>
+</tr>
+<tr>
+  <td><strong>Panic credit sleeve</strong></td>
+  <td>Prior US <strong><code>VIX &gt; 30</code></strong> <strong>and</strong> <code>513300</code> opening premium <strong><code>&lt;= +5.0%</code></strong> (at most one active loan)</td>
+  <td>Borrow <strong><code>12.5%</code> of NAV</strong> (<code>6%</code> APR; <code>25%</code> optional variant tested) to buy <code>513300</code> (<code>&lt;= 1%</code> of 20-day volume); exit at <code>6</code> months or <code>&gt; +10%</code> premium</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="ablation-and-ordinary-stock-hindsight-test-2-291-a-shares">Ablation and ordinary-stock hindsight test (<code>2,291</code> A-shares)<a class="anchor" href="#ablation-and-ordinary-stock-hindsight-test-2-291-a-shares" aria-label="Link to this section">#</a></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>Onshore variant (<code>Dec 29, 2016 → Dec 29, 2026</code>)</th>
+  <th class="num" style="text-align:right">Annualized return</th>
+  <th class="num" style="text-align:right">Change vs signed-off</th>
+  <th class="num" style="text-align:right">Max drawdown</th>
+  <th>What the test proves</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>All 60/40 rules, <code>12.5%</code> VIX loan (signed off)</strong></td>
+  <td class="num" style="text-align:right"><strong>+33.76%</strong></td>
+  <td class="num" style="text-align:right">—</td>
+  <td class="num" style="text-align:right"><strong>−19.49%</strong></td>
+  <td><code>CNY 1.00m</code> grew to <code>CNY 18.34m</code> (<code>+32.63%</code> under high costs/8% loan rate; <code>+31.25%</code> at <code>CNY 3m</code> size)</td>
+</tr>
+<tr>
+  <td>All 60/40 rules, <code>25%</code> VIX loan</td>
+  <td class="num" style="text-align:right">+35.47%</td>
+  <td class="num" style="text-align:right">+1.71 pp</td>
+  <td class="num" style="text-align:right">−19.50%</td>
+  <td><code>8</code> loans in ten years (<code>7</code> profitable); adds <code>+1.7</code> pp in a bull decade, loses ~<code>5</code> pp more in a <code>2008</code>-style crash</td>
+</tr>
+<tr>
+  <td>No VIX loan (<code>0%</code> debt)</td>
+  <td class="num" style="text-align:right">+31.79%</td>
+  <td class="num" style="text-align:right">−1.98 pp</td>
+  <td class="num" style="text-align:right">−19.49%</td>
+  <td>Zero-leverage baseline (<code>171</code> filled orders)</td>
+</tr>
+<tr>
+  <td>No ETF premium gate (<code>buy/hold at any premium</code>)</td>
+  <td class="num" style="text-align:right">+31.47%</td>
+  <td class="num" style="text-align:right">−2.29 pp</td>
+  <td class="num" style="text-align:right">−24.02%</td>
+  <td>Gate avoided <code>7</code> high-premium spells (up to <code>+24%</code> over NAV) and cut max drawdown by <code>4.5</code> pp</td>
+</tr>
+<tr>
+  <td>No score (<code>always 60/40</code>, with premium gate &amp; loan)</td>
+  <td class="num" style="text-align:right">+24.22%</td>
+  <td class="num" style="text-align:right">−9.55 pp</td>
+  <td class="num" style="text-align:right">−20.36%</td>
+  <td>Score contributed <code>+9.5</code> pp in sample, but was selected from <code>1,100+</code> tested settings (budget <code>0</code> to <code>+4</code> pp forward)</td>
+</tr>
+<tr>
+  <td>Plain <code>60/40</code> reset each January (no gates, no loan)</td>
+  <td class="num" style="text-align:right">+25.28%</td>
+  <td class="num" style="text-align:right">−8.48 pp</td>
+  <td class="num" style="text-align:right">−25.38%</td>
+  <td>Simple annual rebalance benchmark</td>
+</tr>
+<tr>
+  <td><strong>Same rules on <code>2,291</code> ordinary A-shares (median)</strong></td>
+  <td class="num" style="text-align:right"><strong>+17.18%</strong></td>
+  <td class="num" style="text-align:right"><strong>−16.58 pp</strong></td>
+  <td class="num" style="text-align:right"><strong>−35.18%</strong></td>
+  <td>Through <code>Mar 13, 2026</code> (<code>+22.42%</code> median across <code>25</code> coal peers; Shaanxi Coal ranked <code>9th</code> of <code>2,291</code> stocks)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="us-account-googl-lly-ftnt-usd">US Account: GOOGL + LLY + FTNT (<code>USD</code>)<a class="anchor" href="#us-account-googl-lly-ftnt-usd" aria-label="Link to this section">#</a></h2>
+<p>The offshore sleeve holds two weakly correlated compounders—<strong>Eli Lilly (<code>LLY</code>)</strong> and <strong>Alphabet (<code>GOOGL</code>)</strong>—under an asymmetric <strong><code>QQQ</code> 200-session simple moving average gate</strong>, parking gated tech capital strictly in <strong>0–3 month US Treasury bills (<code>SGOV</code>)</strong>, plus a same-day <strong>Fortinet (<code>FTNT</code>)</strong> opening gap-down reversal that closes by <code>16:00 ET</code> with <strong>zero overnight margin loan</strong>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>Sleeve</th>
+  <th>Trigger, known before the order</th>
+  <th>Execution &amp; sizing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Pharma anchor · <code>LLY</code></strong></td>
+  <td>Held across all <code>QQQ</code> regimes; rebalanced to <code>50%</code> on gate switches and the first US session of January</td>
+  <td><strong><code>50%</code> of NAV</strong> (<code>49.25%</code> when keeping the <code>1.5%</code> operational cash buffer)</td>
+</tr>
+<tr>
+  <td><strong>Tech / T-bill half · <code>GOOGL ↔ SGOV</code></strong></td>
+  <td><strong>Exit to <code>SGOV</code>:</strong> <code>1</code> close of <code>QQQ</code> below its 200-session SMA. <strong>Return to <code>GOOGL</code>:</strong> <code>3</code> consecutive closes of <code>QQQ</code> at or above its 200-session SMA</td>
+  <td><strong><code>50%</code> of NAV</strong>, traded at the next opening auction (<code>LLY</code> resets to <code>50%</code> in the same trade; <code>21</code> switches in 10 years, shut on <code>19.1%</code> of days)</td>
+</tr>
+<tr>
+  <td><strong>Same-day reversal · <code>FTNT</code></strong></td>
+  <td><code>FTNT</code> opens <strong><code>&lt;= 98%</code></strong> of prior close (<code>&gt;= 2%</code> gap down); prior <strong><code>VIX &lt; 30</code></strong>; <strong>not</strong> an earnings day or the session after; rolling 30-trade net mean <strong><code>&gt;= 0%</code></strong></td>
+  <td>Buy <strong><code>50%</code> of NAV</strong> via limit-on-open (<code>&lt;= 0.98 × prior close</code>), sell <strong><code>100%</code> <code>MOC</code></strong> the same afternoon (<code>76</code> trades in 10 years, <code>53</code> won, <code>+1.05%</code> net per trade, <code>t = 3.60</code>)</td>
+</tr>
+<tr>
+  <td><strong>Zero-debt cash hygiene</strong></td>
+  <td>Keep <strong><code>1.5%</code> cash</strong>; if a losing <code>FTNT</code> day trade leaves end-of-day cash below zero, trim a slice of the <code>GOOGL</code>/<code>SGOV</code> half next morning</td>
+  <td>Cuts negative-cash days from <code>224</code> (<code>8.9%</code> of sessions) to <strong><code>3</code> days</strong> over ten years (<code>+35.37%</code> annualized, <code>−17.03%</code> max drawdown)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="what-was-cut-from-earlier-drafts-and-why">What was cut from earlier drafts — and why<a class="anchor" href="#what-was-cut-from-earlier-drafts-and-why" aria-label="Link to this section">#</a></h3>
+<p>Three additions raised ten-year backtest return on <code>2017–2026</code> data yet failed out-of-sample crisis checks and were <strong>permanently removed</strong> before sign-off:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>Tested variant (<code>0.05%</code> cost per side)</th>
+  <th class="num" style="text-align:right"><code>2017–2026</code> return / fall</th>
+  <th class="num" style="text-align:right"><code>2005–2026</code> (22Y) return / fall</th>
+  <th class="num" style="text-align:right"><code>2008</code> return</th>
+  <th class="num" style="text-align:right"><code>2022</code> return</th>
+  <th>Why it was kept or cut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Signed-off rule (<code>LLY + GOOGL/SGOV + FTNT</code>)</strong></td>
+  <td class="num" style="text-align:right"><strong>+35.72% / −17.26%</strong></td>
+  <td class="num" style="text-align:right"><strong>+22.43% / −32.58%</strong></td>
+  <td class="num" style="text-align:right"><strong>−17.6%</strong></td>
+  <td class="num" style="text-align:right"><strong>+20.8%</strong></td>
+  <td><code>$1.00</code> grew to <code>$21.20</code> (10Y) and <code>$86.00</code> (22Y); only one losing calendar year in 22 years (<code>2008</code>)</td>
+</tr>
+<tr>
+  <td>Signed-off core <strong>without <code>FTNT</code></strong></td>
+  <td class="num" style="text-align:right">+30.58% / −17.39%</td>
+  <td class="num" style="text-align:right">+19.39% / −32.58%</td>
+  <td class="num" style="text-align:right">−17.6%</td>
+  <td class="num" style="text-align:right">+14.0%</td>
+  <td><code>FTNT</code> added <code>+5.14</code> pp/yr over 10Y (<code>+33.62%</code> if entered at <code>09:35 ET</code> instead of open-only limit)</td>
+</tr>
+<tr>
+  <td><strong>Cut:</strong> <code>+ SGOV → QQQ</code> swap on <code>VIX &gt; 30</code> (126d)</td>
+  <td class="num" style="text-align:right">+38.53% / −23.98%</td>
+  <td class="num" style="text-align:right">+24.28% / <strong>−47.64%</strong></td>
+  <td class="num" style="text-align:right"><strong>−31.0%</strong></td>
+  <td class="num" style="text-align:right">+14.6%</td>
+  <td>Re-bought Nasdaq risk right after the 200-day gate sold it; deepened drawdowns across all <code>45</code> parameter settings on <code>2000–2016</code></td>
+</tr>
+<tr>
+  <td><strong>Cut:</strong> <code>+ 50%</code> borrowed <code>QQQ</code> on <code>VIX &gt; 30</code></td>
+  <td class="num" style="text-align:right">+41.56% / −23.79%</td>
+  <td class="num" style="text-align:right">+24.44% / <strong>−56.69%</strong></td>
+  <td class="num" style="text-align:right"><strong>−37.9%</strong></td>
+  <td class="num" style="text-align:right">+6.8%</td>
+  <td>Fell deeper than <code>QQQ</code> itself (<code>−56.7%</code> vs <code>−53.4%</code>), carries <code>~12.3%</code> US retail margin rate and forced-liquidation risk</td>
+</tr>
+<tr>
+  <td><strong>Cut:</strong> <code>+ UBER</code> same-day gap-down trade</td>
+  <td class="num" style="text-align:right">+38.13% / −17.26%</td>
+  <td class="num" style="text-align:right">+23.41% / −32.58%</td>
+  <td class="num" style="text-align:right">−17.6%</td>
+  <td class="num" style="text-align:right">+20.1%</td>
+  <td><code>80%</code> of profit came from <code>5</code> of <code>42</code> trades; combined with <code>FTNT</code> it would have triggered a 20-trade shutoff on <code>May 5, 2021</code></td>
+</tr>
+<tr>
+  <td><strong>Rejected:</strong> monthly 200-day stop on <code>LLY</code></td>
+  <td class="num" style="text-align:right">—</td>
+  <td class="num" style="text-align:right">—</td>
+  <td class="num" style="text-align:right">—</td>
+  <td class="num" style="text-align:right">—</td>
+  <td>Reduced median growth across <code>10</code> large drug makers by <code>−1.2</code> pp/yr in <code>2005–2016</code> (<code>0</code> of <code>10</code> improved)</td>
+</tr>
+<tr>
+  <td><strong>Ordinary-stock control</strong> (<code>10</code> drug makers + <code>QQQ</code> + half <code>FTNT</code>)</td>
+  <td class="num" style="text-align:right"><strong>+18.30% / −21.20%</strong></td>
+  <td class="num" style="text-align:right"><strong>+12.75% / −28.79%</strong></td>
+  <td class="num" style="text-align:right">—</td>
+  <td class="num" style="text-align:right">—</td>
+  <td>Trailed <code>QQQ</code> by <code>1.4</code> to <code>1.9</code> pp/yr at the median while cutting <code>QQQ</code>’s worst fall from <code>−35.1%</code> / <code>−53.4%</code> to <code>−21.2%</code> / <code>−28.8%</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="global-slump-replay-2007-2009-and-2027-2032-expectations">Global slump replay (<code>2007–2009</code>) and <code>2027–2032</code> expectations<a class="anchor" href="#global-slump-replay-2007-2009-and-2027-2032-expectations" aria-label="Link to this section">#</a></h2>
+<p>Ten benign years (<code>2017–2026</code>) never saw Chinese coal and US large-cap equities collapse together for a sustained bear market. Replaying <strong>October 9, 2007 to March 10, 2009</strong> with <strong>ordinary stocks in every seat</strong> (<code>1,179</code> A-shares listed by 2005 for coal, <code>10</code> large drug makers for <code>LLY</code>, <code>QQQ</code> for <code>GOOGL</code>, and zero <code>FTNT</code>) exposes true tail risk:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>Both accounts (<code>50/50</code>), ordinary stocks</th>
+  <th class="num" style="text-align:right"><code>Oct 9, 2007 → Mar 10, 2009</code> total</th>
+  <th class="num" style="text-align:right">Deepest fall on the way</th>
+  <th class="num" style="text-align:right">Rolling 6-year stretches since <code>Jul 2005</code>: 10th pct</th>
+  <th class="num" style="text-align:right">6-year median</th>
+  <th class="num" style="text-align:right">6-year worst fall (10th pct)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Signed-off pair (<code>12.5%</code> CN loan, US T-bills when shut)</strong></td>
+  <td class="num" style="text-align:right"><strong>−42.6%</strong></td>
+  <td class="num" style="text-align:right"><strong>−46.0%</strong></td>
+  <td class="num" style="text-align:right"><strong>+5.2%/yr</strong></td>
+  <td class="num" style="text-align:right"><strong>+13.4%/yr</strong></td>
+  <td class="num" style="text-align:right"><strong>−48.9%</strong></td>
+</tr>
+<tr>
+  <td><code>25%</code> domestic loan, no US swap</td>
+  <td class="num" style="text-align:right">−45.0%</td>
+  <td class="num" style="text-align:right">−48.1%</td>
+  <td class="num" style="text-align:right">—</td>
+  <td class="num" style="text-align:right">—</td>
+  <td class="num" style="text-align:right">—</td>
+</tr>
+<tr>
+  <td>Zero loan in either account</td>
+  <td class="num" style="text-align:right">−40.0%</td>
+  <td class="num" style="text-align:right">−43.7%</td>
+  <td class="num" style="text-align:right">+5.2%/yr</td>
+  <td class="num" style="text-align:right">+13.0%/yr</td>
+  <td class="num" style="text-align:right">−46.2%</td>
+</tr>
+<tr>
+  <td>First draft (<code>25%</code> CN loan + cut US <code>QQQ</code> swap)</td>
+  <td class="num" style="text-align:right">−52.8%</td>
+  <td class="num" style="text-align:right">−55.8%</td>
+  <td class="num" style="text-align:right">+5.9%/yr</td>
+  <td class="num" style="text-align:right">+14.8%/yr</td>
+  <td class="num" style="text-align:right">−57.9%</td>
+</tr>
+<tr>
+  <td><code>QQQ</code> in CNY (same 177 six-year windows)</td>
+  <td class="num" style="text-align:right">—</td>
+  <td class="num" style="text-align:right">—</td>
+  <td class="num" style="text-align:right">+4.5%/yr</td>
+  <td class="num" style="text-align:right">+19.1%/yr</td>
+  <td class="num" style="text-align:right">−57.4%</td>
+</tr>
+</tbody>
+</table></div>
+<p>In <code>2007–2009</code>, the onshore ordinary-stock sleeve lost <code>−60.4%</code> (at <code>25%</code> loan) while the US ordinary-stock sleeve lost <strong><code>−29.9%</code></strong> with Treasury-bill parking (versus <code>−45.2%</code> with the cut <code>QQQ</code> swap). Even under a synthetic crash of <strong>coal <code>−55%</code> and Nasdaq <code>−50%</code></strong>, the onshore collateral ratio bottomed at <strong><code>409%</code></strong> (<code>12.5%</code> loan) and <strong><code>231%</code></strong> (<code>25%</code> loan), well above the <code>130%</code> mainland margin-call line. For <strong><code>2027–2032</code></strong>, budget around <strong><code>+12%</code> to <code>+14%</code> a year</strong> from the rules themselves with ordinary stocks, and be prepared for a <strong><code>−40%</code> to <code>−49%</code></strong> combined drawdown in a global crisis.</p>
+<h2 id="mechanical-stop-rules-and-january-4-2027-readings">Mechanical stop rules and January 4, 2027 readings<a class="anchor" href="#mechanical-stop-rules-and-january-4-2027-readings" aria-label="Link to this section">#</a></h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>Account / Switch</th>
+  <th>Pre-registered condition</th>
+  <th>Mechanical action</th>
+  <th>Reading entering Jan 4, 2027 (<code>Dec 31, 2026</code> closes)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>A-share · <code>513300</code> premium gate</strong></td>
+  <td>Opening price <code>&gt; +5.0%</code> above pre-open estimated NAV (<code>buy blocked</code>); <code>&gt; +10.0%</code> (<code>full exit</code>)</td>
+  <td>Buy zero ETF above <code>+5%</code>; liquidate all ETF units above <code>+10%</code> and hold <code>1.5%</code> cash</td>
+  <td><strong>BUY BLOCKED / SELL LINE ACTIVE:</strong> Est. NAV <code>CNY 2.260</code>, last close <code>CNY 2.679</code> (<strong><code>+18.5%</code> premium</strong>). Buy ceiling <code>CNY 2.373</code> (unreachable even at <code>−10%</code> limit-down <code>2.411</code>); sell line <code>CNY 2.487</code></td>
+</tr>
+<tr>
+  <td><strong>A-share · Coal 80-rank trim</strong></td>
+  <td>Off-peak score <code>&gt;= 80</code> for <code>3</code> consecutive Shanghai closes</td>
+  <td>Cut <code>601225</code> from <code>60%</code> to <code>10%</code> at next open (<code>90%</code> sits in cash while <code>513300</code> stays <code>&gt; +5%</code> premium)</td>
+  <td><strong>Score <code>77.0</code> (<code>0 of 3</code> closes <code>&gt;= 80</code>):</strong> Coal last closed <code>CNY 29.75</code>; close <code>&gt;= CNY 29.69</code> on Jan 4 reaches <code>80</code> (if <code>&gt;= 80</code> on Jan 4–6, trim fires Jan 7)</td>
+</tr>
+<tr>
+  <td><strong>A-share · VIX <code>12.5%</code> credit sleeve</strong></td>
+  <td>Prior <code>VIX &gt; 30</code> <strong>and</strong> <code>513300</code> opening premium <code>&lt;= +5.0%</code></td>
+  <td>Open one <code>12.5%</code> NAV loan for up to <code>6</code> months</td>
+  <td><strong>IDLE:</strong> <code>VIX</code> closed at <code>24.70 &lt; 30</code> and <code>513300</code> premium is <code>+18.5% &gt; +5.0%</code></td>
+</tr>
+<tr>
+  <td><strong>US · <code>QQQ</code> 200-session gate</strong></td>
+  <td><code>1</code> close <code>&lt; 200d SMA</code> → <code>SGOV</code>; <code>3</code> consecutive closes <code>&gt;= 200d SMA</code> → <code>GOOGL</code></td>
+  <td>Hold <code>50% LLY + 50% SGOV</code> while shut; annual January reset due on Jan 4</td>
+  <td><strong>SHUT (since Nov 5, 2026):</strong> <code>QQQ</code> <code>$662.52</code> vs 200d SMA <code>$690.01</code> (<strong><code>−4.0%</code></strong>). Jan 4 target: <strong><code>50% LLY + 50% SGOV</code></strong> (<code>1.5%+</code> cash buffer)</td>
+</tr>
+<tr>
+  <td><strong>US · <code>FTNT</code> gap-down order</strong></td>
+  <td>Open <code>&lt;= 98%</code> of prior close (<code>$213.67</code>), prior <code>VIX &lt; 30</code>, non-earnings window</td>
+  <td>Place open-only limit buy <code>&lt;= $209.39</code> for <code>50%</code> of NAV; if filled, sell <code>100% MOC</code> by <code>15:45 ET</code></td>
+  <td><strong>ARMED:</strong> Limit <strong><code>$209.39</code></strong> (<code>VIX 24.70 &lt; 30</code>, no earnings due; <code>$50,000</code> book = <code>119</code> shares max <code>$24,917</code>)</td>
+</tr>
+<tr>
+  <td><strong>US · <code>FTNT</code> 30-trade kill switch</strong></td>
+  <td>Trailing <code>30</code>-trade net average return after <code>0.05%/side</code> costs falls <strong><code>&lt; 0%</code></strong></td>
+  <td>Permanently disable <code>FTNT</code> sleeve; <code>50/50</code> core continues unleveraged</td>
+  <td><strong>OPEN (<code>+1.25%</code> per trade):</strong> Never triggered (lowest reading <code>+0.46%</code> on <code>Sep 1, 2015</code>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 class="section-label" id="disclosure">Disclosure</h2><div class="box"><span class="lab">Status of these rules</span>Both 2027 rule sets are paper-research specifications compiled on Jan 2, 2027. Under the account’s 30-day rule-change cooling period, no live mandate changes take effect without separate t=0 registration; standing rules remain in force on the US Account and the A-share Account. Backtests carry hindsight in stock selection and parameter choices; ordinary-stock controls and 2007–2009 crisis replays are published alongside headline figures. Nothing here is investment advice.</div><p class="fine" style="margin-top:14px">Backtests are hypothetical: they use auction prices and stated costs, are fitted on data the author had already seen, and say nothing certain about the future. Notes on this site express the author&#x27;s opinions. They are based on public information believed to be reliable but not independently audited. Nothing here is investment advice or an offer to buy or sell any security.</p><h2 class="section-label" id="comments">Comments</h2><p class="fine">Comments run on GitHub Discussions through giscus; posting needs a GitHub account. Off-topic or abusive comments are removed.</p><div id="comments-box" class="giscus"></div><script>(function(){var d=document.documentElement,c={"data-repo": "Stevenkwo/canyon", "data-repo-id": "R_kgDOVVunOA", "data-category": "Announcements", "data-category-id": "DIC_kwDOVVunOM4DJiO-", "data-mapping": "pathname", "data-strict": "1", "data-reactions-enabled": "1", "data-emit-metadata": "0", "data-input-position": "top", "data-lang": "en", "data-loading": "lazy"};function th(){var t=d.getAttribute("data-theme");return t==="dark"?"dark":t==="light"?"light":"preferred_color_scheme"}var s=document.createElement("script");s.src="https://giscus.app/client.js";s.async=true;s.crossOrigin="anonymous";for(var k in c)s.setAttribute(k,c[k]);s.setAttribute("data-theme",th());document.getElementById("comments-box").appendChild(s);new MutationObserver(function(){var f=document.querySelector("iframe.giscus-frame");if(f)f.contentWindow.postMessage({giscus:{setConfig:{theme:th()}}},"https://giscus.app")}).observe(d,{attributes:true,attributeFilter:["data-theme"]})})();</script></article><nav class="pager" aria-label="More strategies"><div></div><div class="next"><span>Next</span><a href="r1.html">R1 · Day and Night</a></div></nav></main><footer class="site"><span>© 2027 canyon</span><a href="https://x.com/stevenkwok20290">X @stevenkwok20290</a><a href="../feed.xml">RSS</a><a href="../strategies.html">Strategies</a><a href="../factors.html">Factors</a><a href="../reviews.html">Reviews</a><a href="../skills.html">Skills</a><span>Not investment advice</span></footer><script>
+(function(){
+  var root=document.documentElement,b=document.getElementById('theme-btn');
+  function save(v){try{v?localStorage.setItem('canyon-theme',v):localStorage.removeItem('canyon-theme')}catch(e){}}
+  function label(){if(!b)return;var v=root.getAttribute('data-theme');b.textContent=v==='dark'?'Dark':v==='light'?'Light':'Auto';b.setAttribute('aria-label','Colour theme: '+b.textContent)}
+  if(b){label();b.addEventListener('click',function(){var v=root.getAttribute('data-theme'),n=!v?'light':v==='light'?'dark':null;if(n)root.setAttribute('data-theme',n);else root.removeAttribute('data-theme');save(n);label()})}
+  var cv=document.getElementById('canyon-art');
+  if(cv&&cv.getContext){
+    /* Fly-through: a heightfield (plateau, terraced canyon, mesas) drawn as ridgelines back to front with paper fills
+       for hidden lines. The camera moves forward along the canyon; on load the scene zooms in from the vanishing point. */
+    var ctx=cv.getContext('2d'),W=0,H=0,dpr=1,ink='#1b1c1e',paper='#f7f6f2',stars=[],reduce=false;
+    try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+    var hash=function(a,b){var h=(Math.imul(a|0,374761393)+Math.imul(b|0,668265263))|0;h=Math.imul(h^(h>>>13),1274126177);return((h^(h>>>16))>>>0)/4294967296};
+    var HALF=2.6,DEPTH=2.3,ST=5,SPEED=1.15;
+    var xc=function(z){return 2.2*Math.sin(z*0.115)+1.1*Math.sin(z*0.047+1.3)};
+    var mesasAt=function(z){var cz=Math.floor(z/7),out=[];for(var k=cz-1;k<=cz+1;k++){if(hash(k,17)<0.6){var mz=k*7+3.5+(hash(k,31)-0.5)*3,md=0.7+hash(k,43)*1.5,dz=Math.abs(z-mz)-md;if(dz<0.2){var side=hash(k,29)<0.5?-1:1;out.push([xc(mz)+side*(HALF*2+hash(k,37)*7),0.8+hash(k,41)*1.8,dz,0.6+hash(k,47)*1.2])}}}return out};
+    var ht=function(x,z,cz,ms){var g=0,u=Math.abs(x-cz)/HALF;if(u<1.45){var v=1-u/1.45,q=Math.floor(v*ST),f=v*ST-q;f=f*f*(3-2*f);f=f*f*f;g=Math.min(1,(q+f)/ST*1.1)}
+      var m=0;for(var i=0;i<ms.length;i++){var d=Math.max(Math.abs(x-ms[i][0])-ms[i][1],ms[i][2]);if(d<0.2)m=Math.max(m,ms[i][3]*Math.min(1,(0.2-d)/0.2))}
+      return 0.07*Math.sin(x*0.9+z*0.31)+0.05*Math.sin(x*0.37-z*0.53)+m-g*DEPTH};
+    var colors=function(){var cs=getComputedStyle(root);ink=cs.getPropertyValue('--ink').trim()||ink;paper=cs.getPropertyValue('--paper').trim()||paper};
+    var size=function(){dpr=Math.min(window.devicePixelRatio||1,1.75);W=cv.clientWidth;H=cv.clientHeight;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+      stars=[];for(var i=0,n=Math.round(W*H*0.38/1500);i<n;i++)stars.push([hash(i,101)*W,hash(i,103)*H*0.36,0.07+hash(i,107)*0.22,hash(i,109)<0.12?1.6:1])};
+    var ease=function(k){k=Math.max(0,Math.min(1,k));return 1-Math.pow(1-k,3)};
+    var render=function(camZ,k){
+      if(!W||!H)return;var c=ctx,e=ease(k);c.setTransform(dpr,0,0,dpr,0,0);c.globalAlpha=1;c.fillStyle=paper;c.fillRect(0,0,W,H);
+      c.fillStyle=ink;for(var i=0;i<stars.length;i++){var s=stars[i];c.globalAlpha=s[2]*(0.25+0.75*e);c.fillRect(s[0],s[1],s[3],s[3])}
+      var mob=W<640,hy=H*0.40,f=H*1.2*(0.45+0.55*e),ext=(W/2+24)*ease(k*1.15),camX=xc(camZ+5)*0.8,camY=1.75;
+      var dz=mob?0.42:0.32,zN=0.75,zF=mob?24:30,step=mob?5:4,k0=Math.ceil((camZ+zN)/dz),k1=Math.floor((camZ+zF)/dz),pts=[];
+      for(var kk=k1;kk>=k0;kk--){
+        var zw=kk*dz,Zr=zw-camZ,nr=1-Zr/zF,al=Math.min(1,(zF-Zr)/(zF*0.25))*(0.16+0.78*nr*nr),cz=xc(zw),ms=mesasAt(zw);
+        var spx=f*camY*dz/(Zr*Zr),L=0,t2=kk;while(L<6&&t2!==0&&t2%2===0){t2/=2;L++}
+        var lod=Math.min(1,Math.max(0,(spx*Math.pow(2,L)-2.6)/2.6));if(lod<=0)continue;al*=lod;
+        pts.length=0;
+        for(var sx=-4;sx<=W+4;sx+=step){if(Math.abs(sx-W/2)>ext)continue;pts.push(sx,hy-(ht(camX+(sx-W/2)*Zr/f,zw,cz,ms)-camY)*f/Zr)}
+        if(pts.length<4)continue;
+        c.globalAlpha=1;c.fillStyle=paper;c.beginPath();c.moveTo(pts[0],H+4);for(var j=0;j<pts.length;j+=2)c.lineTo(pts[j],pts[j+1]);c.lineTo(pts[pts.length-2],H+4);c.closePath();c.fill();
+        c.strokeStyle=ink;c.globalAlpha=al;c.lineWidth=0.45+1.1*nr;c.beginPath();for(j=0;j<pts.length;j+=2){if(j)c.lineTo(pts[j],pts[j+1]);else c.moveTo(pts[j],pts[j+1])}c.stroke();
+        var half=Math.min(ext,W/2),gx=Math.max(0.12,Zr*0.011),xL=camX-half*Zr/f,xR=camX+half*Zr/f;c.fillStyle=ink;
+        for(var jj=Math.ceil(xL/gx),je=Math.floor(xR/gx);jj<=je;jj++){
+          var xw=jj*gx,dx=xw-cz;if(Math.abs(dx)>=HALF*1.5)continue;
+          var sl=Math.abs(ht(xw+0.04,zw,cz,ms)-ht(xw-0.04,zw,cz,ms))/0.08,px=W/2+(xw-camX)*f/Zr,py=hy-(ht(xw,zw,cz,ms)-camY)*f/Zr;
+          if(sl>0.5&&hash(kk*131+jj,5)<Math.min(0.9,sl*0.3)){c.globalAlpha=al*(dx<0?1:0.5);c.fillRect(px+(hash(kk,jj)-0.5)*2,py+1+hash(jj,kk)*(3+14*nr),1.1,1.1)}
+          if(Math.abs(dx)<0.22&&hash(kk*7+jj,9)<0.5){c.globalAlpha=Math.min(1,al*1.1);c.beginPath();c.arc(px,py+1.6,0.5+1.2*nr,0,6.283);c.fill()}
+        }
+      }
+      c.globalAlpha=1;
+    };
+    var camZ=0,start=0,last=0,running=false,raf=0,inView=true;
+    var loop=function(ts){if(!running)return;if(!start){start=ts;last=ts}
+      var el=ts-last;if(el>=24||ts===start){camZ+=Math.min(0.1,el/1000)*SPEED;last=ts;render(camZ,(ts-start)/1800)}raf=requestAnimationFrame(loop)};
+    var play=function(){if(running||reduce||!inView||document.hidden)return;running=true;last=0;if(start)start=performance.now()-1800;raf=requestAnimationFrame(function(ts){last=ts;loop(ts)})};
+    var stop=function(){running=false;cancelAnimationFrame(raf)};
+    colors();size();
+    if(reduce)render(0,1);else play();
+    window.addEventListener('resize',function(){size();if(!running)render(camZ,1)});
+    var retheme=function(){colors();if(!running)render(camZ,1)};
+    try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',retheme)}catch(e){}
+    try{new MutationObserver(retheme).observe(root,{attributes:true,attributeFilter:['data-theme']})}catch(e){}
+    document.addEventListener('visibilitychange',function(){if(document.hidden)stop();else play()});
+    try{new IntersectionObserver(function(en){inView=en[0].isIntersecting;if(inView)play();else stop()}).observe(cv)}catch(e){}
+  }
+  var chips=[].slice.call(document.querySelectorAll('[data-filter]'));
+  chips.forEach(function(c){c.addEventListener('click',function(){var d=c.getAttribute('data-filter');
+    chips.forEach(function(x){x.setAttribute('aria-pressed',String(x===c))});
+    [].slice.call(document.querySelectorAll('[data-domain]')).forEach(function(it){it.hidden=(d!=='all'&&it.getAttribute('data-domain')!==d)});
+    [].slice.call(document.querySelectorAll('.year')).forEach(function(y){y.hidden=![].slice.call(y.querySelectorAll('[data-domain]')).some(function(i){return !i.hidden})});
+  })});
+})();
+</script></body></html>
